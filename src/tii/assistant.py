@@ -142,12 +142,6 @@ def _memory_text(memory: list) -> str:
     return "Earlier in this conversation:\n" + "\n\n".join(lines) + "\n\n"
 
 
-def _block_dict(b) -> dict:
-    if b.type == "text":
-        return {"type": "text", "text": b.text}
-    return {"type": "tool_use", "id": b.id, "name": b.name, "input": b.input}
-
-
 def _compact(result) -> str:
     txt = json.dumps(result, default=str)
     if len(txt) > MAX_RESULT_CHARS:
@@ -178,22 +172,21 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
     usage = {"input": 0, "output": 0, "cache_read": 0, "cache_write": 0, "rounds": 0}
     try:
         for rnd in range(MAX_ROUNDS):
-            force = rnd == MAX_ROUNDS - 1
             resp = llm.messages.create(
                 model=model, max_tokens=MAX_TOKENS,
                 system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
-                tools=_tools_payload(), messages=messages,
-                tool_choice={"type": "tool", "name": "respond"} if force else {"type": "auto"})
+                tools=_tools_payload(), messages=messages)
             u = resp.usage
             usage["input"] += getattr(u, "input_tokens", 0) or 0
             usage["output"] += getattr(u, "output_tokens", 0) or 0
             usage["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
             usage["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
             usage["rounds"] = rnd + 1
-            messages.append({"role": "assistant", "content": [_block_dict(b) for b in resp.content]})
-            uses = [b for b in resp.content if b.type == "tool_use"]
+            # Pass every block back unchanged (including thinking blocks, which must be returned as received).
+            messages.append({"role": "assistant", "content": resp.content})
+            uses = [b for b in resp.content if getattr(b, "type", "") == "tool_use"]
             if not uses:
-                text = " ".join(b.text for b in resp.content if b.type == "text").strip()
+                text = " ".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
                 s.final = s.final or {"answer_markdown": text, "statements": [], "followups": []}
                 break
             results = []
@@ -205,9 +198,11 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
                 res.tool_calls.append({"tool": b.name, "input": b.input, "ok": "error" not in out})
                 results.append({"type": "tool_result", "tool_use_id": b.id, "content": _compact(out),
                                 **({"is_error": True} if "error" in out else {})})
-            messages.append({"role": "user", "content": results})
             if s.final:
                 break
+            if rnd == MAX_ROUNDS - 2:                # last chance: ask for the answer now
+                results.append({"type": "text", "text": "You have enough evidence. Call respond now."})
+            messages.append({"role": "user", "content": results})
     except Exception as exc:
         res.error = explain_error(exc)
         print(f"[assistant] {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)   # app logs only

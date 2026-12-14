@@ -81,6 +81,8 @@ class FakeLLM:
         script = SCRIPTS[pick(question)]
         rnd = sum(1 for m in kw["messages"] if m["role"] == "assistant")
         step = script[min(rnd, len(script) - 1)]
-        blocks = [NS(type="tool_use", id=f"tu_{rnd}_{i}", name=n, input=a) for i, (n, a) in enumerate(step)]
+        blocks = [NS(type="thinking", thinking="Planning which tools to use.", signature="sig")]   # real replies start like this
+        blocks += [NS(type="tool_use", id=f"tu_{rnd}_{i}", name=n, input=a) for i, (n, a) in enumerate(step)]
+        assert "tool_choice" not in kw or kw["tool_choice"]["type"] == "auto", "forced tool use is not allowed with thinking"
         return NS(content=blocks, stop_reason="tool_use",
                   usage=NS(input_tokens=1200, output_tokens=180, cache_read_input_tokens=5200, cache_creation_input_tokens=0))
