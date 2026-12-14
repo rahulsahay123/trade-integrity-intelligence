@@ -118,3 +118,10 @@ def test_errors_are_explained_without_naming_technology():
     assert "access key" in r.error and not TECH.search(r.error)
     r = assistant.ask("q2 unique", Session(ROLES["global"]), llm=Boom(BadRequestError("Your credit balance is too low")), use_cache=False)
     assert "credit" in r.error and not TECH.search(r.error)
+
+
+def test_plain_text_answer_is_sent_back_for_the_answer_form():
+    llm = FakeLLM()
+    r = assistant.ask("plain text first please", Session(ROLES["global"]), llm=llm, use_cache=False)
+    assert r.statements and r.statements[0]["check"] == "Verified"     # "30.0 points" now read as percentage points
+    assert llm.calls == 3 and r.followups

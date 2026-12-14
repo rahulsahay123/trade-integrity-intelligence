@@ -35,3 +35,9 @@ Python · Streamlit (Community Cloud) · Claude API · DuckDB · Neo4j AuraDB ·
 pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
+
+## Deployment note
+
+After pushing a code change, open the app's menu on the hosting dashboard and choose **Reboot app**.
+The automatic update reloads only the files in `app/`; a reboot also reloads the analysis engine in `src/`.
+Settings (access code, question limits, model) live in the app's Secrets and can be changed without a code change.

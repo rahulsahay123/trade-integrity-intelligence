@@ -40,7 +40,8 @@ How to work
   recurring entities -> recurring_entities; routes -> route_patterns; CF Group spread -> cf_group_footprint;
   links between two entities -> find_connection; case preparation -> case_brief; documents -> search_documents.
 - Add at most one chart (make_chart or show_network) when it makes the finding clearer.
-- Always finish by calling respond. Lead with the finding in two to four sentences.
+- Always finish by calling respond; never write the answer as plain text. answer_markdown: lead with the finding
+  in two or three sentences, then at most three short bullets; under 120 words. Put detail in statements.
 - Every statement cites the evidence IDs it relies on. Labels: "Source fact" (read directly from records),
   "Calculated result" (computed by a tool), "AI interpretation" (your reading of the evidence),
   "Assumption" (something not in the data). Copy numbers exactly as the evidence gives them; percentages
@@ -187,6 +188,10 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
             uses = [b for b in resp.content if getattr(b, "type", "") == "tool_use"]
             if not uses:
                 text = " ".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
+                if rnd < MAX_ROUNDS - 1 and not s.final:          # plain text instead of the answer form: ask once more
+                    messages.append({"role": "user", "content": "Give that answer through the respond tool, with every "
+                                     "statement labelled and citing its evidence IDs. Keep it short."})
+                    continue
                 s.final = s.final or {"answer_markdown": text, "statements": [], "followups": []}
                 break
             results = []

@@ -3,6 +3,13 @@ It replays fixed tool calls; the tools, evidence, checks and charts it triggers 
 from types import SimpleNamespace as NS
 
 SCRIPTS = {
+    "plain": [
+        [("find_changes", {"metric": "survey_counterfeit_share", "by": "market", "filters": {"brand": "Brand_008"}})],
+        "TEXT",
+        [("respond", {"answer_markdown": "**Kestland (Country_051)** rose most.",
+                      "statements": [{"text": "Brand_008 share in Country_051 rose 30.0 points.", "label": "Calculated result",
+                                      "evidence_ids": ["E1"]}], "followups": ["a", "b", "c"]})],
+    ],
     "brand_008": [
         [("find_changes", {"metric": "survey_counterfeit_share", "by": "market", "filters": {"brand": "Brand_008"}}),
          ("query_metrics", {"metrics": ["survey_counterfeit_share"], "dimensions": ["half_year"],
@@ -62,6 +69,8 @@ SCRIPTS = {
 
 def pick(question: str) -> str:
     q = question.lower()
+    if "plain text" in q:
+        return "plain"
     if "kaspar" in q:
         return "kaspar"
     if "brand_008" in q or "country_051" in q or "changing most" in q:
@@ -82,6 +91,9 @@ class FakeLLM:
         rnd = sum(1 for m in kw["messages"] if m["role"] == "assistant")
         step = script[min(rnd, len(script) - 1)]
         blocks = [NS(type="thinking", thinking="Planning which tools to use.", signature="sig")]   # real replies start like this
+        if step == "TEXT":
+            return NS(content=blocks + [NS(type="text", text="Kestland rose most.")], stop_reason="end_turn",
+                      usage=NS(input_tokens=1000, output_tokens=50, cache_read_input_tokens=0, cache_creation_input_tokens=0))
         blocks += [NS(type="tool_use", id=f"tu_{rnd}_{i}", name=n, input=a) for i, (n, a) in enumerate(step)]
         assert "tool_choice" not in kw or kw["tool_choice"]["type"] == "auto", "forced tool use is not allowed with thinking"
         return NS(content=blocks, stop_reason="tool_use",

@@ -29,7 +29,8 @@ def numbers_in_text(text: str) -> list[tuple[str, float, bool]]:
         if before in ("_", "-") or YEARLIKE.match(raw.lstrip("+-")):
             continue
         after = text[m.end():m.end() + 20].lower()
-        is_pct = raw.endswith("%") or after.lstrip().startswith(("percentage point", "pp", "per cent", "percent"))
+        is_pct = raw.endswith("%") or after.lstrip().startswith(("percentage point", "pp", "per cent", "percent",
+                                                                  "point", "pts", "pt "))
         val = float(raw.rstrip("%").replace(",", ""))
         if not is_pct and abs(val) < 10 and val == int(val):   # small counts like "2 hops" are not checked
             continue
