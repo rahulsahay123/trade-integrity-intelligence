@@ -3,6 +3,13 @@ It replays fixed tool calls; the tools, evidence, checks and charts it triggers 
 from types import SimpleNamespace as NS
 
 SCRIPTS = {
+    "stringified": [
+        [("find_changes", {"metric": "survey_counterfeit_share", "by": "market", "filters": {"brand": "Brand_008"}})],
+        [("respond", {"answer_markdown": "**Kestland (Country_051)** rose most.",
+                      "statements": '[{"text": "Brand_008 share in Country_051 rose 30.0 points.", '
+                                    '"label": "Calculated result", "evidence_ids": "E1"}]',
+                      "followups": '["Which Counterfeit Group is behind it?", "How does it reach Country_051?"]'})],
+    ],
     "cutoff": [
         [("find_changes", {"metric": "survey_counterfeit_share", "by": "market", "filters": {"brand": "Brand_008"}})],
         [("respond", {"answer_markdown": "**Kestland (Country_051)** rose most."})],      # truncated: no statements
@@ -80,6 +87,8 @@ def pick(question: str) -> str:
         return "plain"
     if "cut off" in q:
         return "cutoff"
+    if "as text" in q:
+        return "stringified"
     if "kaspar" in q:
         return "kaspar"
     if "brand_008" in q or "country_051" in q or "changing most" in q:

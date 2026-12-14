@@ -152,9 +152,40 @@ def execute(name: str, a: dict, s: Session) -> dict:
         s.figures.append({"kind": "network", "focus": i, "hops": max(1, min(int(a.get("hops", 2)), 3)), "title": a["title"]})
         return {"ok": True, "focus": graph.disp(G, i), "figure": len(s.figures)}
     if name == "respond":
-        s.final = a
+        s.final = normalise_answer(a)
         return {"ok": True}
     return {"error": f"Unknown tool {name}"}
+
+
+def _as_list(v):
+    """Models sometimes send a list as JSON text; accept both."""
+    if isinstance(v, str):
+        try:
+            v = json.loads(v)
+        except ValueError:
+            return [v] if v.strip() else []
+    if isinstance(v, dict):
+        v = [v]
+    return v if isinstance(v, list) else []
+
+
+def normalise_answer(a: dict) -> dict:
+    a = dict(a or {})
+    stm = []
+    for x in _as_list(a.get("statements")):
+        if isinstance(x, str):
+            x = {"text": x, "label": "AI interpretation", "evidence_ids": []}
+        if isinstance(x, dict) and x.get("text"):
+            ids = x.get("evidence_ids", [])
+            ids = [i.strip() for i in ids.replace(";", ",").split(",")] if isinstance(ids, str) else list(ids or [])
+            stm.append({"text": str(x["text"]), "label": x.get("label") or "AI interpretation",
+                        "evidence_ids": [str(i) for i in ids if str(i).strip()]})
+    a["statements"] = stm
+    a["followups"] = [str(f) for f in _as_list(a.get("followups")) if str(f).strip()]
+    for k in ("answer_markdown", "limitations", "clarifying_question"):
+        if a.get(k) is not None and not isinstance(a[k], str):
+            a[k] = str(a[k])
+    return a
 
 
 def _make_chart(a, s):

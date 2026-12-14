@@ -131,3 +131,9 @@ def test_incomplete_answer_form_is_requested_again():
     llm = FakeLLM()
     r = assistant.ask("answer gets cut off", Session(ROLES["global"]), llm=llm, use_cache=False)
     assert r.statements and r.followups and llm.calls == 3
+
+
+def test_statements_sent_as_text_are_accepted():
+    r = assistant.ask("statements sent as text", Session(ROLES["global"]), llm=FakeLLM(), use_cache=False)
+    assert r.statements[0]["check"] == "Verified" and r.statements[0]["evidence_ids"] == ["E1"]
+    assert len(r.followups) == 2

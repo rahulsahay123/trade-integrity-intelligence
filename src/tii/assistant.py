@@ -224,8 +224,13 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
 
     f = s.final or {"answer_markdown": "I could not complete an answer for this question. Please try rephrasing it.",
                     "statements": [], "followups": []}
+    f = T.normalise_answer(f)
     res.answer = f.get("answer_markdown", "")
-    res.statements = s.ledger.verify(f.get("statements", []))
+    try:
+        res.statements = s.ledger.verify(f.get("statements", []))
+    except Exception as exc:                       # never let a malformed answer break the page
+        print(f"[assistant] statement check skipped: {type(exc).__name__}: {str(exc)[:200]}", file=sys.stderr, flush=True)
+        res.statements = []
     res.unmatched_numbers = s.ledger.verify_answer(res.answer)
     res.limitations = f.get("limitations", "") or ""
     res.followups = (f.get("followups") or [])[:3]
