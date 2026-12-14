@@ -113,7 +113,8 @@ def graph_frames() -> tuple[pd.DataFrame, pd.DataFrame]:
     # documents
     by_name = {n.lower(): i for i, n in zip(ent.entity_id, ent.entity_name)}
     for r in query("SELECT * FROM document_register").itertuples():
-        node(r.doc_id, "Document", r.doc_type, r.record_origin, file_name=r.file_name, pages=int(r.pages))
+        node(r.doc_id, "Document", r.doc_id, r.record_origin, file_name=r.file_name, pages=int(r.pages), doc_type=r.doc_type)
+        nodes[r.doc_id]["display_name"] = r.doc_type
         for key, label in [(r.event_key, "Event"), (r.shipment_id, "Shipment"), (r.case_id, "Case"), (r.cf_group, "CFGroup")]:
             if key and key in nodes:
                 edge(r.doc_id, key, "DESCRIBES", "document register")

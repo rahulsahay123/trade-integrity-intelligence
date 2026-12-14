@@ -1,0 +1,37 @@
+# Visual theme. Every colour here was checked:
+# - chart palette: colour-blind safe and distinct (dataviz validator, light mode, white surface);
+#   slots 2-6 are below 3:1 against white, so every chart carries direct labels and a data table;
+# - text and buttons: WCAG AA contrast (4.5:1 or better) on their backgrounds.
+ui:
+  ink: "#1B2A41"          # body text (14.4:1 on white)
+  ink_secondary: "#5B6B82" # secondary text (5.4:1 on white)
+  page: "#F7F8FA"
+  surface: "#FFFFFF"
+  header: "#1B2A41"       # white text on it: 14.4:1
+  header_subtitle: "#C9D3E3"
+  accent: "#0F766E"       # buttons and links (5.5:1 with white)
+  highlight: "#D97706"    # accent bars only, never text
+  border: "#D5DBE5"       # decorative card outline
+  gridline: "#E7E7E7"
+  axis: "#C2C2C2"
+chart_categorical: ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17"]
+origin:                    # first three slots: pass all-pairs colour-blind checks
+  client extract: "#257de0"
+  synthetic: "#f47230"
+  simulated (CIP): "#00b894"
+statement_labels:          # chip background, chip text
+  Source fact: ["#1757ac", "#FFFFFF"]
+  Calculated result: ["#0F766E", "#FFFFFF"]
+  AI interpretation: ["#5B3FD1", "#FFFFFF"]
+  Assumption: ["#f2a600", "#0b0b0b"]
+check_status:              # text colour plus icon, never colour alone
+  Verified: ["#006c10", "check"]
+  Evidence cited: ["#1757ac", "info"]
+  Interpretation: ["#5B6B82", "info"]
+  No evidence cited: ["#B42318", "warning"]
+  Number not found: ["#B42318", "warning"]
+verdict:
+  Corresponds: "#006c10"
+  Diverges: "#8A5A00"
+  Insufficient evidence: "#5B6B82"
+sequential_blue: ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]

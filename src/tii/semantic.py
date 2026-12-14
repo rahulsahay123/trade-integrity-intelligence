@@ -154,7 +154,7 @@ def _verdict(df, metric, r):
     early, late = df.events_with_counterfeit.iloc[:k].mean(), df.events_with_counterfeit.iloc[-k:].mean()
     up_s, up_e = change >= r["material_change"], late >= max(1, early) * r["enforcement_rise_ratio"]
     label = model()["metrics"][metric]["label"].lower()
-    reasons += [f"Survey {label} moved {change:+.1%} from first to last period.",
+    reasons += [f"Survey {label} moved {change * 100:+.1f} percentage points from first to last period.",
                 f"Enforcement events with counterfeit samples per period: {early:.1f} early, {late:.1f} late."]
     if total < r["min_events_total"]:
         reasons.append("Very few enforcement events, so enforcement cannot confirm or contradict the survey.")
