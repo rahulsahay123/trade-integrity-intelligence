@@ -1,0 +1,64 @@
+# Semantic model: governed business definitions used by every answer.
+# The assistant never writes SQL for metrics. It chooses metrics, dimensions and filters
+# from this file; src/tii/semantic.py builds the SQL. Definitions with status "placeholder"
+# must be confirmed by the data owner and are flagged in every answer that uses them.
+
+entities:
+  survey:
+    view: v_survey
+    key: pack_id
+    source: Market Pack Survey (MPS)
+    grain: one row per collected empty pack
+  event:
+    view: v_event
+    key: event_key
+    source: Enforcement and Forensic Records (EFR)
+    grain: one row per enforcement or intelligence event
+  sample:
+    view: v_sample
+    key: sample_key
+    source: Enforcement and Forensic Records (EFR)
+    grain: one row per product sample, with its event's attributes
+
+dimensions:
+  market:            {column: country, entities: [survey, event, sample], synonyms: [country, market, territory]}
+  region:            {column: region, entities: [survey, event, sample]}
+  year:              {column: year, entities: [survey, event, sample]}
+  quarter:           {column: quarter, entities: [survey, event, sample]}
+  half_year:         {column: half_year, entities: [survey, event, sample], description: Common period for comparing survey waves (May and November) with enforcement data.}
+  wave:              {column: wave_id, entities: [survey], synonyms: [survey wave]}
+  brand:             {column: brand, entities: [survey, sample]}
+  brand_variant:     {column: brand_variant, entities: [survey, sample], synonyms: [variant, differentiator]}
+  cf_group:          {column: cf_group, entities: [survey, event, sample], synonyms: [counterfeit group, CF group], description: Counterfeit Group assigned by forensics; the existing link between survey and enforcement data.}
+  authenticity:      {column: genuine_vs_counterfeit, entities: [survey], synonyms: [genuine, counterfeit]}
+  domestic_flag:     {column: domestic_flag, entities: [survey], synonyms: [domestic, non-domestic, contraband]}
+  country_of_origin: {column: country_of_origin, entities: [survey]}
+  trademark_owner:   {column: trademark_owner, entities: [survey]}
+  event_type:        {column: event_type, entities: [event, sample]}
+  transport_means:   {column: transport_means, entities: [event, sample]}
+  forensic_class:    {column: forensic_class, entities: [sample], synonyms: [sample result]}
+  product_category:  {column: product_category, entities: [survey, sample]}
+  category_group:    {column: category_group, entities: [sample]}
+  cf_origin_country: {column: cf_origin_country, entities: [sample], synonyms: [suspected origin]}
+  data_origin:       {column: record_origin, entities: [survey, event, sample], synonyms: [origin, provenance]}
+
+metrics:
+  survey_packs:              {entity: survey, sql: "count(*)", label: Packs collected, status: proposed, description: Number of empty packs collected.}
+  survey_counterfeit_share:  {entity: survey, sql: "avg(CASE WHEN genuine_vs_counterfeit = 'Counterfeit' THEN 1.0 ELSE 0 END)", label: Counterfeit share, format: percent, status: proposed, description: Counterfeit packs divided by packs collected.}
+  survey_non_domestic_share: {entity: survey, sql: "avg(CASE WHEN domestic_flag = 'Non-domestic' THEN 1.0 ELSE 0 END)", label: Non-domestic share, format: percent, status: proposed, description: Packs whose country of origin differs from the market, divided by packs collected.}
+  survey_illicit_white_share: {entity: survey, sql: "avg(CASE WHEN trademark_owner = 'Unknown' THEN 1.0 ELSE 0 END)", label: Illicit-white share, format: percent, status: proposed, description: Packs of brands with no legitimate owner in the market.}
+  survey_illicit_incidence:  {entity: survey, sql: "avg(CASE WHEN genuine_vs_counterfeit = 'Counterfeit' OR domestic_flag = 'Non-domestic' THEN 1.0 ELSE 0 END)", label: Illicit incidence (placeholder), format: percent, status: placeholder, description: Counterfeit or non-domestic packs divided by packs collected. Placeholder until the data owner supplies the official definition.}
+  events:                    {entity: event, sql: "count(DISTINCT event_key)", label: Enforcement events, status: proposed, description: Events of any type.}
+  seizure_events:            {entity: event, sql: "count(DISTINCT CASE WHEN event_type IN ('Seizure', 'Temporary Detention', 'Factory Raid') THEN event_key END)", label: Seizure-type events, status: proposed, description: Seizures, temporary detentions and factory raids.}
+  quantity_seized:           {entity: event, sql: "sum(quantity)", label: Quantity seized (unit to confirm), status: placeholder, description: Sum of event quantities. Unit not stated in the source (see DQ15); sticks assumed for cigarettes.}
+  samples:                   {entity: sample, sql: "count(DISTINCT sample_key)", label: Samples, status: proposed, description: Product samples of any result.}
+  counterfeit_samples:       {entity: sample, sql: "count(DISTINCT CASE WHEN forensic_class = 'Counterfeit' THEN sample_key END)", label: Counterfeit samples, status: proposed, description: Samples with a counterfeit forensic result.}
+  events_with_counterfeit:   {entity: sample, sql: "count(DISTINCT CASE WHEN forensic_class = 'Counterfeit' THEN event_key END)", label: Events with counterfeit samples, status: proposed, description: Events where at least one sample was counterfeit.}
+
+# Rules for comparing survey and enforcement data (business question 2). Placeholders to tune.
+comparison_rules:
+  period: half_year
+  min_packs_per_period: 50
+  min_events_total: 3
+  material_change: 0.05      # 5 percentage points
+  enforcement_rise_ratio: 1.5
