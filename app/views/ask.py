@@ -88,8 +88,7 @@ def _answer(turn, idx, last):
     res = turn["result"]
     with st.chat_message("assistant", avatar=":material/insights:"):
         if res.error:
-            st.warning("The assistant could not answer this question just now. Please try again in a moment."
-                       if res.error != "offline" else "The assistant is not connected in this environment.")
+            st.warning(res.error if res.error != "offline" else "The assistant is not connected in this environment.")
             return
         st.markdown(res.answer)
         if res.clarifying_question:

@@ -14,6 +14,7 @@ per-session question cap enforced by the app.
 from __future__ import annotations
 import hashlib
 import json
+import sys
 import time
 from dataclasses import dataclass, field
 
@@ -108,6 +109,26 @@ def cache_key(question: str, s: T.Session, memory: list) -> str:
     return hashlib.sha256((q + "|" + ctx).encode()).hexdigest()
 
 
+def explain_error(exc) -> str:
+    """Plain-language reason for the person running the demo; never names the provider or product."""
+    name, msg = type(exc).__name__, str(exc).lower()
+    if name == "AuthenticationError" or "invalid x-api-key" in msg:
+        return "The assistant's access key was not accepted. Check the key in the app's secrets."
+    if "credit balance" in msg or "billing" in msg:
+        return "The assistant account has no remaining credit. Add credit, then try again."
+    if name == "NotFoundError" or "model" in msg and "not" in msg:
+        return "The configured assistant model is not available to this account. Check the model name in the app's secrets."
+    if name == "PermissionDeniedError":
+        return "The assistant account does not have permission for this request."
+    if name in ("RateLimitError", "OverloadedError", "InternalServerError") or "overloaded" in msg:
+        return "The assistant is busy just now. Please try again in a minute."
+    if name in ("APIConnectionError", "APITimeoutError"):
+        return "The assistant could not be reached. Please try again in a moment."
+    if name == "BadRequestError":
+        return "The assistant rejected the request. The details are in the app logs."
+    return "The assistant could not answer this question just now. The details are in the app logs."
+
+
 def _tools_payload() -> list:
     tl = [dict(t) for t in T.TOOLS]
     tl[-1] = {**tl[-1], "cache_control": {"type": "ephemeral"}}    # caches system + all tool definitions
@@ -188,7 +209,8 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
             if s.final:
                 break
     except Exception as exc:
-        res.error = type(exc).__name__
+        res.error = explain_error(exc)
+        print(f"[assistant] {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)   # app logs only
         res.usage, res.seconds = usage, round(time.time() - t0, 1)
         return res
 

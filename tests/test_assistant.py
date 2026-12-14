@@ -106,3 +106,15 @@ def test_daily_limit_blocks_new_but_not_saved_questions(monkeypatch):
     assert at.session_state["questions_used"] == 1
     at.chat_input[0].set_value("A brand new question about routes").run()
     assert any("allowance" in w.value for w in at.warning)
+
+
+def test_errors_are_explained_without_naming_technology():
+    class AuthenticationError(Exception): ...
+    class BadRequestError(Exception): ...
+    class Boom:
+        def __init__(self, exc): self.exc, self.messages = exc, self
+        def create(self, **kw): raise self.exc
+    r = assistant.ask("q1 unique", Session(ROLES["global"]), llm=Boom(AuthenticationError("invalid x-api-key")), use_cache=False)
+    assert "access key" in r.error and not TECH.search(r.error)
+    r = assistant.ask("q2 unique", Session(ROLES["global"]), llm=Boom(BadRequestError("Your credit balance is too low")), use_cache=False)
+    assert "credit" in r.error and not TECH.search(r.error)
