@@ -1,0 +1,47 @@
+shipment_id,routing_type,location,routing_country,source_row,source_file,record_origin
+Transport_038,Loading,Location_005,Country_001,"2, 3, 4, 5",EFR_Transport.xlsx,client extract
+Transport_001,Loading,Location_004,Country_001,"6, 7",EFR_Transport.xlsx,client extract
+Transport_016,Loading,Location_007,Country_001,"8, 9, 10, 11",EFR_Transport.xlsx,client extract
+Transport_033,Loading,Location_002,Country_001,"12, 13, 14, 15, 16",EFR_Transport.xlsx,client extract
+Transport_015,Loading,Location_003,Country_001,"17, 18, 19, 20",EFR_Transport.xlsx,client extract
+Transport_025,Loading,Location_007,Country_001,"21, 22, 23, 24",EFR_Transport.xlsx,client extract
+Transport_009,Discharge,Location_002,Country_001,"25, 26, 27, 28, 29, 30, 31, 32",EFR_Transport.xlsx,client extract
+Transport_004,Loading,Location_004,Country_001,"33, 34, 35, 36, 37, 38, 39",EFR_Transport.xlsx,client extract
+Transport_026,Discharge,Location_006,Country_001,"40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54",EFR_Transport.xlsx,client extract
+Transport_031,Loading,Location_001,Country_001,"55, 56, 57, 58",EFR_Transport.xlsx,client extract
+Transport_041,Loading,Location_002,Country_001,"59, 60, 61, 62",EFR_Transport.xlsx,client extract
+Transport_045,Loading,Location_004,Country_001,"63, 64, 65, 66",EFR_Transport.xlsx,client extract
+Transport_044,Loading,Location_003,Country_001,"67, 68",EFR_Transport.xlsx,client extract
+Transport_018,Loading,Location_005,Country_001,"69, 70, 71, 72",EFR_Transport.xlsx,client extract
+Transport_019,Loading,Location_004,Country_001,"73, 74, 75, 76",EFR_Transport.xlsx,client extract
+Transport_040,Loading,Location_007,Country_001,"77, 78, 79, 80",EFR_Transport.xlsx,client extract
+Transport_008,Loading,Location_004,Country_001,"81, 82, 83, 84, 85, 86",EFR_Transport.xlsx,client extract
+Transport_010,Loading,Location_002,Country_001,"87, 88, 89, 90",EFR_Transport.xlsx,client extract
+Transport_003,Loading,Location_007,Country_001,"91, 92, 93, 94",EFR_Transport.xlsx,client extract
+Transport_042,Transshipment,Location_005,Country_001,"95, 97, 98, 99",EFR_Transport.xlsx,client extract
+Transport_042,Loading,Location_003,Country_001,"96, 100",EFR_Transport.xlsx,client extract
+Transport_028,Loading,Location_007,Country_001,"101, 102, 103, 104",EFR_Transport.xlsx,client extract
+Transport_011,Loading,Location_004,Country_001,"105, 106, 107, 108, 109, 110, 111",EFR_Transport.xlsx,client extract
+Transport_021,Loading,Location_007,Country_001,"112, 113, 114, 115, 116",EFR_Transport.xlsx,client extract
+Transport_014,Loading,Location_003,Country_001,"117, 118",EFR_Transport.xlsx,client extract
+Transport_023,Loading,Location_007,Country_001,"119, 120, 121, 122",EFR_Transport.xlsx,client extract
+Transport_037,Loading,Location_005,Country_001,"123, 124, 125, 126",EFR_Transport.xlsx,client extract
+Transport_012,Loading,Location_005,Country_001,"127, 128, 129, 130",EFR_Transport.xlsx,client extract
+Transport_017,Loading,Location_004,Country_001,"131, 132, 133, 134",EFR_Transport.xlsx,client extract
+Transport_043,Loading,Location_007,Country_001,"135, 136, 137, 138",EFR_Transport.xlsx,client extract
+Transport_029,Loading,Location_004,Country_001,"139, 140",EFR_Transport.xlsx,client extract
+Transport_007,Loading,Location_005,Country_001,"141, 142, 143, 144",EFR_Transport.xlsx,client extract
+Transport_024,Loading,Location_004,Country_001,"145, 146, 147, 148, 149, 150",EFR_Transport.xlsx,client extract
+Transport_005,Loading,Location_004,Country_001,"151, 152, 153, 154",EFR_Transport.xlsx,client extract
+Transport_022,Loading,Location_007,Country_001,"155, 156, 157, 158",EFR_Transport.xlsx,client extract
+Transport_006,Loading,Location_003,Country_001,"159, 160",EFR_Transport.xlsx,client extract
+Transport_035,Loading,Location_004,Country_001,"161, 162, 163, 164",EFR_Transport.xlsx,client extract
+Transport_002,Loading,Location_005,Country_001,"165, 166, 167, 168",EFR_Transport.xlsx,client extract
+Transport_030,Loading,Location_004,Country_001,"169, 170, 171, 172",EFR_Transport.xlsx,client extract
+Transport_039,Loading,Location_004,Country_001,"173, 174, 175, 176",EFR_Transport.xlsx,client extract
+Transport_013,Loading,Location_007,Country_001,"177, 178, 179, 180",EFR_Transport.xlsx,client extract
+Transport_034,Loading,Location_007,Country_001,"181, 182",EFR_Transport.xlsx,client extract
+Transport_020,Loading,Location_003,Country_001,"183, 184, 185, 186, 187, 188, 189",EFR_Transport.xlsx,client extract
+Transport_036,Loading,Location_003,Country_001,"190, 191, 192, 193",EFR_Transport.xlsx,client extract
+Transport_027,Loading,Location_005,Country_001,"194, 195, 196, 197",EFR_Transport.xlsx,client extract
+Transport_032,Loading,Location_007,Country_001,"198, 199, 200, 201",EFR_Transport.xlsx,client extract

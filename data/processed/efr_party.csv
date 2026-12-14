@@ -1,0 +1,201 @@
+shipment_id,organization_role,organization,source_file,source_row,record_origin
+Transport_038,Consignee,Organization_013,EFR_Transport.xlsx,2,client extract
+Transport_038,Carrier,Organization_079,EFR_Transport.xlsx,3,client extract
+Transport_038,Consignor (Shipper),Organization_053,EFR_Transport.xlsx,4,client extract
+Transport_038,Other,,EFR_Transport.xlsx,5,client extract
+Transport_001,Carrier,Organization_023,EFR_Transport.xlsx,6,client extract
+Transport_001,Other,,EFR_Transport.xlsx,7,client extract
+Transport_016,Carrier,Organization_079,EFR_Transport.xlsx,8,client extract
+Transport_016,Other,,EFR_Transport.xlsx,9,client extract
+Transport_016,Consignee,Organization_019,EFR_Transport.xlsx,10,client extract
+Transport_016,Consignor (Shipper),Organization_065,EFR_Transport.xlsx,11,client extract
+Transport_033,Carrier,Organization_080,EFR_Transport.xlsx,12,client extract
+Transport_033,Other,,EFR_Transport.xlsx,13,client extract
+Transport_033,Consignor (Shipper),Organization_026,EFR_Transport.xlsx,14,client extract
+Transport_033,Notify Party,Organization_010,EFR_Transport.xlsx,15,client extract
+Transport_033,Consignee,Organization_040,EFR_Transport.xlsx,16,client extract
+Transport_015,Carrier,Organization_070,EFR_Transport.xlsx,17,client extract
+Transport_015,Consignee,Organization_077,EFR_Transport.xlsx,18,client extract
+Transport_015,Consignor (Shipper),Organization_035,EFR_Transport.xlsx,19,client extract
+Transport_015,Other,,EFR_Transport.xlsx,20,client extract
+Transport_025,Carrier,Organization_055,EFR_Transport.xlsx,21,client extract
+Transport_025,Other,,EFR_Transport.xlsx,22,client extract
+Transport_025,Consignor (Shipper),Organization_015,EFR_Transport.xlsx,23,client extract
+Transport_025,Consignee,Organization_006,EFR_Transport.xlsx,24,client extract
+Transport_009,Other,,EFR_Transport.xlsx,25,client extract
+Transport_009,Consignor (Shipper),Organization_059,EFR_Transport.xlsx,26,client extract
+Transport_009,Consignor (Shipper),Organization_059,EFR_Transport.xlsx,27,client extract
+Transport_009,Other,,EFR_Transport.xlsx,28,client extract
+Transport_009,Carrier,Organization_068,EFR_Transport.xlsx,29,client extract
+Transport_009,Consignee,Organization_027,EFR_Transport.xlsx,30,client extract
+Transport_009,Carrier,Organization_068,EFR_Transport.xlsx,31,client extract
+Transport_009,Consignee,Organization_027,EFR_Transport.xlsx,32,client extract
+Transport_004,Consignee,Organization_073,EFR_Transport.xlsx,33,client extract
+Transport_004,Consignee,Organization_073,EFR_Transport.xlsx,34,client extract
+Transport_004,Carrier,Organization_038,EFR_Transport.xlsx,35,client extract
+Transport_004,Consignee,Organization_073,EFR_Transport.xlsx,36,client extract
+Transport_004,Consignor (Shipper),Organization_044,EFR_Transport.xlsx,37,client extract
+Transport_004,Consignor (Shipper),Organization_044,EFR_Transport.xlsx,38,client extract
+Transport_004,Carrier,Organization_038,EFR_Transport.xlsx,39,client extract
+Transport_026,Forwarding Agent,Organization_020,EFR_Transport.xlsx,40,client extract
+Transport_026,Carrier,Organization_054,EFR_Transport.xlsx,41,client extract
+Transport_026,Consignor (Shipper),Organization_041,EFR_Transport.xlsx,42,client extract
+Transport_026,Forwarding Agent,Organization_020,EFR_Transport.xlsx,43,client extract
+Transport_026,Other,,EFR_Transport.xlsx,44,client extract
+Transport_026,Other,,EFR_Transport.xlsx,45,client extract
+Transport_026,Consignor (Shipper),Organization_041,EFR_Transport.xlsx,46,client extract
+Transport_026,Carrier,Organization_054,EFR_Transport.xlsx,47,client extract
+Transport_026,Consignee,Organization_027,EFR_Transport.xlsx,48,client extract
+Transport_026,Other,,EFR_Transport.xlsx,49,client extract
+Transport_026,Consignee,Organization_027,EFR_Transport.xlsx,50,client extract
+Transport_026,Consignee,Organization_027,EFR_Transport.xlsx,51,client extract
+Transport_026,Carrier,Organization_054,EFR_Transport.xlsx,52,client extract
+Transport_026,Forwarding Agent,Organization_020,EFR_Transport.xlsx,53,client extract
+Transport_026,Consignor (Shipper),Organization_041,EFR_Transport.xlsx,54,client extract
+Transport_031,Consignee,Organization_003,EFR_Transport.xlsx,55,client extract
+Transport_031,Forwarding Agent,Organization_074,EFR_Transport.xlsx,56,client extract
+Transport_031,Consignor (Shipper),Organization_002,EFR_Transport.xlsx,57,client extract
+Transport_031,Other,,EFR_Transport.xlsx,58,client extract
+Transport_041,Other,,EFR_Transport.xlsx,59,client extract
+Transport_041,Consignee,Organization_014,EFR_Transport.xlsx,60,client extract
+Transport_041,Carrier,Organization_079,EFR_Transport.xlsx,61,client extract
+Transport_041,Consignor (Shipper),Organization_071,EFR_Transport.xlsx,62,client extract
+Transport_045,Consignee,Organization_049,EFR_Transport.xlsx,63,client extract
+Transport_045,Consignor (Shipper),Organization_015,EFR_Transport.xlsx,64,client extract
+Transport_045,Carrier,Organization_080,EFR_Transport.xlsx,65,client extract
+Transport_045,Other,,EFR_Transport.xlsx,66,client extract
+Transport_044,Carrier,Organization_061,EFR_Transport.xlsx,67,client extract
+Transport_044,Other,,EFR_Transport.xlsx,68,client extract
+Transport_018,Other,,EFR_Transport.xlsx,69,client extract
+Transport_018,Carrier,Organization_046,EFR_Transport.xlsx,70,client extract
+Transport_018,Other,,EFR_Transport.xlsx,71,client extract
+Transport_018,Carrier,Organization_046,EFR_Transport.xlsx,72,client extract
+Transport_019,Carrier,Organization_048,EFR_Transport.xlsx,73,client extract
+Transport_019,Consignee,Organization_036,EFR_Transport.xlsx,74,client extract
+Transport_019,Consignor (Shipper),Organization_083,EFR_Transport.xlsx,75,client extract
+Transport_019,Other,,EFR_Transport.xlsx,76,client extract
+Transport_040,Consignor (Shipper),Organization_063,EFR_Transport.xlsx,77,client extract
+Transport_040,Consignee,Organization_012,EFR_Transport.xlsx,78,client extract
+Transport_040,Other,,EFR_Transport.xlsx,79,client extract
+Transport_040,Carrier,Organization_055,EFR_Transport.xlsx,80,client extract
+Transport_008,Other,,EFR_Transport.xlsx,81,client extract
+Transport_008,Consignor (Shipper),Organization_067,EFR_Transport.xlsx,82,client extract
+Transport_008,Carrier,Organization_024,EFR_Transport.xlsx,83,client extract
+Transport_008,Other,,EFR_Transport.xlsx,84,client extract
+Transport_008,Consignor (Shipper),Organization_067,EFR_Transport.xlsx,85,client extract
+Transport_008,Carrier,Organization_024,EFR_Transport.xlsx,86,client extract
+Transport_010,Carrier,Organization_079,EFR_Transport.xlsx,87,client extract
+Transport_010,Consignee,Organization_082,EFR_Transport.xlsx,88,client extract
+Transport_010,Other,,EFR_Transport.xlsx,89,client extract
+Transport_010,Consignor (Shipper),Organization_042,EFR_Transport.xlsx,90,client extract
+Transport_003,Other,,EFR_Transport.xlsx,91,client extract
+Transport_003,Consignee,Organization_066,EFR_Transport.xlsx,92,client extract
+Transport_003,Consignor (Shipper),Organization_058,EFR_Transport.xlsx,93,client extract
+Transport_003,Carrier,Organization_080,EFR_Transport.xlsx,94,client extract
+Transport_042,Carrier,Organization_023,EFR_Transport.xlsx,95,client extract
+Transport_042,Consignor (Shipper),Organization_031,EFR_Transport.xlsx,96,client extract
+Transport_042,Consignor (Shipper),Organization_031,EFR_Transport.xlsx,97,client extract
+Transport_042,Other,,EFR_Transport.xlsx,98,client extract
+Transport_042,Consignee,Organization_036,EFR_Transport.xlsx,99,client extract
+Transport_042,Consignee,Organization_036,EFR_Transport.xlsx,100,client extract
+Transport_028,Consignor (Shipper),Organization_072,EFR_Transport.xlsx,101,client extract
+Transport_028,Other,,EFR_Transport.xlsx,102,client extract
+Transport_028,Consignee,Organization_007,EFR_Transport.xlsx,103,client extract
+Transport_028,Carrier,Organization_038,EFR_Transport.xlsx,104,client extract
+Transport_011,Consignor (Shipper),Organization_078,EFR_Transport.xlsx,105,client extract
+Transport_011,Other,,EFR_Transport.xlsx,106,client extract
+Transport_011,Consignee,Organization_001,EFR_Transport.xlsx,107,client extract
+Transport_011,Consignor (Shipper),Organization_078,EFR_Transport.xlsx,108,client extract
+Transport_011,Consignee,Organization_001,EFR_Transport.xlsx,109,client extract
+Transport_011,Carrier,Organization_023,EFR_Transport.xlsx,110,client extract
+Transport_011,Carrier,Organization_023,EFR_Transport.xlsx,111,client extract
+Transport_021,Carrier,Organization_045,EFR_Transport.xlsx,112,client extract
+Transport_021,Other,,EFR_Transport.xlsx,113,client extract
+Transport_021,Forwarding Agent,Organization_034,EFR_Transport.xlsx,114,client extract
+Transport_021,Consignor (Shipper),Organization_052,EFR_Transport.xlsx,115,client extract
+Transport_021,Consignee,Organization_008,EFR_Transport.xlsx,116,client extract
+Transport_014,Carrier,Organization_023,EFR_Transport.xlsx,117,client extract
+Transport_014,Other,,EFR_Transport.xlsx,118,client extract
+Transport_023,Consignor (Shipper),Organization_017,EFR_Transport.xlsx,119,client extract
+Transport_023,Consignee,Organization_057,EFR_Transport.xlsx,120,client extract
+Transport_023,Other,,EFR_Transport.xlsx,121,client extract
+Transport_023,Carrier,Organization_023,EFR_Transport.xlsx,122,client extract
+Transport_037,Carrier,Organization_023,EFR_Transport.xlsx,123,client extract
+Transport_037,Consignor (Shipper),Organization_036,EFR_Transport.xlsx,124,client extract
+Transport_037,Consignee,Organization_051,EFR_Transport.xlsx,125,client extract
+Transport_037,Other,,EFR_Transport.xlsx,126,client extract
+Transport_012,Consignor (Shipper),Organization_064,EFR_Transport.xlsx,127,client extract
+Transport_012,Other,,EFR_Transport.xlsx,128,client extract
+Transport_012,Consignee,Organization_076,EFR_Transport.xlsx,129,client extract
+Transport_012,Carrier,Organization_023,EFR_Transport.xlsx,130,client extract
+Transport_017,Carrier,Organization_018,EFR_Transport.xlsx,131,client extract
+Transport_017,Carrier,Organization_018,EFR_Transport.xlsx,132,client extract
+Transport_017,Other,,EFR_Transport.xlsx,133,client extract
+Transport_017,Other,,EFR_Transport.xlsx,134,client extract
+Transport_043,Carrier,Organization_080,EFR_Transport.xlsx,135,client extract
+Transport_043,,,EFR_Transport.xlsx,136,client extract
+Transport_043,Consignor (Shipper),Organization_005,EFR_Transport.xlsx,137,client extract
+Transport_043,Consignee,Organization_056,EFR_Transport.xlsx,138,client extract
+Transport_029,Carrier,Organization_032,EFR_Transport.xlsx,139,client extract
+Transport_029,Other,,EFR_Transport.xlsx,140,client extract
+Transport_007,Consignor (Shipper),Organization_023,EFR_Transport.xlsx,141,client extract
+Transport_007,Carrier,Organization_069,EFR_Transport.xlsx,142,client extract
+Transport_007,Other,,EFR_Transport.xlsx,143,client extract
+Transport_007,Consignee,Organization_081,EFR_Transport.xlsx,144,client extract
+Transport_024,Consignee,Organization_060,EFR_Transport.xlsx,145,client extract
+Transport_024,Carrier,Organization_039,EFR_Transport.xlsx,146,client extract
+Transport_024,Consignor (Shipper),Organization_028,EFR_Transport.xlsx,147,client extract
+Transport_024,Consignee,Organization_060,EFR_Transport.xlsx,148,client extract
+Transport_024,Consignor (Shipper),Organization_028,EFR_Transport.xlsx,149,client extract
+Transport_024,Carrier,Organization_039,EFR_Transport.xlsx,150,client extract
+Transport_005,Other,,EFR_Transport.xlsx,151,client extract
+Transport_005,Carrier,Organization_023,EFR_Transport.xlsx,152,client extract
+Transport_005,Consignor (Shipper),Organization_075,EFR_Transport.xlsx,153,client extract
+Transport_005,Consignee,Organization_029,EFR_Transport.xlsx,154,client extract
+Transport_022,Carrier,Organization_080,EFR_Transport.xlsx,155,client extract
+Transport_022,Other,,EFR_Transport.xlsx,156,client extract
+Transport_022,Consignor (Shipper),Organization_050,EFR_Transport.xlsx,157,client extract
+Transport_022,Consignee,Organization_016,EFR_Transport.xlsx,158,client extract
+Transport_006,Other,,EFR_Transport.xlsx,159,client extract
+Transport_006,Carrier,Organization_061,EFR_Transport.xlsx,160,client extract
+Transport_035,Other,,EFR_Transport.xlsx,161,client extract
+Transport_035,Carrier,Organization_048,EFR_Transport.xlsx,162,client extract
+Transport_035,Consignor (Shipper),Organization_063,EFR_Transport.xlsx,163,client extract
+Transport_035,Consignee,Organization_004,EFR_Transport.xlsx,164,client extract
+Transport_002,Carrier,Organization_023,EFR_Transport.xlsx,165,client extract
+Transport_002,Consignee,Organization_030,EFR_Transport.xlsx,166,client extract
+Transport_002,Other,,EFR_Transport.xlsx,167,client extract
+Transport_002,Consignor (Shipper),Organization_062,EFR_Transport.xlsx,168,client extract
+Transport_030,Consignor (Shipper),Organization_043,EFR_Transport.xlsx,169,client extract
+Transport_030,Carrier,Organization_023,EFR_Transport.xlsx,170,client extract
+Transport_030,Consignor (Shipper),Organization_043,EFR_Transport.xlsx,171,client extract
+Transport_030,Carrier,Organization_023,EFR_Transport.xlsx,172,client extract
+Transport_039,Consignor (Shipper),Organization_043,EFR_Transport.xlsx,173,client extract
+Transport_039,Carrier,Organization_023,EFR_Transport.xlsx,174,client extract
+Transport_039,Consignor (Shipper),Organization_043,EFR_Transport.xlsx,175,client extract
+Transport_039,Carrier,Organization_023,EFR_Transport.xlsx,176,client extract
+Transport_013,Consignee,Organization_009,EFR_Transport.xlsx,177,client extract
+Transport_013,Carrier,Organization_038,EFR_Transport.xlsx,178,client extract
+Transport_013,Consignor (Shipper),Organization_011,EFR_Transport.xlsx,179,client extract
+Transport_013,Other,,EFR_Transport.xlsx,180,client extract
+Transport_034,Other,,EFR_Transport.xlsx,181,client extract
+Transport_034,Carrier,Organization_080,EFR_Transport.xlsx,182,client extract
+Transport_020,Consignor (Shipper),Organization_011,EFR_Transport.xlsx,183,client extract
+Transport_020,Carrier,Organization_055,EFR_Transport.xlsx,184,client extract
+Transport_020,Consignor (Shipper),Organization_011,EFR_Transport.xlsx,185,client extract
+Transport_020,Consignee,Organization_047,EFR_Transport.xlsx,186,client extract
+Transport_020,Carrier,Organization_055,EFR_Transport.xlsx,187,client extract
+Transport_020,Consignee,Organization_047,EFR_Transport.xlsx,188,client extract
+Transport_020,Other,,EFR_Transport.xlsx,189,client extract
+Transport_036,Consignor (Shipper),Organization_022,EFR_Transport.xlsx,190,client extract
+Transport_036,Carrier,Organization_061,EFR_Transport.xlsx,191,client extract
+Transport_036,Other,,EFR_Transport.xlsx,192,client extract
+Transport_036,Consignee,Organization_037,EFR_Transport.xlsx,193,client extract
+Transport_027,Consignor (Shipper),Organization_033,EFR_Transport.xlsx,194,client extract
+Transport_027,Consignee,Organization_036,EFR_Transport.xlsx,195,client extract
+Transport_027,Other,,EFR_Transport.xlsx,196,client extract
+Transport_027,Carrier,Organization_023,EFR_Transport.xlsx,197,client extract
+Transport_032,Carrier,Organization_079,EFR_Transport.xlsx,198,client extract
+Transport_032,Consignor (Shipper),Organization_025,EFR_Transport.xlsx,199,client extract
+Transport_032,Other,,EFR_Transport.xlsx,200,client extract
+Transport_032,Consignee,Organization_021,EFR_Transport.xlsx,201,client extract

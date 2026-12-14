@@ -1,0 +1,431 @@
+event_key,event_ref,event_type,event_date,date_precision,region,country,province,location,quantity,field_inspection,lot_size_ref,notifiable_flag,owner_brands_impacted,raid_type,cf_group,media_source,web_link,comment_original,source_file,source_row,comment_is_placeholder,comment,transport_means,year,record_origin
+EV:Event_033,Event_033,Seizure,2030-08-15,month,Region_002,Country_034,Province_092,,,,,,,,,,,Synthetic example: A seizure record was entered. No quantity is recorded.,EFR_Events.xlsx,2,True,,,2030,client extract
+EV:Event_089,Event_089,Investigation Sample,2030-12-15,month,Region_001,Country_011,Province_100,Location_024,0.0,No,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,3,True,,,2030,client extract
+EV:Event_032,Event_032,Investigation Sample,2030-03-15,month,Region_002,Country_031,,,,,,,,,,,,,EFR_Events.xlsx,4,False,,,2030,client extract
+EV:Event_064,Event_064,Test Purchase,2030-11-15,month,Region_001,Country_056,,,98.0,,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,5,True,,,2030,client extract
+EV:Event_076,Event_076,Temporary Detention,2030-03-15,month,Region_002,Country_052,,Location_046,28.0,No,,,,,,,,,EFR_Events.xlsx,6,False,,,2030,client extract
+EV:Event_087,Event_087,Seizure,2030-03-15,month,Region_002,Country_015,Province_102,Location_022,1.0,,,,,,,,,,EFR_Events.xlsx,7,False,,,2030,client extract
+EV:Event_148,Event_148,Market Survey,2030-05-15,month,,Country_013,Province_030,Location_074,0.0,No,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,8,True,,,2030,client extract
+EV:Event_183,Event_183,Seizure,2030-01-15,month,Region_002,Country_052,Province_071,Location_109,,Yes,Lot_001,,,,,,,,EFR_Events.xlsx,9,False,,,2030,client extract
+EV:Event_134,Event_134,Investigation Sample,2030-07-15,month,Region_002,Country_031,Province_003,Location_077,,,,,,,,,,,EFR_Events.xlsx,10,False,,,2030,client extract
+EV:Event_092,Event_092,Seizure,2030-11-15,month,Region_002,Country_042,,Location_053,,,,,,,,,,,EFR_Events.xlsx,11,False,,,2030,client extract
+EV:Event_037,Event_037,Customer Complaint,2030-10-15,month,,Country_053,Province_039,Location_098,57.0,,,,,,,,,Synthetic example: A customer complaint was recorded. A quantity field is populated.,EFR_Events.xlsx,12,True,,,2030,client extract
+EV:Event_005,Event_005,Customer Complaint,2030-11-15,month,,Country_021,Province_006,,,No,,,,,,,,,EFR_Events.xlsx,13,False,,,2030,client extract
+EV:Event_157,Event_157,Seizure,2030-09-15,month,Region_002,Country_052,,Location_064,81692059.0,,,,,,,,,,EFR_Events.xlsx,14,False,,,2030,client extract
+EV:Event_045,Event_045,Customer Complaint,2030-01-15,month,,Country_021,Province_021,,,No,,,,,,,,,EFR_Events.xlsx,15,False,,,2030,client extract
+EV:Event_188,Event_188,Customer Complaint,2030-12-15,month,,Country_021,Province_068,Location_026,,No,,,,,,,,,EFR_Events.xlsx,16,False,,,2030,client extract
+EV:Event_027,Event_027,Factory Raid,2030-05-15,month,Region_002,Country_009,Province_013,Location_050,886.0,Yes,,,No,Standard Factory (Making/Packing),,,https://example.invalid/source_004,,EFR_Events.xlsx,17,False,,,2030,client extract
+EV:Event_091,Event_091,Temporary Detention,2030-05-15,month,,Country_021,Province_021,Location_101,908.0,,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,18,True,,,2030,client extract
+EV:Event_088,Event_088,Factory Raid,2030-04-15,month,Region_002,Country_031,Province_037,Location_091,,Yes,,,,Factory Under Preparation,Group_001,,,,EFR_Events.xlsx,19,False,,,2030,client extract
+EV:Event_162,Event_162,Seizure,2030-05-15,month,Region_002,Country_025,,,44.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,20,True,,,2030,client extract
+EV:Event_179,Event_179,Investigation Sample,2030-11-15,month,Region_002,Country_031,,,44.0,No,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,21,True,,,2030,client extract
+EV:Event_096,Event_096,In Market,2030-10-15,month,Region_003,Country_064,,,4.0,No,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,22,True,,,2030,client extract
+EV:Event_153,Event_153,Factory Raid,2030-01-15,month,Region_002,Country_052,Province_069,Location_018,43845681.0,Yes,,,Yes,Complete Production (Primary/Making/Packing),Group_003,,https://example.invalid/source_023,,EFR_Events.xlsx,23,False,,,2030,client extract
+EV:Event_122,Event_122,Investigation Sample,2030-03-15,month,Region_002,Country_016,Province_007,Location_027,35909.0,No,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,24,True,,,2030,client extract
+EV:Event_018,Event_018,Customer Complaint,2030-05-15,month,Region_001,Country_011,Province_010,Location_102,67.0,,,,,,,,,Synthetic example: A customer complaint was recorded. A quantity field is populated.,EFR_Events.xlsx,25,True,,,2030,client extract
+EV:Event_014,Event_014,Factory Raid,2030-02-15,month,Region_001,Country_051,Province_043,Location_008,,No,,,No,Primary / Cigarette Making,Group_013,,,,EFR_Events.xlsx,26,False,,,2030,client extract
+EV:Event_108,Event_108,Seizure,2030-11-15,month,Region_001,Country_011,Province_049,Location_069,576411508.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,27,True,,,2030,client extract
+EV:Event_012,Event_012,Seizure,2030-09-15,month,Region_002,Country_016,Province_098,Location_037,4432.0,No,,No,,,,,,,EFR_Events.xlsx,28,False,,,2030,client extract
+EV:Event_077,Event_077,Test Purchase,2030-08-15,month,,Country_020,Province_112,Location_080,,No,,,,,,,,,EFR_Events.xlsx,29,False,,,2030,client extract
+EV:Event_013,Event_013,Temporary Detention,2030-09-15,month,Region_001,Country_032,Province_105,Location_002,125802.0,No,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,30,True,,,2030,client extract
+EV:Event_101,Event_101,Test Purchase,2030-02-15,month,Region_002,Country_029,Province_023,Location_019,,,,,,,,,,Synthetic example: A test purchase was documented. No quantity is recorded.,EFR_Events.xlsx,31,True,,,2030,client extract
+EV:Event_158,Event_158,Factory Raid,2030-07-15,month,Region_002,Country_037,Province_008,Location_020,6153.0,Yes,,,,Primary (only),,,,,EFR_Events.xlsx,32,False,,,2030,client extract
+EV:Event_106,Event_106,Investigation Sample,2030-12-15,month,Region_002,Country_015,Province_065,Location_005,229.0,Yes,,,Yes,Complete Production (Primary/Making/Packing),Group_004,,https://example.invalid/source_027,Synthetic example: A sample was logged for investigation. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,33,True,,,2030,client extract
+EV:Event_161,Event_161,Test Purchase,2030-07-15,month,Region_002,Country_031,,,37.0,,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,34,True,,,2030,client extract
+EV:Event_068,Event_068,Test Purchase,2030-07-15,month,Region_003,Country_005,,,807.0,No,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,35,True,,,2030,client extract
+EV:Event_159,Event_159,Test Purchase,2030-12-15,month,,Country_021,Province_005,,,,,,,,,,,Synthetic example: A test purchase was documented. No quantity is recorded.,EFR_Events.xlsx,36,True,,,2030,client extract
+EV:Event_039,Event_039,Customer Complaint,2030-11-15,month,,Country_021,,,,No,,,,,,,,,EFR_Events.xlsx,37,False,,,2030,client extract
+EV:Event_111,Event_111,Customer Complaint,2030-09-15,month,,Country_021,Province_021,Location_063,,No,,,,,,,,,EFR_Events.xlsx,38,False,,,2030,client extract
+EV:Event_100,Event_100,Factory Raid,2030-10-15,month,Region_002,Country_058,Province_029,Location_092,30910.0,Yes,,,Yes,Packaging (only),Group_009,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,39,True,,,2030,client extract
+EV:Event_176,Event_176,Customer Complaint,2030-11-15,month,,Country_021,,,,No,,,,,,,,,EFR_Events.xlsx,40,False,,,2030,client extract
+EV:Event_015,Event_015,Market Survey,2030-10-15,month,Region_001,Country_049,,,56.0,,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,41,True,,,2030,client extract
+EV:Event_135,Event_135,Market Survey,2030-10-15,month,Region_002,Country_048,,,0.0,No,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,42,True,,,2030,client extract
+EV:Event_145,Event_145,Factory Raid,2030-12-15,month,,Country_018,Province_103,Location_021,,No,,,No,Printing House (only),Group_007,,,,EFR_Events.xlsx,43,False,,,2030,client extract
+EV:Event_028,Event_028,Investigation Sample,2030-07-15,month,Region_001,Country_003,,,3662.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,44,True,,,2030,client extract
+EV:Event_054,Event_054,Investigation Sample,2030-12-15,month,Region_001,Country_051,Province_028,Location_031,,No,,,,,,,,,EFR_Events.xlsx,45,False,,,2030,client extract
+EV:Event_155,Event_155,Factory Raid,2030-05-15,month,Region_002,Country_058,Province_097,Location_087,1144.0,No,,,Yes,Abandoned Factory (with parts of machinery),,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,46,True,,,2030,client extract
+EV:Event_193,Event_193,Temporary Detention,2030-02-15,month,Region_002,Country_031,,,,,,,,,,,,Synthetic example: A temporary detention record was entered. No quantity is recorded.,EFR_Events.xlsx,47,True,,,2030,client extract
+EV:Event_166,Event_166,Seizure,2030-05-15,month,Region_003,Country_054,Province_027,,51481.0,No,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,48,True,,,2030,client extract
+EV:Event_139,Event_139,In Market,2030-02-15,month,Region_001,Country_023,Province_015,Location_054,52607.0,No,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,49,True,,,2030,client extract
+EV:Event_099,Event_099,Customer Complaint,2030-12-15,month,,Country_021,Province_044,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,50,True,,,2030,client extract
+EV:Event_097,Event_097,In Market,2030-01-15,month,Region_001,Country_032,Province_089,Location_048,661.0,,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,51,True,,,2030,client extract
+EV:Event_112,Event_112,Seizure,2030-06-15,month,Region_003,Country_035,Province_020,,3874.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,52,True,,,2030,client extract
+EV:Event_098,Event_098,Customer Complaint,2030-06-15,month,,Country_021,Province_077,Location_052,,Yes,,,,,,,,,EFR_Events.xlsx,53,False,,,2030,client extract
+EV:Event_184,Event_184,Market Survey,2030-03-15,month,Region_002,Country_001,,,3508.0,No,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,54,True,,,2030,client extract
+EV:Event_021,Event_021,Seizure,2030-04-15,month,Region_002,Country_016,Province_011,,205.0,No,,No,,,,,,,EFR_Events.xlsx,55,False,,,2030,client extract
+EV:Event_075,Event_075,Seizure,2030-07-15,month,,Country_007,Province_087,,97692283.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,56,True,,,2030,client extract
+EV:Event_059,Event_059,Seizure,2030-11-15,month,Region_002,Country_016,,,710678.0,,,No,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,57,True,,,2030,client extract
+EV:Event_023,Event_023,Factory Raid,2030-06-15,month,Region_002,Country_065,Province_002,Location_110,5769.0,No,,,,Primary (only),,Web publication / Internet,https://example.invalid/source_007,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,58,True,,,2030,client extract
+EV:Event_114,Event_114,Seizure,2030-01-15,month,Region_002,Country_009,Province_108,Location_070,2473316.0,No,,,,,,,https://example.invalid/source_026,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,59,True,,,2030,client extract
+EV:Event_109,Event_109,Seizure,2030-06-15,month,Region_001,Country_024,Province_055,Location_041,3793075.0,No,,,,,,,https://example.invalid/source_003,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,60,True,,,2030,client extract
+EV:Event_147,Event_147,Factory Raid,2030-08-15,month,Region_002,Country_042,Province_017,Location_049,,Yes,,,No,Primary / RYO or MYO Packing,,,,,EFR_Events.xlsx,61,False,,,2030,client extract
+EV:Event_065,Event_065,Investigation Sample,2030-03-15,month,Region_001,Country_032,Province_066,Location_078,989.0,No,,,,,,"Social media (Facebook, Instagram etc...)",,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,"62, 63",True,,,2030,client extract
+EV:Event_140,Event_140,In Market,2030-04-15,month,,Country_018,Province_101,,631.0,No,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,64,True,,,2030,client extract
+EV:Event_073,Event_073,Seizure,2030-01-15,month,Region_002,Country_016,,,68726.0,No,,No,,,,,,,EFR_Events.xlsx,65,False,,,2030,client extract
+EV:Event_164,Event_164,Factory Raid,2030-05-15,month,Region_002,Country_044,Province_034,Location_016,,No,,,No,Cigarette Making (only),Group_013,,,,EFR_Events.xlsx,66,False,,,2030,client extract
+EV:Event_149,Event_149,Factory Raid,2030-03-15,month,Region_002,Country_031,Province_003,Location_010,6873436.0,Yes,,,Yes,Complete Production (Primary/Making/Packing),Group_012,,,,EFR_Events.xlsx,67,False,,,2030,client extract
+EV:Event_181,Event_181,Factory Raid,2030-04-15,month,Region_001,Country_051,Province_028,Location_012,4522448.0,No,,,Yes,Cigarettes Packing (only),Group_001,,https://example.invalid/source_014,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,68,True,,,2030,client extract
+EV:Event_124,Event_124,Test Purchase,2030-05-15,month,Region_001,Country_002,Province_050,Location_071,71.0,,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,69,True,,,2030,client extract
+EV:Event_006,Event_006,Factory Raid,2030-12-15,month,Region_001,Country_003,Province_004,,,Yes,,,Yes,Standard Factory (Making/Packing),Group_005,,,,EFR_Events.xlsx,70,False,,,2030,client extract
+EV:Event_051,Event_051,Temporary Detention,2030-06-15,month,Region_001,Country_057,Province_047,Location_086,7848485.0,Yes,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,71,True,,,2030,client extract
+EV:Event_035,Event_035,In Market,2030-01-15,month,Region_002,Country_058,,,,No,,,,,,,,,EFR_Events.xlsx,72,False,,,2030,client extract
+EV:Event_103,Event_103,Seizure,2030-07-15,month,Region_001,Country_012,,,3799811.0,Yes,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,73,True,,,2030,client extract
+EV:Event_043,Event_043,Market Survey,2030-02-15,month,Region_002,Country_019,,,14637.0,No,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,74,True,,,2030,client extract
+EV:Event_130,Event_130,Seizure,2030-04-15,month,Region_001,Country_051,,,451.0,No,,,,,,,https://example.invalid/source_001,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,"75, 76",True,,,2030,client extract
+EV:Event_125,Event_125,Test Purchase,2030-10-15,month,Region_002,Country_061,Province_084,Location_096,978.0,No,,,,,,,,,EFR_Events.xlsx,77,False,,,2030,client extract
+EV:Event_034,Event_034,Customer Complaint,2030-11-15,month,,Country_021,Province_006,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,78,True,,,2030,client extract
+EV:Event_171,Event_171,Seizure,2030-01-15,month,Region_003,Country_050,Province_083,Location_103,62207637.0,Yes,,,,,,Press,https://example.invalid/source_002,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,79,True,,,2030,client extract
+EV:Event_038,Event_038,Factory Raid,2030-01-15,month,Region_003,Country_059,Province_080,Location_038,11463.0,Yes,,,Yes,Nicotine Pouches Manufacturing,,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,80,True,,,2030,client extract
+EV:Event_104,Event_104,Investigation Sample,2030-01-15,month,Region_003,Country_059,,,28.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,81,True,,,2030,client extract
+EV:Event_169,Event_169,Test Purchase,2030-06-15,month,,Country_021,Province_086,Location_058,,Yes,,,,,,,,,EFR_Events.xlsx,82,False,,,2030,client extract
+EV:Event_137,Event_137,Seizure,2030-05-15,month,Region_002,Country_001,,,63.0,No,,,,,,,,,EFR_Events.xlsx,83,False,,,2030,client extract
+EV:Event_105,Event_105,Investigation Sample,2030-03-15,month,Region_003,Country_005,Province_052,Location_035,3.0,,,,,,,,,,EFR_Events.xlsx,84,False,,,2030,client extract
+EV:Event_090,Event_090,Seizure,2030-01-15,month,Region_002,Country_016,Province_062,Location_105,8647136.0,Yes,,Yes,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,85,True,,,2030,client extract
+EV:Event_055,Event_055,Seizure,2030-02-15,month,Region_002,Country_016,Province_019,Location_015,,Yes,,Yes,,,,,,,EFR_Events.xlsx,86,False,,,2030,client extract
+EV:Event_071,Event_071,Temporary Detention,2030-06-15,month,Region_001,Country_051,Province_001,,652.0,No,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,87,True,,,2030,client extract
+EV:Event_174,Event_174,Test Purchase,2030-10-15,month,Region_002,Country_016,Province_038,,6.0,No,,,,,,,,,EFR_Events.xlsx,88,False,,,2030,client extract
+EV:Event_056,Event_056,Seizure,2030-11-15,month,Region_001,Country_043,Province_082,Location_062,0.0,No,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,89,True,,,2030,client extract
+EV:Event_031,Event_031,Seizure,2030-06-15,month,Region_002,Country_006,Province_033,Location_042,,,,,,,,,,,EFR_Events.xlsx,90,False,,,2030,client extract
+EV:Event_048,Event_048,Seizure,2030-04-15,month,Region_002,Country_042,,Location_053,,No,,,,,,,,,EFR_Events.xlsx,91,False,,,2030,client extract
+EV:Event_180,Event_180,Seizure,2030-03-15,month,Region_001,Country_010,Province_012,Location_047,0.0,Yes,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,92,True,,,2030,client extract
+EV:Event_110,Event_110,In Market,2030-07-15,month,Region_003,Country_035,Province_107,Location_056,44.0,Yes,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,"93, 94",True,,,2030,client extract
+EV:Event_009,Event_009,Temporary Detention,2030-11-15,month,Region_001,Country_056,Province_063,Location_085,5033.0,,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,95,True,,,2030,client extract
+EV:Event_132,Event_132,Customer Complaint,2030-09-15,month,,Country_021,Province_068,Location_006,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,96,True,,,2030,client extract
+EV:Event_170,Event_170,Market Survey,2030-08-15,month,Region_001,Country_022,,,5443.0,,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,97,True,,,2030,client extract
+EV:Event_127,Event_127,In Market,2030-12-15,month,,Country_021,Province_068,Location_017,,,,,,,,,,Synthetic example: An in-market observation was recorded. No quantity is recorded.,EFR_Events.xlsx,98,True,,,2030,client extract
+EV:Event_150,Event_150,Market Survey,2030-03-15,month,Region_001,Country_056,,,,,,,,,,,,Synthetic example: A market survey observation was logged. No quantity is recorded.,EFR_Events.xlsx,99,True,,,2030,client extract
+EV:Event_086,Event_086,In Market,2030-12-15,month,Region_001,Country_014,,,81.0,,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,100,True,,,2030,client extract
+EV:Event_168,Event_168,Customer Complaint,2030-03-15,month,,Country_021,Province_077,Location_044,,Yes,,,,,,,,,EFR_Events.xlsx,101,False,,,2030,client extract
+EV:Event_102,Event_102,Customer Complaint,2030-10-15,month,,Country_021,,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,102,True,,,2030,client extract
+EV:Event_173,Event_173,Temporary Detention,2030-08-15,month,Region_003,Country_004,Province_099,Location_089,,Yes,,,,,,,,,EFR_Events.xlsx,103,False,,,2030,client extract
+EV:Event_001,Event_001,Test Purchase,2030-04-15,month,Region_003,Country_035,Province_074,Location_030,384.0,Yes,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,104,True,,,2030,client extract
+EV:Event_052,Event_052,Test Purchase,2030-04-15,month,Region_001,Country_002,Province_054,,4676.0,,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,105,True,,,2030,client extract
+EV:Event_138,Event_138,Customer Complaint,2030-02-15,month,,Country_021,Province_021,Location_079,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,106,True,,,2030,client extract
+EV:Event_177,Event_177,Customer Complaint,2030-02-15,month,,Country_021,,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,107,True,,,2030,client extract
+EV:Event_142,Event_142,Factory Raid,2030-02-15,month,Region_002,Country_065,Province_081,Location_023,328.0,Yes,,,Yes,Packaging (only),Group_006,Web publication / Internet,https://example.invalid/source_006,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,108,True,,,2030,client extract
+EV:Event_057,Event_057,Seizure,2030-01-15,month,Region_002,Country_066,Province_078,Location_083,6102.0,No,,,,,,,,,EFR_Events.xlsx,109,False,,,2030,client extract
+EV:Event_003,Event_003,Seizure,2030-10-15,month,Region_002,Country_029,Province_090,,16662.0,,,,,,,,,,EFR_Events.xlsx,110,False,,,2030,client extract
+EV:Event_008,Event_008,Factory Raid,2030-08-15,month,Region_001,Country_063,Province_009,Location_045,0.0,No,,,,Standard Factory (Making/Packing),Group_001,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,"111, 112",True,,,2030,client extract
+EV:Event_117,Event_117,Investigation Sample,2030-04-15,month,Region_002,Country_016,,,,No,,,,,,,,,EFR_Events.xlsx,113,False,,,2030,client extract
+EV:Event_040,Event_040,Temporary Detention,2030-08-15,month,Region_001,Country_056,Province_063,Location_085,82332.0,No,,,,,,,,Synthetic example: A temporary detention record was entered. A quantity field is populated.,EFR_Events.xlsx,"114, 115",True,,,2030,client extract
+EV:Event_175,Event_175,Factory Raid,2030-07-15,month,Region_002,Country_065,Province_081,Location_095,5011204.0,Yes,,,Yes,Cigarettes Packing (only),Group_002,Web publication / Internet,https://example.invalid/source_020,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,116,True,,,2030,client extract
+EV:Event_063,Event_063,Test Purchase,2030-07-15,month,Region_001,Country_051,Province_026,,,No,,,,,,,,,EFR_Events.xlsx,117,False,,,2030,client extract
+EV:Event_016,Event_016,Seizure,2030-10-15,month,Region_003,Country_005,,,79876.0,No,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,118,True,,,2030,client extract
+EV:Event_119,Event_119,Seizure,2030-10-15,month,,Country_053,Province_042,Location_100,,,,,,,,,,Synthetic example: A seizure record was entered. No quantity is recorded.,EFR_Events.xlsx,119,True,,,2030,client extract
+EV:Event_083,Event_083,Customer Complaint,2030-08-15,month,,Country_021,Province_036,,,No,,,,,,,,,EFR_Events.xlsx,120,False,,,2030,client extract
+EV:Event_141,Event_141,Seizure,2030-08-15,month,Region_003,Country_059,Province_041,,9176.0,No,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,121,True,,,2030,client extract
+EV:Event_070,Event_070,Seizure,2030-02-15,month,Region_002,Country_029,,,514.0,,,,,,,,,,EFR_Events.xlsx,122,False,,,2030,client extract
+EV:Event_017,Event_017,Investigation Sample,2030-07-15,month,,Country_021,,,,,,,,,,,,Synthetic example: A sample was logged for investigation. No quantity is recorded.,EFR_Events.xlsx,123,True,,,2030,client extract
+EV:Event_082,Event_082,Investigation Sample,2030-10-15,month,Region_002,Country_044,Province_073,Location_040,,,,,,,,,,Synthetic example: A sample was logged for investigation. No quantity is recorded.,EFR_Events.xlsx,124,True,,,2030,client extract
+EV:Event_078,Event_078,In Market,2030-04-15,month,Region_002,Country_044,Province_073,Location_040,,,,,,,,,,,EFR_Events.xlsx,125,False,,,2030,client extract
+EV:Event_152,Event_152,Seizure,2030-09-15,month,Region_002,Country_030,Province_051,Location_076,370437.0,Yes,,,,,,Press,https://example.invalid/source_022,,EFR_Events.xlsx,126,False,,,2030,client extract
+EV:Event_178,Event_178,Factory Raid,2030-09-15,month,Region_002,Country_061,Province_084,Location_096,54.0,No,,,Yes,Abandoned Factory (with parts of machinery),Group_005,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,127,True,,,2030,client extract
+EV:Event_123,Event_123,Seizure,2030-01-15,month,Region_002,Country_027,,,0.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,128,True,,,2030,client extract
+EV:Event_143,Event_143,Investigation Sample,2030-09-15,month,Region_001,Country_055,,,265.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,129,True,,,2030,client extract
+EV:Event_042,Event_042,In Market,2030-11-15,month,Region_001,Country_023,Province_093,Location_004,1126.0,No,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,130,True,,,2030,client extract
+EV:Event_047,Event_047,Seizure,2030-09-15,month,Region_001,Country_008,Province_085,Location_043,8632472.0,Yes,,,,,,Press,https://example.invalid/source_017,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,131,True,,,2030,client extract
+EV:Event_116,Event_116,Factory Raid,2030-02-15,month,Region_002,Country_006,Province_032,Location_025,31483111.0,No,,,Yes,Unknown,Group_010,,https://example.invalid/source_024,,EFR_Events.xlsx,132,False,,,2030,client extract
+EV:Event_061,Event_061,Factory Raid,2030-12-15,month,Region_003,Country_059,Province_080,Location_038,59.0,No,,,Yes,Nicotine Pouches Manufacturing,,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,133,True,,,2030,client extract
+EV:Event_133,Event_133,Market Survey,2030-11-15,month,Region_001,Country_047,Province_067,Location_075,396.0,,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,134,True,,,2030,client extract
+EV:Event_185,Event_185,Customer Complaint,2030-07-15,month,,Country_021,Province_035,Location_073,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,135,True,,,2030,client extract
+EV:Event_095,Event_095,Test Purchase,2030-08-15,month,Region_003,Country_050,,,,No,,,,,,,,,EFR_Events.xlsx,136,False,,,2030,client extract
+EV:Event_172,Event_172,Market Survey,2030-05-15,month,Region_001,Country_033,Province_061,Location_055,37.0,,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,137,True,,,2030,client extract
+EV:Event_030,Event_030,Seizure,2030-12-15,month,Region_002,Country_062,,,38.0,No,,,,,,,,,EFR_Events.xlsx,138,False,,,2030,client extract
+EV:Event_146,Event_146,Seizure,2030-03-15,month,,Country_021,Province_086,Location_028,53.0,,,,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,139,True,,,2030,client extract
+EV:Event_107,Event_107,Seizure,2030-07-15,month,Region_003,Country_004,Province_075,,751792.0,Yes,,,,,,Press,https://example.invalid/source_025,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,140,True,,,2030,client extract
+EV:Event_041,Event_041,Test Purchase,2030-02-15,month,Region_001,Country_028,Province_014,,31.0,No,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,141,True,,,2030,client extract
+EV:Event_154,Event_154,Seizure,2030-04-15,month,Region_001,Country_028,Province_057,Location_039,49359203.0,Yes,,,,,,Press,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,142,True,,,2030,client extract
+EV:Event_129,Event_129,Factory Raid,2030-08-15,month,Region_002,Country_065,Province_060,Location_001,,No,,,,E-cigarettes / E-liquids,,,,,EFR_Events.xlsx,143,False,,,2030,client extract
+EV:Event_126,Event_126,Seizure,2030-06-15,month,Region_001,Country_026,Province_018,,,Yes,,,,,,,,,EFR_Events.xlsx,144,False,,,2030,client extract
+EV:Event_144,Event_144,Factory Raid,2030-06-15,month,Region_001,Country_022,Province_088,Location_007,0.0,No,,,Yes,RYO or MYO Packing,Group_011,,,Synthetic example: A factory raid record was entered. A quantity field is populated.,EFR_Events.xlsx,145,True,,,2030,client extract
+EV:Event_066,Event_066,Factory Raid,2030-07-15,month,Region_002,Country_065,Province_091,Location_067,967038.0,No,,,No,Cigarette Making (only),Group_013,Web publication / Internet,https://example.invalid/source_008,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,146,True,,,2030,client extract
+EV:Event_156,Event_156,Seizure,2030-08-15,month,Region_002,Country_040,,,992.0,,,,,,,,,,EFR_Events.xlsx,147,False,,,2030,client extract
+EV:Event_050,Event_050,Investigation Sample,2030-02-15,month,Region_003,Country_059,Province_041,Location_014,0.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,148,True,,,2030,client extract
+EV:Event_115,Event_115,Market Survey,2030-06-15,month,Region_002,Country_044,Province_073,Location_040,,,,,,,,,,,EFR_Events.xlsx,149,False,,,2030,client extract
+EV:Event_022,Event_022,Seizure,2030-05-15,month,Region_002,Country_017,Province_076,Location_032,620140.0,Yes,,,,,,,https://example.invalid/source_011,,EFR_Events.xlsx,150,False,,,2030,client extract
+EV:Event_029,Event_029,Market Survey,2030-03-15,month,Region_003,Country_060,,,,No,,,,,,,,,EFR_Events.xlsx,151,False,,,2030,client extract
+EV:Event_118,Event_118,Seizure,2030-03-15,month,Region_002,Country_065,Province_024,Location_094,,No,,,,,,Web publication / Internet,https://example.invalid/source_012,Synthetic example: A seizure record was entered. No quantity is recorded. A placeholder source link is present.,EFR_Events.xlsx,152,True,,,2030,client extract
+EV:Event_182,Event_182,Investigation Sample,2030-08-15,month,Region_003,Country_035,Province_045,,65352.0,Yes,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,153,True,,,2030,client extract
+EV:Event_069,Event_069,In Market,2030-04-15,month,Region_001,Country_011,Province_031,Location_066,0.0,,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,154,True,,,2030,client extract
+EV:Event_004,Event_004,In Market,2030-12-15,month,Region_002,Country_066,,,3.0,No,,,,,,,,Synthetic example: An in-market observation was recorded. A quantity field is populated.,EFR_Events.xlsx,155,True,,,2030,client extract
+EV:Event_085,Event_085,In Market,2030-05-15,month,Region_002,Country_025,,,,No,,,,,,,,,EFR_Events.xlsx,156,False,,,2030,client extract
+EV:Event_058,Event_058,Market Survey,2030-02-15,month,Region_003,Country_035,Province_107,Location_090,,No,,,,,,,,,EFR_Events.xlsx,157,False,,,2030,client extract
+EV:Event_189,Event_189,Seizure,2030-10-15,month,Region_002,Country_058,Province_079,Location_009,48847.0,No,,,,,,,,,EFR_Events.xlsx,158,False,,,2030,client extract
+EV:Event_131,Event_131,Seizure,2030-08-15,month,,Country_020,Province_112,Location_029,7854676.0,,,,,,,,,,EFR_Events.xlsx,159,False,,,2030,client extract
+EV:Event_024,Event_024,Seizure,2030-04-15,month,Region_002,Country_065,Province_096,Location_061,,No,,,,,,Web publication / Internet,,,EFR_Events.xlsx,160,False,,,2030,client extract
+EV:Event_165,Event_165,Temporary Detention,2030-01-15,month,Region_001,Country_008,Province_070,Location_107,8326445.0,No,,,,,,Press,https://example.invalid/source_009,Synthetic example: A temporary detention record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,161,True,,,2030,client extract
+EV:Event_053,Event_053,Factory Raid,2030-12-15,month,Region_002,Country_066,Province_058,Location_084,,Yes,,,Yes,Cigarette Tubes Filling  / Hand Packing Operation,,,,,EFR_Events.xlsx,162,False,,,2030,client extract
+EV:Event_025,Event_025,Seizure,2030-06-15,month,Region_002,Country_019,,,,,,,,,,,,,EFR_Events.xlsx,163,False,,,2030,client extract
+EV:Event_072,Event_072,Factory Raid,2030-12-15,month,Region_002,Country_065,Province_081,Location_034,,No,,,,Printing House (only),Group_007,Web publication / Internet,https://example.invalid/source_018,Synthetic example: A factory raid record was entered. No quantity is recorded. A placeholder source link is present.,EFR_Events.xlsx,164,True,,,2030,client extract
+EV:Event_163,Event_163,Test Purchase,2030-09-15,month,Region_002,Country_027,Province_059,Location_033,42360.0,,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,165,True,,,2030,client extract
+EV:Event_160,Event_160,Seizure,2030-07-15,month,Region_002,Country_052,,Location_051,256.0,No,,,,,,,,,EFR_Events.xlsx,166,False,,,2030,client extract
+EV:Event_044,Event_044,Customer Complaint,2030-09-15,month,,Country_021,Province_044,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,167,True,,,2030,client extract
+EV:Event_079,Event_079,Seizure,2030-09-15,month,,Country_041,Province_072,Location_072,,No,,,,,,,,,EFR_Events.xlsx,168,False,,,2030,client extract
+EV:Event_074,Event_074,Investigation Sample,2030-12-15,month,Region_001,Country_047,Province_022,Location_082,8104.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,169,True,,,2030,client extract
+EV:Event_167,Event_167,Test Purchase,2030-06-15,month,Region_002,Country_016,,,8.0,No,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,"170, 171",True,,,2030,client extract
+EV:Event_120,Event_120,Market Survey,2030-01-15,month,Region_001,Country_036,Province_095,Location_097,,,,,,,,,,Synthetic example: A market survey observation was logged. No quantity is recorded.,EFR_Events.xlsx,172,True,,,2030,client extract
+EV:Event_046,Event_046,Seizure,2030-04-15,month,Region_002,Country_016,Province_056,Location_106,550722.0,,,Yes,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,173,True,,,2030,client extract
+EV:Event_011,Event_011,Factory Raid,2030-11-15,month,Region_002,Country_062,Province_053,Location_104,,No,,,No,RYO or MYO Packing,,,,,EFR_Events.xlsx,174,False,,,2030,client extract
+EV:Event_136,Event_136,Market Survey,2030-09-15,month,Region_001,Country_051,Province_094,Location_088,71006.0,,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,175,True,,,2030,client extract
+EV:Event_020,Event_020,Seizure,2030-10-15,month,Region_002,Country_065,Province_064,,2258445.0,No,,,,,,Web publication / Internet,https://example.invalid/source_010,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,176,True,,,2030,client extract
+EV:Event_191,Event_191,Factory Raid,2030-02-15,month,Region_001,Country_051,Province_111,Location_081,52060.0,No,,,No,E-cigarettes / E-liquids,Group_008,,https://example.invalid/source_016,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,177,True,,,2030,client extract
+EV:Event_019,Event_019,Seizure,2030-06-15,month,Region_002,Country_016,Province_016,,3966.0,No,,No,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,178,True,,,2030,client extract
+EV:Event_080,Event_080,Investigation Sample,2030-08-15,month,Region_001,Country_063,Province_048,Location_059,4.0,,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,179,True,,,2030,client extract
+EV:Event_093,Event_093,Seizure,2030-07-15,month,Region_003,Country_039,,,20901477.0,No,,,,,,,https://example.invalid/source_005,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,180,True,,,2030,client extract
+EV:Event_113,Event_113,Seizure,2030-09-15,month,Region_002,Country_016,,,54527.0,No,,No,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,181,True,,,2030,client extract
+EV:Event_192,Event_192,Factory Raid,2030-10-15,month,Region_002,Country_065,Province_081,Location_065,371733.0,No,,,,Unknown,,Web publication / Internet,https://example.invalid/source_021,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,182,True,,,2030,client extract
+EV:Event_081,Event_081,Seizure,2030-06-15,month,Region_002,Country_046,,,,,,,,,,,,Synthetic example: A seizure record was entered. No quantity is recorded.,EFR_Events.xlsx,183,True,,,2030,client extract
+EV:Event_084,Event_084,Investigation Sample,2030-04-15,month,Region_001,Country_045,Province_025,Location_036,,No,,,,,,,,,EFR_Events.xlsx,184,False,,,2030,client extract
+EV:Event_010,Event_010,Market Survey,2030-08-15,month,Region_002,Country_052,,,312.0,No,,,,,,,,Synthetic example: A market survey observation was logged. A quantity field is populated.,EFR_Events.xlsx,"185, 186",True,,,2030,client extract
+EV:Event_094,Event_094,Investigation Sample,2030-10-15,month,Region_003,Country_035,Province_107,Location_057,8429.0,Yes,,,,,,,,Synthetic example: A sample was logged for investigation. A quantity field is populated.,EFR_Events.xlsx,187,True,,,2030,client extract
+EV:Event_186,Event_186,Seizure,2030-04-15,month,Region_001,Country_051,Province_110,,1.0,No,,,,,,,https://example.invalid/source_013,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,188,True,,,2030,client extract
+EV:Event_036,Event_036,Investigation Sample,2030-09-15,month,,Country_018,Province_103,,,No,,,,,,,,,EFR_Events.xlsx,189,False,,,2030,client extract
+EV:Event_002,Event_002,Test Purchase,2030-02-15,month,Region_002,Country_016,Province_046,Location_108,66.0,,,,,,,,,,EFR_Events.xlsx,190,False,,,2030,client extract
+EV:Event_026,Event_026,Factory Raid,2030-11-15,month,Region_002,Country_066,Province_109,Location_011,9861.0,No,,,No,Shisha / Hookah / Nargileh,,,https://example.invalid/source_015,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,191,True,,,2030,client extract
+EV:Event_007,Event_007,Seizure,2030-05-15,month,Region_002,Country_016,,Location_013,94534.0,No,,No,,,,,,Synthetic example: A seizure record was entered. A quantity field is populated.,EFR_Events.xlsx,192,True,,,2030,client extract
+EV:Event_187,Event_187,Customer Complaint,2030-03-15,month,,Country_021,Province_106,Location_093,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,193,True,,,2030,client extract
+EV:Event_151,Event_151,Test Purchase,2030-05-15,month,Region_001,Country_032,Province_105,Location_002,995.0,No,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,194,True,,,2030,client extract
+EV:Event_060,Event_060,Test Purchase,2030-05-15,month,Region_003,Country_059,,,37.0,No,,,,,,,,Synthetic example: A test purchase was documented. A quantity field is populated.,EFR_Events.xlsx,195,True,,,2030,client extract
+EV:Event_062,Event_062,Customer Complaint,2030-01-15,month,,Country_021,Province_104,Location_060,,Yes,,,,,,,,,EFR_Events.xlsx,196,False,,,2030,client extract
+EV:Event_067,Event_067,Investigation Sample,2030-01-15,month,Region_002,Country_065,Province_081,Location_099,87.0,No,,,,,,,,,EFR_Events.xlsx,197,False,,,2030,client extract
+EV:Event_128,Event_128,Temporary Detention,2030-11-15,month,Region_002,Country_038,Province_040,Location_068,1476649.0,Yes,,,,,,,,,EFR_Events.xlsx,198,False,,,2030,client extract
+EV:Event_121,Event_121,Customer Complaint,2030-09-15,month,,Country_021,,,,,,,,,,,,Synthetic example: A customer complaint was recorded. No quantity is recorded.,EFR_Events.xlsx,199,True,,,2030,client extract
+EV:Event_190,Event_190,Test Purchase,2030-06-15,month,,Country_021,,,,,,,,,,,,Synthetic example: A test purchase was documented. No quantity is recorded.,EFR_Events.xlsx,200,True,,,2030,client extract
+EV:Event_049,Event_049,Factory Raid,2030-03-15,month,Region_003,Country_035,Province_045,Location_003,970261.0,Yes,,,,Warehouse (only),,,https://example.invalid/source_019,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,EFR_Events.xlsx,201,True,,,2030,client extract
+SE:Event_026,Event_026,Factory Raid,2030-03-15,month,Region_002,Country_014,Province_077,Location_021,,,,,,,,,,,EFR_Product_Samples.xlsx,2,,,,2030,client extract
+SE:Event_119,Event_119,Seizure,2030-06-15,month,Region_001,Country_025,Province_031,Location_047,,,,,,,,,,,EFR_Product_Samples.xlsx,3,,,,2030,client extract
+SE:Event_064,Event_064,Seizure,2030-11-15,month,Region_001,Country_035,Province_032,Location_114,,,,,,,,,,,EFR_Product_Samples.xlsx,4,,,,2030,client extract
+SE:Event_081,Event_081,Seizure,2030-06-15,month,Region_003,Country_055,,,,,,,,,,,,,EFR_Product_Samples.xlsx,5,,,,2030,client extract
+SE:Event_156,Event_156,In Market,2030-03-15,month,Region_001,Country_023,Province_012,Location_068,,,,,,,,,,,EFR_Product_Samples.xlsx,6,,,,2030,client extract
+SE:Event_082,Event_082,Test Purchase,2030-05-15,month,Region_002,Country_051,,,,,,,,,,,,,EFR_Product_Samples.xlsx,7,,,,2030,client extract
+SE:Event_176,Event_176,In Market,2030-03-15,month,Region_001,Country_034,Province_070,Location_052,,,,,,,,,,,EFR_Product_Samples.xlsx,8,,,,2030,client extract
+SE:Event_028,Event_028,Test Purchase,2030-12-15,month,Region_002,Country_051,,,,,,,,,,,,,EFR_Product_Samples.xlsx,9,,,,2030,client extract
+SE:Event_054,Event_054,Factory Raid,2030-05-15,month,Region_002,Country_013,Province_093,Location_012,,,,,,,,,,,EFR_Product_Samples.xlsx,10,,,,2030,client extract
+SE:Event_001,Event_001,In Market,2030-01-15,month,Region_001,Country_056,Province_092,Location_001,,,,,,,,,,,EFR_Product_Samples.xlsx,11,,,,2030,client extract
+SE:Event_146,Event_146,Factory Raid,2030-07-15,month,Region_002,Country_049,Province_043,Location_015,,,,,,,,,,,EFR_Product_Samples.xlsx,12,,,,2030,client extract
+SE:Event_112,Event_112,Seizure,2030-06-15,month,Region_002,Country_059,,,,,,,,,,,,,EFR_Product_Samples.xlsx,13,,,,2030,client extract
+SE:Event_041,Event_041,Seizure,2030-09-15,month,Region_002,Country_002,Province_064,Location_082,,,,,,,,,,,EFR_Product_Samples.xlsx,14,,,,2030,client extract
+SE:Event_049,Event_049,Seizure,2030-03-15,month,Region_002,Country_048,,Location_123,,,,,,,,,,,EFR_Product_Samples.xlsx,15,,,,2030,client extract
+SE:Event_029,Event_029,Seizure,2030-09-15,month,Region_003,Country_062,Province_065,,,,,,,,,,,,EFR_Product_Samples.xlsx,16,,,,2030,client extract
+SE:Event_080,Event_080,In Market,2030-07-15,month,Region_003,Country_012,Province_076,,,,,,,,,,,,EFR_Product_Samples.xlsx,17,,,,2030,client extract
+SE:Event_065,Event_065,Test Purchase,2030-05-15,month,Region_001,Country_033,Province_081,,,,,,,,,,,,EFR_Product_Samples.xlsx,18,,,,2030,client extract
+SE:Event_013,Event_013,Seizure,2030-03-15,month,Region_002,Country_011,Province_049,Location_040,,,,,,,,,,,EFR_Product_Samples.xlsx,19,,,,2030,client extract
+SE:Event_061,Event_061,Test Purchase,2030-04-15,month,Region_002,Country_028,Province_082,Location_080,,,,,,,,,,,EFR_Product_Samples.xlsx,20,,,,2030,client extract
+SE:Event_154,Event_154,Test Purchase,2030-11-15,month,Region_001,Country_001,Province_008,,,,,,,,,,,,EFR_Product_Samples.xlsx,21,,,,2030,client extract
+SE:Event_022,Event_022,Investigation Sample,2030-11-15,month,Region_002,Country_049,,,,,,,,,,,,,EFR_Product_Samples.xlsx,22,,,,2030,client extract
+SE:Event_184,Event_184,Customer Complaint,2030-11-15,month,Region_001,Country_056,Province_092,Location_001,,,,,,,,,,,EFR_Product_Samples.xlsx,23,,,,2030,client extract
+SE:Event_122,Event_122,Seizure,2030-05-15,month,,Country_054,Province_111,Location_003,,,,,,,,,,,EFR_Product_Samples.xlsx,24,,,,2030,client extract
+SE:Event_031,Event_031,Market Survey,2030-10-15,month,Region_003,Country_055,,,,,,,,,,,,,EFR_Product_Samples.xlsx,25,,,,2030,client extract
+SE:Event_174,Event_174,In Market,2030-05-15,month,Region_002,Country_049,Province_024,Location_074,,,,,,,,,,,EFR_Product_Samples.xlsx,26,,,,2030,client extract
+SE:Event_051,Event_051,Factory Raid,2030-06-15,month,,Country_036,Province_053,Location_091,,,,,,,,,,,EFR_Product_Samples.xlsx,27,,,,2030,client extract
+SE:Event_179,Event_179,Seizure,2030-01-15,month,Region_002,Country_038,Province_106,Location_024,,,,,,,,,,,EFR_Product_Samples.xlsx,28,,,,2030,client extract
+SE:Event_124,Event_124,Investigation Sample,2030-08-15,month,Region_001,Country_007,,,,,,,,,,,,,EFR_Product_Samples.xlsx,29,,,,2030,client extract
+SE:Event_039,Event_039,Factory Raid,2030-08-15,month,Region_002,Country_057,Province_016,Location_110,,,,,,,,,,,EFR_Product_Samples.xlsx,30,,,,2030,client extract
+SE:Event_117,Event_117,Investigation Sample,2030-03-15,month,Region_003,Country_027,Province_017,Location_118,,,,,,,,,,,EFR_Product_Samples.xlsx,31,,,,2030,client extract
+SE:Event_059,Event_059,Seizure,2030-11-15,month,Region_003,Country_027,Province_021,,,,,,,,,,,,EFR_Product_Samples.xlsx,32,,,,2030,client extract
+SE:Event_078,Event_078,Market Survey,2030-10-15,month,Region_001,Country_024,Province_015,Location_101,,,,,,,,,,,EFR_Product_Samples.xlsx,33,,,,2030,client extract
+SE:Event_040,Event_040,Seizure,2030-11-15,month,Region_002,Country_051,Province_055,Location_102,,,,,,,,,,,EFR_Product_Samples.xlsx,34,,,,2030,client extract
+SE:Event_106,Event_106,Seizure,2030-08-15,month,Region_002,Country_051,Province_014,Location_113,,,,,,,,,,,EFR_Product_Samples.xlsx,35,,,,2030,client extract
+SE:Event_009,Event_009,Test Purchase,2030-11-15,month,Region_001,Country_023,Province_090,Location_092,,,,,,,,,,,EFR_Product_Samples.xlsx,36,,,,2030,client extract
+SE:Event_136,Event_136,Test Purchase,2030-03-15,month,Region_002,Country_051,Province_101,Location_027,,,,,,,,,,,EFR_Product_Samples.xlsx,37,,,,2030,client extract
+SE:Event_015,Event_015,Factory Raid,2030-05-15,month,Region_002,Country_008,Province_010,Location_018,,,,,,,,,,,EFR_Product_Samples.xlsx,38,,,,2030,client extract
+SE:Event_185,Event_185,Market Survey,2030-08-15,month,Region_001,Country_042,,,,,,,,,,,,,EFR_Product_Samples.xlsx,39,,,,2030,client extract
+SE:Event_158,Event_158,Temporary Detention,2030-11-15,month,Region_002,Country_049,,,,,,,,,,,,,EFR_Product_Samples.xlsx,40,,,,2030,client extract
+SE:Event_047,Event_047,Test Purchase,2030-07-15,month,Region_003,Country_055,,,,,,,,,,,,,EFR_Product_Samples.xlsx,41,,,,2030,client extract
+SE:Event_006,Event_006,Temporary Detention,2030-05-15,month,Region_003,Country_027,Province_056,Location_058,,,,,,,,,,,EFR_Product_Samples.xlsx,42,,,,2030,client extract
+SE:Event_107,Event_107,Market Survey,2030-01-15,month,Region_003,Country_037,Province_060,Location_087,,,,,,,,,,,EFR_Product_Samples.xlsx,43,,,,2030,client extract
+SE:Event_097,Event_097,Factory Raid,2030-01-15,month,Region_001,Country_007,Province_058,,,,,,,,,,,,EFR_Product_Samples.xlsx,44,,,,2030,client extract
+SE:Event_169,Event_169,Seizure,2030-03-15,month,,Country_036,Province_044,Location_069,,,,,,,,,,,EFR_Product_Samples.xlsx,45,,,,2030,client extract
+SE:Event_120,Event_120,Market Survey,2030-03-15,month,Region_001,Country_035,Province_032,Location_114,,,,,,,,,,,EFR_Product_Samples.xlsx,46,,,,2030,client extract
+SE:Event_130,Event_130,Seizure,2030-01-15,month,Region_003,Country_027,Province_017,Location_118,,,,,,,,,,,EFR_Product_Samples.xlsx,47,,,,2030,client extract
+SE:Event_036,Event_036,Test Purchase,2030-07-15,month,Region_002,Country_038,Province_083,Location_078,,,,,,,,,,,EFR_Product_Samples.xlsx,48,,,,2030,client extract
+SE:Event_183,Event_183,Seizure,2030-05-15,month,Region_002,Country_018,Province_037,Location_066,,,,,,,,,,,EFR_Product_Samples.xlsx,49,,,,2030,client extract
+SE:Event_025,Event_025,Seizure,2030-04-15,month,Region_002,Country_051,Province_055,Location_017,,,,,,,,,,,EFR_Product_Samples.xlsx,50,,,,2030,client extract
+SE:Event_007,Event_007,Market Survey,2030-08-15,month,Region_003,Country_006,,,,,,,,,,,,,EFR_Product_Samples.xlsx,51,,,,2030,client extract
+SE:Event_046,Event_046,Investigation Sample,2030-11-15,month,Region_003,Country_020,,,,,,,,,,,,,EFR_Product_Samples.xlsx,52,,,,2030,client extract
+SE:Event_192,Event_192,Factory Raid,2030-12-15,month,Region_002,Country_018,Province_037,Location_076,,,,,,,,,,,EFR_Product_Samples.xlsx,53,,,,2030,client extract
+SE:Event_139,Event_139,Seizure,2030-11-15,month,,Country_052,Province_109,,,,,,,,,,,,EFR_Product_Samples.xlsx,54,,,,2030,client extract
+SE:Event_109,Event_109,Test Purchase,2030-06-15,month,Region_002,Country_002,Province_102,Location_093,,,,,,,,,,,EFR_Product_Samples.xlsx,55,,,,2030,client extract
+SE:Event_167,Event_167,Factory Raid,2030-02-15,month,Region_001,Country_058,Province_011,Location_107,,,,,,,,,,,EFR_Product_Samples.xlsx,56,,,,2030,client extract
+SE:Event_072,Event_072,Seizure,2030-05-15,month,Region_002,Country_046,Province_002,Location_010,,,,,,,,,,,EFR_Product_Samples.xlsx,57,,,,2030,client extract
+SE:Event_048,Event_048,Seizure,2030-06-15,month,Region_001,Country_060,Province_041,Location_095,,,,,,,,,,,EFR_Product_Samples.xlsx,58,,,,2030,client extract
+SE:Event_152,Event_152,Temporary Detention,2030-07-15,month,Region_001,Country_005,Province_059,Location_115,,,,,,,,,,,EFR_Product_Samples.xlsx,59,,,,2030,client extract
+SE:Event_108,Event_108,Seizure,2030-11-15,month,Region_002,Country_004,Province_096,Location_032,,,,,,,,,,,EFR_Product_Samples.xlsx,60,,,,2030,client extract
+SE:Event_086,Event_086,Market Survey,2030-12-15,month,Region_002,Country_021,,,,,,,,,,,,,EFR_Product_Samples.xlsx,61,,,,2030,client extract
+SE:Event_020,Event_020,Factory Raid,2030-05-15,month,Region_003,Country_020,Province_051,Location_005,,,,,,,,,,,EFR_Product_Samples.xlsx,62,,,,2030,client extract
+SE:Event_143,Event_143,Test Purchase,2030-05-15,month,Region_001,Country_001,Province_088,,,,,,,,,,,,EFR_Product_Samples.xlsx,63,,,,2030,client extract
+SE:Event_030,Event_030,Seizure,2030-05-15,month,Region_002,Country_031,Province_035,Location_062,,,,,,,,,,,EFR_Product_Samples.xlsx,64,,,,2030,client extract
+SE:Event_157,Event_157,Market Survey,2030-06-15,month,Region_002,Country_061,,,,,,,,,,,,,EFR_Product_Samples.xlsx,65,,,,2030,client extract
+SE:Event_125,Event_125,Seizure,2030-12-15,month,Region_003,Country_037,Province_060,Location_085,,,,,,,,,,,EFR_Product_Samples.xlsx,66,,,,2030,client extract
+SE:Event_191,Event_191,Market Survey,2030-02-15,month,Region_002,Country_045,,,,,,,,,,,,,EFR_Product_Samples.xlsx,67,,,,2030,client extract
+SE:Event_182,Event_182,Customer Complaint,2030-09-15,month,,Country_054,Province_100,Location_112,,,,,,,,,,,EFR_Product_Samples.xlsx,68,,,,2030,client extract
+SE:Event_033,Event_033,Test Purchase,2030-08-15,month,Region_002,Country_011,Province_020,Location_079,,,,,,,,,,,EFR_Product_Samples.xlsx,69,,,,2030,client extract
+SE:Event_098,Event_098,Investigation Sample,2030-03-15,month,,Country_054,Province_079,Location_023,,,,,,,,,,,EFR_Product_Samples.xlsx,70,,,,2030,client extract
+SE:Event_175,Event_175,Factory Raid,2030-01-15,month,Region_002,Country_048,Province_110,Location_044,,,,,,,,,,,EFR_Product_Samples.xlsx,71,,,,2030,client extract
+SE:Event_004,Event_004,Investigation Sample,2030-05-15,month,Region_001,Country_042,Province_085,Location_099,,,,,,,,,,,EFR_Product_Samples.xlsx,72,,,,2030,client extract
+SE:Event_133,Event_133,Seizure,2030-02-15,month,Region_001,Country_047,Province_072,Location_004,,,,,,,,,,,EFR_Product_Samples.xlsx,73,,,,2030,client extract
+SE:Event_087,Event_087,Factory Raid,2030-09-15,month,Region_001,Country_016,Province_062,Location_030,,,,,,,,,,,EFR_Product_Samples.xlsx,74,,,,2030,client extract
+SE:Event_067,Event_067,Market Survey,2030-04-15,month,Region_002,Country_031,,,,,,,,,,,,,EFR_Product_Samples.xlsx,75,,,,2030,client extract
+SE:Event_188,Event_188,In Market,2030-05-15,month,Region_002,Country_051,Province_055,Location_017,,,,,,,,,,,EFR_Product_Samples.xlsx,76,,,,2030,client extract
+SE:Event_024,Event_024,Market Survey,2030-03-15,month,Region_001,Country_058,,,,,,,,,,,,,EFR_Product_Samples.xlsx,77,,,,2030,client extract
+SE:Event_035,Event_035,Seizure,2030-03-15,month,Region_001,Country_016,Province_069,,,,,,,,,,,,EFR_Product_Samples.xlsx,78,,,,2030,client extract
+SE:Event_073,Event_073,In Market,2030-10-15,month,Region_001,Country_034,Province_095,Location_057,,,,,,,,,,,EFR_Product_Samples.xlsx,79,,,,2030,client extract
+SE:Event_161,Event_161,Customer Complaint,2030-07-15,month,,Country_054,Province_108,Location_045,,,,,,,,,,,EFR_Product_Samples.xlsx,80,,,,2030,client extract
+SE:Event_096,Event_096,Seizure,2030-02-15,month,Region_002,Country_018,Province_048,Location_086,,,,,,,,,,,EFR_Product_Samples.xlsx,81,,,,2030,client extract
+SE:Event_159,Event_159,Test Purchase,2030-02-15,month,Region_001,Country_047,Province_036,Location_096,,,,,,,,,,,EFR_Product_Samples.xlsx,82,,,,2030,client extract
+SE:Event_168,Event_168,Market Survey,2030-05-15,month,Region_003,Country_019,,,,,,,,,,,,,EFR_Product_Samples.xlsx,83,,,,2030,client extract
+SE:Event_105,Event_105,Seizure,2030-08-15,month,Region_002,Country_051,Province_055,Location_017,,,,,,,,,,,EFR_Product_Samples.xlsx,84,,,,2030,client extract
+SE:Event_053,Event_053,Seizure,2030-05-15,month,Region_002,Country_057,Province_034,Location_051,,,,,,,,,,,EFR_Product_Samples.xlsx,85,,,,2030,client extract
+SE:Event_034,Event_034,Investigation Sample,2030-12-15,month,Region_001,Country_056,Province_067,Location_098,,,,,,,,,,,EFR_Product_Samples.xlsx,86,,,,2030,client extract
+SE:Event_052,Event_052,Market Survey,2030-08-15,month,Region_002,Country_008,Province_046,Location_116,,,,,,,,,,,EFR_Product_Samples.xlsx,87,,,,2030,client extract
+SE:Event_102,Event_102,Investigation Sample,2030-06-15,month,Region_002,Country_018,Province_061,Location_025,,,,,,,,,,,EFR_Product_Samples.xlsx,88,,,,2030,client extract
+SE:Event_118,Event_118,Seizure,2030-02-15,month,Region_003,Country_037,Province_105,Location_011,,,,,,,,,,,EFR_Product_Samples.xlsx,89,,,,2030,client extract
+SE:Event_070,Event_070,Factory Raid,2030-06-15,month,Region_002,Country_018,Province_061,Location_009,,,,,,,,,,,EFR_Product_Samples.xlsx,90,,,,2030,client extract
+SE:Event_021,Event_021,Temporary Detention,2030-08-15,month,Region_002,Country_048,,Location_121,,,,,,,,,,,EFR_Product_Samples.xlsx,91,,,,2030,client extract
+SE:Event_018,Event_018,Test Purchase,2030-08-15,month,,Country_054,Province_057,Location_070,,,,,,,,,,,EFR_Product_Samples.xlsx,92,,,,2030,client extract
+SE:Event_032,Event_032,Test Purchase,2030-07-15,month,Region_002,Country_038,Province_103,Location_028,,,,,,,,,,,EFR_Product_Samples.xlsx,93,,,,2030,client extract
+SE:Event_074,Event_074,Market Survey,2030-04-15,month,Region_002,Country_051,,,,,,,,,,,,,EFR_Product_Samples.xlsx,94,,,,2030,client extract
+SE:Event_037,Event_037,Seizure,2030-08-15,month,,Country_026,Province_033,Location_089,,,,,,,,,,,EFR_Product_Samples.xlsx,95,,,,2030,client extract
+SE:Event_162,Event_162,Customer Complaint,2030-04-15,month,,Country_054,Province_025,,,,,,,,,,,,EFR_Product_Samples.xlsx,96,,,,2030,client extract
+SE:Event_076,Event_076,Investigation Sample,2030-03-15,month,Region_003,Country_037,Province_060,Location_033,,,,,,,,,,,EFR_Product_Samples.xlsx,97,,,,2030,client extract
+SE:Event_042,Event_042,Seizure,2030-05-15,month,Region_002,Country_038,Province_103,Location_039,,,,,,,,,,,EFR_Product_Samples.xlsx,98,,,,2030,client extract
+SE:Event_014,Event_014,Seizure,2030-05-15,month,Region_002,Country_050,,,,,,,,,,,,,EFR_Product_Samples.xlsx,99,,,,2030,client extract
+SE:Event_186,Event_186,Seizure,2030-05-15,month,Region_002,Country_053,Province_009,Location_031,,,,,,,,,,,EFR_Product_Samples.xlsx,100,,,,2030,client extract
+SE:Event_160,Event_160,Factory Raid,2030-06-15,month,Region_002,Country_014,Province_001,Location_056,,,,,,,,,,,EFR_Product_Samples.xlsx,102,,,,2030,client extract
+SE:Event_165,Event_165,Seizure,2030-05-15,month,Region_002,Country_051,Province_040,Location_042,,,,,,,,,,,EFR_Product_Samples.xlsx,103,,,,2030,client extract
+SE:Event_142,Event_142,Test Purchase,2030-01-15,month,Region_001,Country_023,Province_090,Location_092,,,,,,,,,,,EFR_Product_Samples.xlsx,104,,,,2030,client extract
+SE:Event_177,Event_177,Seizure,2030-01-15,month,Region_002,Country_051,Province_055,Location_017,,,,,,,,,,,EFR_Product_Samples.xlsx,105,,,,2030,client extract
+SE:Event_137,Event_137,Seizure,2030-12-15,month,Region_002,Country_008,Province_046,Location_116,,,,,,,,,,,EFR_Product_Samples.xlsx,106,,,,2030,client extract
+SE:Event_151,Event_151,Test Purchase,2030-06-15,month,Region_002,Country_051,,,,,,,,,,,,,EFR_Product_Samples.xlsx,107,,,,2030,client extract
+SE:Event_062,Event_062,In Market,2030-05-15,month,Region_003,Country_037,Province_060,Location_065,,,,,,,,,,,EFR_Product_Samples.xlsx,108,,,,2030,client extract
+SE:Event_128,Event_128,Customer Complaint,2030-01-15,month,,Country_054,,,,,,,,,,,,,EFR_Product_Samples.xlsx,109,,,,2030,client extract
+SE:Event_083,Event_083,Seizure,2030-12-15,month,Region_003,Country_020,Province_042,Location_090,,,,,,,,,,,EFR_Product_Samples.xlsx,110,,,,2030,client extract
+SE:Event_134,Event_134,Temporary Detention,2030-01-15,month,Region_001,Country_039,Province_045,Location_036,,,,,,,,,,,EFR_Product_Samples.xlsx,111,,,,2030,client extract
+SE:Event_019,Event_019,Temporary Detention,2030-01-15,month,Region_001,Country_016,Province_029,,,,,,,,,,,,EFR_Product_Samples.xlsx,112,,,,2030,client extract
+SE:Event_016,Event_016,Seizure,2030-05-15,month,Region_002,Country_028,Province_104,Location_038,,,,,,,,,,,EFR_Product_Samples.xlsx,113,,,,2030,client extract
+SE:Event_023,Event_023,Factory Raid,2030-08-15,month,Region_002,Country_028,Province_094,Location_034,,,,,,,,,,,EFR_Product_Samples.xlsx,114,,,,2030,client extract
+SE:Event_145,Event_145,Market Survey,2030-08-15,month,,Country_054,,,,,,,,,,,,,EFR_Product_Samples.xlsx,115,,,,2030,client extract
+SE:Event_063,Event_063,Customer Complaint,2030-02-15,month,,Country_054,Province_006,Location_020,,,,,,,,,,,EFR_Product_Samples.xlsx,116,,,,2030,client extract
+SE:Event_091,Event_091,Factory Raid,2030-10-15,month,Region_002,Country_014,Province_047,Location_064,,,,,,,,,,,EFR_Product_Samples.xlsx,117,,,,2030,client extract
+SE:Event_115,Event_115,Temporary Detention,2030-02-15,month,Region_001,Country_023,Province_090,Location_092,,,,,,,,,,,EFR_Product_Samples.xlsx,118,,,,2030,client extract
+SE:Event_149,Event_149,Customer Complaint,2030-02-15,month,,Country_054,Province_054,Location_100,,,,,,,,,,,EFR_Product_Samples.xlsx,119,,,,2030,client extract
+SE:Event_010,Event_010,Customer Complaint,2030-10-15,month,,Country_054,Province_003,Location_105,,,,,,,,,,,EFR_Product_Samples.xlsx,120,,,,2030,client extract
+SE:Event_116,Event_116,Seizure,2030-05-15,month,Region_002,Country_028,Province_082,Location_035,,,,,,,,,,,EFR_Product_Samples.xlsx,121,,,,2030,client extract
+SE:Event_132,Event_132,Customer Complaint,2030-12-15,month,,Country_054,Province_013,Location_050,,,,,,,,,,,EFR_Product_Samples.xlsx,122,,,,2030,client extract
+SE:Event_164,Event_164,Temporary Detention,2030-03-15,month,,Country_054,Province_100,Location_067,,,,,,,,,,,EFR_Product_Samples.xlsx,123,,,,2030,client extract
+SE:Event_150,Event_150,Factory Raid,2030-03-15,month,Region_002,Country_049,Province_024,Location_041,,,,,,,,,,,EFR_Product_Samples.xlsx,124,,,,2030,client extract
+SE:Event_110,Event_110,Seizure,2030-07-15,month,Region_003,Country_043,,,,,,,,,,,,,EFR_Product_Samples.xlsx,125,,,,2030,client extract
+SE:Event_085,Event_085,Seizure,2030-02-15,month,Region_002,Country_046,,,,,,,,,,,,,EFR_Product_Samples.xlsx,126,,,,2030,client extract
+SE:Event_093,Event_093,Customer Complaint,2030-01-15,month,,Country_054,Province_027,Location_029,,,,,,,,,,,EFR_Product_Samples.xlsx,127,,,,2030,client extract
+SE:Event_187,Event_187,Market Survey,2030-03-15,month,,Country_015,Province_107,Location_006,,,,,,,,,,,EFR_Product_Samples.xlsx,128,,,,2030,client extract
+SE:Event_101,Event_101,Market Survey,2030-06-15,month,Region_001,Country_023,Province_099,Location_061,,,,,,,,,,,EFR_Product_Samples.xlsx,129,,,,2030,client extract
+SE:Event_113,Event_113,Test Purchase,2030-05-15,month,,Country_054,Province_027,Location_055,,,,,,,,,,,EFR_Product_Samples.xlsx,131,,,,2030,client extract
+SE:Event_002,Event_002,Seizure,2030-10-15,month,Region_002,Country_045,,Location_072,,,,,,,,,,,EFR_Product_Samples.xlsx,132,,,,2030,client extract
+SE:Event_123,Event_123,Factory Raid,2030-06-15,month,Region_002,Country_059,Province_038,Location_049,,,,,,,,,,,EFR_Product_Samples.xlsx,133,,,,2030,client extract
+SE:Event_090,Event_090,Factory Raid,2030-11-15,month,Region_002,Country_031,Province_039,Location_026,,,,,,,,,,,EFR_Product_Samples.xlsx,134,,,,2030,client extract
+SE:Event_129,Event_129,In Market,2030-01-15,month,,Country_054,,,,,,,,,,,,,EFR_Product_Samples.xlsx,135,,,,2030,client extract
+SE:Event_066,Event_066,Temporary Detention,2030-02-15,month,Region_001,Country_030,Province_052,Location_108,,,,,,,,,,,EFR_Product_Samples.xlsx,136,,,,2030,client extract
+SE:Event_068,Event_068,Investigation Sample,2030-02-15,month,Region_002,Country_050,Province_075,Location_104,,,,,,,,,,,EFR_Product_Samples.xlsx,137,,,,2030,client extract
+SE:Event_089,Event_089,Test Purchase,2030-05-15,month,Region_001,Country_029,Province_086,Location_106,,,,,,,,,,,EFR_Product_Samples.xlsx,138,,,,2030,client extract
+SE:Event_178,Event_178,Factory Raid,2030-04-15,month,Region_003,Country_020,Province_051,Location_120,,,,,,,,,,,EFR_Product_Samples.xlsx,139,,,,2030,client extract
+SE:Event_155,Event_155,In Market,2030-06-15,month,Region_002,Country_031,,,,,,,,,,,,,EFR_Product_Samples.xlsx,140,,,,2030,client extract
+SE:Event_171,Event_171,Seizure,2030-08-15,month,Region_002,Country_018,Province_061,Location_016,,,,,,,,,,,EFR_Product_Samples.xlsx,141,,,,2030,client extract
+SE:Event_011,Event_011,Seizure,2030-12-15,month,Region_002,Country_010,,,,,,,,,,,,,EFR_Product_Samples.xlsx,142,,,,2030,client extract
+SE:Event_163,Event_163,Seizure,2030-01-15,month,Region_001,Country_056,Province_030,Location_054,,,,,,,,,,,EFR_Product_Samples.xlsx,143,,,,2030,client extract
+SE:Event_017,Event_017,Market Survey,2030-12-15,month,Region_001,Country_016,Province_022,Location_071,,,,,,,,,,,EFR_Product_Samples.xlsx,144,,,,2030,client extract
+SE:Event_071,Event_071,Seizure,2030-06-15,month,Region_002,Country_031,,,,,,,,,,,,,EFR_Product_Samples.xlsx,145,,,,2030,client extract
+SE:Event_055,Event_055,Investigation Sample,2030-06-15,month,Region_002,Country_008,Province_046,Location_116,,,,,,,,,,,EFR_Product_Samples.xlsx,146,,,,2030,client extract
+SE:Event_127,Event_127,Customer Complaint,2030-09-15,month,,Country_054,Province_006,,,,,,,,,,,,EFR_Product_Samples.xlsx,147,,,,2030,client extract
+SE:Event_044,Event_044,Seizure,2030-12-15,month,Region_002,Country_032,Province_080,Location_060,,,,,,,,,,,EFR_Product_Samples.xlsx,148,,,,2030,client extract
+SE:Event_038,Event_038,Test Purchase,2030-05-15,month,Region_003,Country_020,,,,,,,,,,,,,EFR_Product_Samples.xlsx,149,,,,2030,client extract
+SE:Event_100,Event_100,Investigation Sample,2030-10-15,month,Region_003,Country_020,Province_051,Location_005,,,,,,,,,,,EFR_Product_Samples.xlsx,150,,,,2030,client extract
+SE:Event_043,Event_043,In Market,2030-12-15,month,Region_002,Country_008,Province_046,Location_116,,,,,,,,,,,EFR_Product_Samples.xlsx,151,,,,2030,client extract
+SE:Event_190,Event_190,Factory Raid,2030-09-15,month,Region_002,Country_051,Province_074,Location_097,,,,,,,,,,,EFR_Product_Samples.xlsx,152,,,,2030,client extract
+SE:Event_147,Event_147,Market Survey,2030-02-15,month,Region_002,Country_018,,,,,,,,,,,,,EFR_Product_Samples.xlsx,153,,,,2030,client extract
+SE:Event_135,Event_135,Investigation Sample,2030-12-15,month,Region_001,Country_016,Province_089,Location_019,,,,,,,,,,,EFR_Product_Samples.xlsx,154,,,,2030,client extract
+SE:Event_126,Event_126,Market Survey,2030-08-15,month,Region_002,Country_059,,,,,,,,,,,,,EFR_Product_Samples.xlsx,155,,,,2030,client extract
+SE:Event_104,Event_104,Temporary Detention,2030-02-15,month,Region_001,Country_039,Province_045,Location_036,,,,,,,,,,,EFR_Product_Samples.xlsx,156,,,,2030,client extract
+SE:Event_058,Event_058,Test Purchase,2030-07-15,month,,Country_054,Province_097,Location_053,,,,,,,,,,,EFR_Product_Samples.xlsx,157,,,,2030,client extract
+SE:Event_003,Event_003,In Market,2030-03-15,month,Region_003,Country_017,,,,,,,,,,,,,EFR_Product_Samples.xlsx,158,,,,2030,client extract
+SE:Event_060,Event_060,Factory Raid,2030-03-15,month,Region_002,Country_048,Province_026,Location_046,,,,,,,,,,,EFR_Product_Samples.xlsx,159,,,,2030,client extract
+SE:Event_008,Event_008,Factory Raid,2030-09-15,month,Region_001,Country_016,Province_073,Location_048,,,,,,,,,,,EFR_Product_Samples.xlsx,160,,,,2030,client extract
+SE:Event_141,Event_141,Factory Raid,2030-11-15,month,Region_002,Country_011,Province_020,Location_002,,,,,,,,,,,EFR_Product_Samples.xlsx,162,,,,2030,client extract
+SE:Event_166,Event_166,Customer Complaint,2030-03-15,month,,Country_054,Province_111,Location_088,,,,,,,,,,,EFR_Product_Samples.xlsx,163,,,,2030,client extract
+SE:Event_131,Event_131,Seizure,2030-04-15,month,Region_003,Country_055,Province_005,Location_014,,,,,,,,,,,EFR_Product_Samples.xlsx,164,,,,2030,client extract
+SE:Event_084,Event_084,Investigation Sample,2030-05-15,month,Region_003,Country_020,,,,,,,,,,,,,EFR_Product_Samples.xlsx,165,,,,2030,client extract
+SE:Event_094,Event_094,Seizure,2030-06-15,month,Region_002,Country_014,Province_007,Location_083,,,,,,,,,,,EFR_Product_Samples.xlsx,166,,,,2030,client extract
+SE:Event_069,Event_069,Customer Complaint,2030-02-15,month,,Country_054,Province_097,Location_022,,,,,,,,,,,EFR_Product_Samples.xlsx,167,,,,2030,client extract
+SE:Event_012,Event_012,Investigation Sample,2030-06-15,month,Region_002,Country_051,Province_014,Location_111,,,,,,,,,,,EFR_Product_Samples.xlsx,168,,,,2030,client extract
+SE:Event_170,Event_170,Factory Raid,2030-02-15,month,,Country_044,Province_028,Location_059,,,,,,,,,,,EFR_Product_Samples.xlsx,169,,,,2030,client extract
+SE:Event_088,Event_088,Market Survey,2030-11-15,month,Region_002,Country_038,,,,,,,,,,,,,EFR_Product_Samples.xlsx,170,,,,2030,client extract
+SE:Event_075,Event_075,Customer Complaint,2030-10-15,month,,Country_036,Province_044,Location_063,,,,,,,,,,,EFR_Product_Samples.xlsx,171,,,,2030,client extract
+SE:Event_079,Event_079,In Market,2030-12-15,month,Region_003,Country_037,Province_060,Location_037,,,,,,,,,,,EFR_Product_Samples.xlsx,174,,,,2030,client extract
+SE:Event_057,Event_057,Investigation Sample,2030-05-15,month,Region_002,Country_028,,,,,,,,,,,,,EFR_Product_Samples.xlsx,175,,,,2030,client extract
+SE:Event_172,Event_172,Investigation Sample,2030-10-15,month,Region_003,Country_037,Province_098,Location_122,,,,,,,,,,,EFR_Product_Samples.xlsx,176,,,,2030,client extract
+SE:Event_099,Event_099,Seizure,2030-06-15,month,Region_001,Country_016,Province_019,Location_008,,,,,,,,,,,EFR_Product_Samples.xlsx,177,,,,2030,client extract
+SE:Event_005,Event_005,Customer Complaint,2030-08-15,month,,Country_054,Province_018,Location_007,,,,,,,,,,,EFR_Product_Samples.xlsx,178,,,,2030,client extract
+SE:Event_140,Event_140,Customer Complaint,2030-01-15,month,,Country_054,Province_078,Location_075,,,,,,,,,,,EFR_Product_Samples.xlsx,179,,,,2030,client extract
+SE:Event_111,Event_111,Investigation Sample,2030-03-15,month,,Country_009,Province_068,Location_043,,,,,,,,,,,EFR_Product_Samples.xlsx,180,,,,2030,client extract
+SE:Event_181,Event_181,Investigation Sample,2030-07-15,month,Region_001,Country_040,,,,,,,,,,,,,EFR_Product_Samples.xlsx,181,,,,2030,client extract
+SE:Event_153,Event_153,Seizure,2030-08-15,month,Region_002,Country_048,Province_004,Location_124,,,,,,,,,,,EFR_Product_Samples.xlsx,183,,,,2030,client extract
+SE:Event_092,Event_092,Investigation Sample,2030-06-15,month,Region_001,Country_022,Province_066,Location_081,,,,,,,,,,,EFR_Product_Samples.xlsx,184,,,,2030,client extract
+SE:Event_189,Event_189,Market Survey,2030-11-15,month,Region_001,Country_016,Province_022,Location_071,,,,,,,,,,,EFR_Product_Samples.xlsx,185,,,,2030,client extract
+SE:Event_180,Event_180,Factory Raid,2030-08-15,month,Region_002,Country_018,Province_037,Location_084,,,,,,,,,,,EFR_Product_Samples.xlsx,186,,,,2030,client extract
+SE:Event_050,Event_050,Investigation Sample,2030-05-15,month,Region_003,Country_055,Province_005,Location_077,,,,,,,,,,,EFR_Product_Samples.xlsx,187,,,,2030,client extract
+SE:Event_095,Event_095,Factory Raid,2030-02-15,month,Region_002,Country_018,Province_063,Location_103,,,,,,,,,,,EFR_Product_Samples.xlsx,188,,,,2030,client extract
+SE:Event_138,Event_138,Factory Raid,2030-11-15,month,Region_003,Country_037,Province_098,Location_122,,,,,,,,,,,EFR_Product_Samples.xlsx,189,,,,2030,client extract
+SE:Event_077,Event_077,Market Survey,2030-12-15,month,Region_002,Country_053,,,,,,,,,,,,,EFR_Product_Samples.xlsx,190,,,,2030,client extract
+SE:Event_045,Event_045,Test Purchase,2030-10-15,month,Region_003,Country_037,Province_091,Location_119,,,,,,,,,,,EFR_Product_Samples.xlsx,192,,,,2030,client extract
+SE:Event_056,Event_056,Seizure,2030-10-15,month,Region_002,Country_013,Province_050,Location_094,,,,,,,,,,,EFR_Product_Samples.xlsx,193,,,,2030,client extract
+SE:Event_103,Event_103,Factory Raid,2030-05-15,month,Region_002,Country_041,Province_071,Location_125,,,,,,,,,,,EFR_Product_Samples.xlsx,194,,,,2030,client extract
+SE:Event_027,Event_027,Seizure,2030-03-15,month,Region_001,Country_016,Province_023,Location_117,,,,,,,,,,,EFR_Product_Samples.xlsx,195,,,,2030,client extract
+SE:Event_114,Event_114,Seizure,2030-09-15,month,Region_002,Country_050,,,,,,,,,,,,,EFR_Product_Samples.xlsx,196,,,,2030,client extract
+SE:Event_173,Event_173,Factory Raid,2030-08-15,month,Region_002,Country_002,Province_084,Location_073,,,,,,,,,,,EFR_Product_Samples.xlsx,197,,,,2030,client extract
+SE:Event_121,Event_121,Factory Raid,2030-03-15,month,Region_002,Country_048,Province_026,Location_013,,,,,,,,,,,EFR_Product_Samples.xlsx,198,,,,2030,client extract
+SE:Event_144,Event_144,Investigation Sample,2030-12-15,month,Region_002,Country_018,Province_087,Location_109,,,,,,,,,,,EFR_Product_Samples.xlsx,199,,,,2030,client extract
+SE:Event_148,Event_148,Investigation Sample,2030-12-15,month,Region_003,Country_037,Province_098,,,,,,,,,,,,EFR_Product_Samples.xlsx,201,,,,2030,client extract
+TE:Event_001,Event_001,Seizure,2032-12-12,day,Region_005,Country_005,,,8670000.0,,,,,,,,,,EFR_Transport.xlsx,"2, 3, 4, 5",,,Sea,2032,client extract
+TE:Event_002,Event_002,Seizure,2031-11-08,day,Region_003,Country_007,,,13777000.0,,,,,,,,,,EFR_Transport.xlsx,"6, 7",,,Sea,2031,client extract
+TE:Event_003,Event_003,Seizure,2031-07-19,day,Region_003,Country_013,,,4176000.0,,,,,,,,,,EFR_Transport.xlsx,"8, 9, 10, 11",,,Sea,2031,client extract
+TE:Event_004,Event_004,Seizure,2032-12-15,day,Region_002,Country_011,,,5100000.0,,,,,,,,,,EFR_Transport.xlsx,"12, 13, 14, 15, 16",,,Sea,2032,client extract
+TE:Event_005,Event_005,Seizure,2031-12-06,day,Region_001,Country_010,,,8266000.0,,,,,,,,,,EFR_Transport.xlsx,"17, 18, 19, 20",,,Sea,2031,client extract
+TE:Event_006,Event_006,Seizure,2032-09-25,day,Region_003,Country_008,,,12557000.0,,,,,,,,,,EFR_Transport.xlsx,"21, 22, 23, 24",,,Sea,2032,client extract
+TE:Event_007,Event_007,Temporary Detention,2032-04-04,day,Region_001,Country_001,,,1154000.0,,,,,,,,,,EFR_Transport.xlsx,"25, 26, 27, 28, 29, 30, 31, 32",,,Sea,2032,client extract
+TE:Event_008,Event_008,Seizure,2031-12-24,day,Region_001,Country_001,,,346000.0,,,,,,,,,,EFR_Transport.xlsx,"33, 34, 35, 36, 37, 38, 39",,,Sea,2031,client extract
+TE:Event_009,Event_009,Temporary Detention,2031-05-30,day,Region_001,Country_001,,,100000.0,,,,,,,,,,EFR_Transport.xlsx,"40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54",,,Air,2031,client extract
+TE:Event_010,Event_010,Seizure,2031-04-10,day,Region_001,Country_001,,,10842000.0,,,,,,,,,,EFR_Transport.xlsx,"55, 56, 57, 58",,,Sea,2031,client extract
+TE:Event_011,Event_011,Seizure,2032-04-12,day,Region_002,Country_011,,,6895000.0,,,,,,,,,,EFR_Transport.xlsx,"59, 60, 61, 62",,,Sea,2032,client extract
+TE:Event_012,Event_012,Seizure,2032-11-24,day,Region_003,Country_006,,,9947000.0,,,,,,,,,,EFR_Transport.xlsx,"63, 64, 65, 66",,,Sea,2032,client extract
+TE:Event_013,Event_013,Seizure,2031-09-08,day,Region_002,Country_011,,,12056000.0,,,,,,,,,,EFR_Transport.xlsx,"67, 68",,,Sea,2031,client extract
+TE:Event_014,Event_014,Seizure,2031-04-21,day,Region_001,Country_014,,,7005000.0,,,,,,,,,,EFR_Transport.xlsx,"69, 70, 71, 72",,,Sea,2031,client extract
+TE:Event_015,Event_015,Seizure,2032-04-01,day,Region_004,Country_009,,,10534000.0,,,,,,,,,,EFR_Transport.xlsx,"73, 74, 75, 76",,,Sea,2032,client extract
+TE:Event_016,Event_016,Seizure,2031-11-16,day,Region_004,Country_009,,,9874000.0,,,,,,,,,,EFR_Transport.xlsx,"77, 78, 79, 80",,,Sea,2031,client extract
+TE:Event_017,Event_017,Seizure,2032-01-20,day,Region_005,Country_005,,,7147000.0,,,,,,,,,,EFR_Transport.xlsx,"81, 82, 83, 84, 85, 86",,,Sea,2032,client extract
+TE:Event_018,Event_018,Seizure,2032-10-17,day,Region_002,Country_011,,,3772000.0,,,,,,,,,,EFR_Transport.xlsx,"87, 88, 89, 90",,,Sea,2032,client extract
+TE:Event_019,Event_019,Seizure,2032-12-17,day,Region_004,Country_004,,,9723000.0,,,,,,,,,,EFR_Transport.xlsx,"91, 92, 93, 94",,,Sea,2032,client extract
+TE:Event_020,Event_020,Seizure,2031-04-11,day,Region_004,Country_009,,,8598000.0,,,,,,,,,,EFR_Transport.xlsx,"95, 96, 97, 98, 99, 100",,,Sea,2031,client extract
+TE:Event_021,Event_021,Seizure,2031-10-26,day,Region_004,Country_017,,,7526000.0,,,,,,,,,,EFR_Transport.xlsx,"101, 102, 103, 104",,,Sea,2031,client extract
+TE:Event_022,Event_022,Seizure,2032-10-12,day,Region_004,Country_009,,,4975000.0,,,,,,,,,,EFR_Transport.xlsx,"105, 106, 107, 108, 109, 110, 111",,,Sea,2032,client extract
+TE:Event_023,Event_023,Temporary Detention,2031-09-19,day,Region_002,Country_002,,,10921000.0,,,,,,,,,,EFR_Transport.xlsx,"112, 113, 114, 115, 116",,,Sea,2031,client extract
+TE:Event_024,Event_024,Seizure,2031-11-11,day,Region_002,Country_012,,,10486000.0,,,,,,,,,,EFR_Transport.xlsx,"117, 118",,,Sea,2031,client extract
+TE:Event_025,Event_025,Seizure,2031-03-10,day,Region_004,Country_009,,,10476000.0,,,,,,,,,,EFR_Transport.xlsx,"119, 120, 121, 122",,,Sea,2031,client extract
+TE:Event_026,Event_026,Seizure,2031-05-26,day,Region_004,Country_009,,,10217000.0,,,,,,,,,,EFR_Transport.xlsx,"123, 124, 125, 126",,,Sea,2031,client extract
+TE:Event_027,Event_027,Seizure,2032-06-30,day,Region_004,Country_009,,,10892000.0,,,,,,,,,,EFR_Transport.xlsx,"127, 128, 129, 130",,,Sea,2032,client extract
+TE:Event_028,Event_028,Seizure,2032-04-11,day,Region_001,Country_014,,,4167000.0,,,,,,,,,,EFR_Transport.xlsx,"131, 132, 133, 134",,,Sea,2032,client extract
+TE:Event_029,Event_029,Seizure,2032-01-23,day,Region_003,Country_013,,,9281000.0,,,,,,,,,,EFR_Transport.xlsx,"135, 136, 137, 138",,,Sea,2032,client extract
+TE:Event_030,Event_030,Seizure,2031-05-20,day,Region_003,Country_007,,,7220000.0,,,,,,,,,,EFR_Transport.xlsx,"139, 140",,,Sea,2031,client extract
+TE:Event_031,Event_031,Seizure,2032-04-10,day,Region_004,Country_009,,,10916000.0,,,,,,,,,,EFR_Transport.xlsx,"141, 142, 143, 144",,,Sea,2032,client extract
+TE:Event_032,Event_032,Temporary Detention,2032-04-06,day,Region_001,Country_018,,,4594000.0,,,,,,,,,,EFR_Transport.xlsx,"145, 146, 147, 148, 149, 150",,,Sea,2032,client extract
+TE:Event_033,Event_033,Seizure,2032-07-03,day,Region_004,Country_009,,,8395000.0,,,,,,,,,,EFR_Transport.xlsx,"151, 152, 153, 154",,,Sea,2032,client extract
+TE:Event_034,Event_034,Seizure,2032-05-12,day,Region_004,Country_003,,,11412000.0,,,,,,,,,,EFR_Transport.xlsx,"155, 156, 157, 158",,,Sea,2032,client extract
+TE:Event_035,Event_035,Seizure,2031-08-21,day,Region_002,Country_011,,,10350000.0,,,,,,,,,,EFR_Transport.xlsx,"159, 160",,,Sea,2031,client extract
+TE:Event_036,Event_036,Seizure,2032-08-30,day,Region_004,Country_009,,,11482000.0,,,,,,,,,,EFR_Transport.xlsx,"161, 162, 163, 164",,,Sea,2032,client extract
+TE:Event_037,Event_037,Seizure,2032-10-22,day,Region_004,Country_009,,,11180000.0,,,,,,,,,,EFR_Transport.xlsx,"165, 166, 167, 168",,,Sea,2032,client extract
+TE:Event_038,Event_038,Seizure,2032-07-26,day,Region_003,Country_008,,,1701000.0,,,,,,,,,,EFR_Transport.xlsx,"169, 170, 171, 172",,,Sea,2032,client extract
+TE:Event_039,Event_039,Seizure,2032-04-09,day,Region_003,Country_016,,,2917000.0,,,,,,,,,,EFR_Transport.xlsx,"173, 174, 175, 176",,,Sea,2032,client extract
+TE:Event_040,Event_040,Temporary Detention,2031-11-24,day,Region_001,Country_015,,,10843000.0,,,,,,,,,,EFR_Transport.xlsx,"177, 178, 179, 180",,,Sea,2031,client extract
+TE:Event_041,Event_041,Seizure,2032-09-17,day,Region_004,Country_009,,,11458000.0,,,,,,,,,,EFR_Transport.xlsx,"181, 182",,,Sea,2032,client extract
+TE:Event_042,Event_042,Seizure,2031-07-20,day,Region_002,Country_002,,,7667000.0,,,,,,,,,,EFR_Transport.xlsx,"183, 184, 185, 186, 187, 188, 189",,,Sea,2031,client extract
+TE:Event_043,Event_043,Seizure,2032-12-04,day,Region_002,Country_011,,,9904000.0,,,,,,,,,,EFR_Transport.xlsx,"190, 191, 192, 193",,,Sea,2032,client extract
+TE:Event_044,Event_044,Seizure,2031-02-11,day,Region_004,Country_009,,,10665000.0,,,,,,,,,,EFR_Transport.xlsx,"194, 195, 196, 197",,,Sea,2031,client extract
+TE:Event_045,Event_045,Seizure,2031-08-29,day,Region_005,Country_005,,,7751000.0,,,,,,,,,,EFR_Transport.xlsx,"198, 199, 200, 201",,,Sea,2031,client extract

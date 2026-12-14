@@ -1,0 +1,388 @@
+rule_id,table,record_key,source_file,source_row,column,original_value,cleaned_value,action,note
+DQ01,event,EV:Event_065,EFR_Events.xlsx,"62, 63",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_130,EFR_Events.xlsx,"75, 76",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_110,EFR_Events.xlsx,"93, 94",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_008,EFR_Events.xlsx,"111, 112",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_040,EFR_Events.xlsx,"114, 115",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_167,EFR_Events.xlsx,"170, 171",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ01,event,EV:Event_010,EFR_Events.xlsx,"185, 186",,2 rows,1 row,Fixed automatically,rows merged; non-missing values kept
+DQ07,event,Event_148,EFR_Events.xlsx,8,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_037,EFR_Events.xlsx,12,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_005,EFR_Events.xlsx,13,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_045,EFR_Events.xlsx,15,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_188,EFR_Events.xlsx,16,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_091,EFR_Events.xlsx,18,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_077,EFR_Events.xlsx,29,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_159,EFR_Events.xlsx,36,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_039,EFR_Events.xlsx,37,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_111,EFR_Events.xlsx,38,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_176,EFR_Events.xlsx,40,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_145,EFR_Events.xlsx,43,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_099,EFR_Events.xlsx,50,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_098,EFR_Events.xlsx,53,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_075,EFR_Events.xlsx,56,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_140,EFR_Events.xlsx,64,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_034,EFR_Events.xlsx,78,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_169,EFR_Events.xlsx,82,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_132,EFR_Events.xlsx,96,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_127,EFR_Events.xlsx,98,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_168,EFR_Events.xlsx,101,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_102,EFR_Events.xlsx,102,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_138,EFR_Events.xlsx,106,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_177,EFR_Events.xlsx,107,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_119,EFR_Events.xlsx,119,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_083,EFR_Events.xlsx,120,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_017,EFR_Events.xlsx,123,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_185,EFR_Events.xlsx,135,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_146,EFR_Events.xlsx,139,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_131,EFR_Events.xlsx,159,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_044,EFR_Events.xlsx,167,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_079,EFR_Events.xlsx,168,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_036,EFR_Events.xlsx,189,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_187,EFR_Events.xlsx,193,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_062,EFR_Events.xlsx,196,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_121,EFR_Events.xlsx,199,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,event,Event_190,EFR_Events.xlsx,200,Region,,,Flagged for review,no other record for this country; left blank
+DQ06,event,EV:Event_033,EFR_Events.xlsx,2,Event comment,Synthetic example: A seizure record was entered. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_089,EFR_Events.xlsx,3,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_089,EFR_Events.xlsx,3,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_064,EFR_Events.xlsx,5,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_148,EFR_Events.xlsx,8,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_148,EFR_Events.xlsx,8,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_037,EFR_Events.xlsx,12,Event comment,Synthetic example: A customer complaint was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_027,EFR_Events.xlsx,17,Media source / Web link,https://example.invalid/source_004,,Flagged for review,
+DQ06,event,EV:Event_091,EFR_Events.xlsx,18,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_162,EFR_Events.xlsx,20,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_179,EFR_Events.xlsx,21,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_096,EFR_Events.xlsx,22,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_153,EFR_Events.xlsx,23,Media source / Web link,https://example.invalid/source_023,,Flagged for review,
+DQ06,event,EV:Event_122,EFR_Events.xlsx,24,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_018,EFR_Events.xlsx,25,Event comment,Synthetic example: A customer complaint was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_108,EFR_Events.xlsx,27,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ14,event,EV:Event_108,EFR_Events.xlsx,27,Sample quantity seized,576411508.0,,Flagged for review,
+DQ06,event,EV:Event_013,EFR_Events.xlsx,30,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_101,EFR_Events.xlsx,31,Event comment,Synthetic example: A test purchase was documented. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_106,EFR_Events.xlsx,33,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ11,event,EV:Event_106,EFR_Events.xlsx,33,Raid type,Complete Production (Primary/Making/Packing),,Flagged for review,event type is Investigation Sample
+DQ16,event,EV:Event_106,EFR_Events.xlsx,33,Media source / Web link,https://example.invalid/source_027,,Flagged for review,
+DQ06,event,EV:Event_161,EFR_Events.xlsx,34,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_068,EFR_Events.xlsx,35,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_159,EFR_Events.xlsx,36,Event comment,Synthetic example: A test purchase was documented. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_100,EFR_Events.xlsx,39,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_015,EFR_Events.xlsx,41,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_135,EFR_Events.xlsx,42,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_135,EFR_Events.xlsx,42,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_028,EFR_Events.xlsx,44,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_155,EFR_Events.xlsx,46,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_193,EFR_Events.xlsx,47,Event comment,Synthetic example: A temporary detention record was entered. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_166,EFR_Events.xlsx,48,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_139,EFR_Events.xlsx,49,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_099,EFR_Events.xlsx,50,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_097,EFR_Events.xlsx,51,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_112,EFR_Events.xlsx,52,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_184,EFR_Events.xlsx,54,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_075,EFR_Events.xlsx,56,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_059,EFR_Events.xlsx,57,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_023,EFR_Events.xlsx,58,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_114,EFR_Events.xlsx,59,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_114,EFR_Events.xlsx,59,Media source / Web link,https://example.invalid/source_026,,Flagged for review,
+DQ06,event,EV:Event_109,EFR_Events.xlsx,60,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_109,EFR_Events.xlsx,60,Media source / Web link,https://example.invalid/source_003,,Flagged for review,
+DQ06,event,EV:Event_065,EFR_Events.xlsx,"62, 63",Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_065,EFR_Events.xlsx,"62, 63",Media source / Web link,"Social media (Facebook, Instagram etc...)",,Flagged for review,
+DQ06,event,EV:Event_140,EFR_Events.xlsx,64,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_181,EFR_Events.xlsx,68,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_181,EFR_Events.xlsx,68,Media source / Web link,https://example.invalid/source_014,,Flagged for review,
+DQ06,event,EV:Event_124,EFR_Events.xlsx,69,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_051,EFR_Events.xlsx,71,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_103,EFR_Events.xlsx,73,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_043,EFR_Events.xlsx,74,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_130,EFR_Events.xlsx,"75, 76",Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_130,EFR_Events.xlsx,"75, 76",Media source / Web link,https://example.invalid/source_001,,Flagged for review,
+DQ06,event,EV:Event_034,EFR_Events.xlsx,78,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_171,EFR_Events.xlsx,79,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_038,EFR_Events.xlsx,80,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_104,EFR_Events.xlsx,81,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_090,EFR_Events.xlsx,85,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_071,EFR_Events.xlsx,87,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_056,EFR_Events.xlsx,89,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_056,EFR_Events.xlsx,89,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_180,EFR_Events.xlsx,92,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_180,EFR_Events.xlsx,92,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_110,EFR_Events.xlsx,"93, 94",Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_009,EFR_Events.xlsx,95,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_132,EFR_Events.xlsx,96,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_170,EFR_Events.xlsx,97,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_127,EFR_Events.xlsx,98,Event comment,Synthetic example: An in-market observation was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_150,EFR_Events.xlsx,99,Event comment,Synthetic example: A market survey observation was logged. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_086,EFR_Events.xlsx,100,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_102,EFR_Events.xlsx,102,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_001,EFR_Events.xlsx,104,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_052,EFR_Events.xlsx,105,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_138,EFR_Events.xlsx,106,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_177,EFR_Events.xlsx,107,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_142,EFR_Events.xlsx,108,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_008,EFR_Events.xlsx,"111, 112",Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_008,EFR_Events.xlsx,"111, 112",Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_040,EFR_Events.xlsx,"114, 115",Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_175,EFR_Events.xlsx,116,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_016,EFR_Events.xlsx,118,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_119,EFR_Events.xlsx,119,Event comment,Synthetic example: A seizure record was entered. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_141,EFR_Events.xlsx,121,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_017,EFR_Events.xlsx,123,Event comment,Synthetic example: A sample was logged for investigation. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_082,EFR_Events.xlsx,124,Event comment,Synthetic example: A sample was logged for investigation. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_178,EFR_Events.xlsx,127,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_123,EFR_Events.xlsx,128,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_123,EFR_Events.xlsx,128,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_143,EFR_Events.xlsx,129,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_042,EFR_Events.xlsx,130,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_047,EFR_Events.xlsx,131,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_116,EFR_Events.xlsx,132,Media source / Web link,https://example.invalid/source_024,,Flagged for review,
+DQ06,event,EV:Event_061,EFR_Events.xlsx,133,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_133,EFR_Events.xlsx,134,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_185,EFR_Events.xlsx,135,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_172,EFR_Events.xlsx,137,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_146,EFR_Events.xlsx,139,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_107,EFR_Events.xlsx,140,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_041,EFR_Events.xlsx,141,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_154,EFR_Events.xlsx,142,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_154,EFR_Events.xlsx,142,Media source / Web link,Press,,Flagged for review,
+DQ06,event,EV:Event_144,EFR_Events.xlsx,145,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_144,EFR_Events.xlsx,145,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_066,EFR_Events.xlsx,146,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_050,EFR_Events.xlsx,148,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_050,EFR_Events.xlsx,148,Sample quantity seized,0,,Flagged for review,
+DQ16,event,EV:Event_022,EFR_Events.xlsx,150,Media source / Web link,https://example.invalid/source_011,,Flagged for review,
+DQ06,event,EV:Event_118,EFR_Events.xlsx,152,Event comment,Synthetic example: A seizure record was entered. No quantity is recorded. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_182,EFR_Events.xlsx,153,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_069,EFR_Events.xlsx,154,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ13,event,EV:Event_069,EFR_Events.xlsx,154,Sample quantity seized,0,,Flagged for review,
+DQ06,event,EV:Event_004,EFR_Events.xlsx,155,Event comment,Synthetic example: An in-market observation was recorded. A quantity field is populated.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_024,EFR_Events.xlsx,160,Media source / Web link,Web publication / Internet,,Flagged for review,
+DQ06,event,EV:Event_165,EFR_Events.xlsx,161,Event comment,Synthetic example: A temporary detention record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_072,EFR_Events.xlsx,164,Event comment,Synthetic example: A factory raid record was entered. No quantity is recorded. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_163,EFR_Events.xlsx,165,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_044,EFR_Events.xlsx,167,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_074,EFR_Events.xlsx,169,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_167,EFR_Events.xlsx,"170, 171",Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_120,EFR_Events.xlsx,172,Event comment,Synthetic example: A market survey observation was logged. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_046,EFR_Events.xlsx,173,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_136,EFR_Events.xlsx,175,Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_020,EFR_Events.xlsx,176,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_191,EFR_Events.xlsx,177,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_191,EFR_Events.xlsx,177,Media source / Web link,https://example.invalid/source_016,,Flagged for review,
+DQ06,event,EV:Event_019,EFR_Events.xlsx,178,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_080,EFR_Events.xlsx,179,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_093,EFR_Events.xlsx,180,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_093,EFR_Events.xlsx,180,Media source / Web link,https://example.invalid/source_005,,Flagged for review,
+DQ06,event,EV:Event_113,EFR_Events.xlsx,181,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_192,EFR_Events.xlsx,182,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_081,EFR_Events.xlsx,183,Event comment,Synthetic example: A seizure record was entered. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_010,EFR_Events.xlsx,"185, 186",Event comment,Synthetic example: A market survey observation was logged. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_094,EFR_Events.xlsx,187,Event comment,Synthetic example: A sample was logged for investigation. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_186,EFR_Events.xlsx,188,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_186,EFR_Events.xlsx,188,Media source / Web link,https://example.invalid/source_013,,Flagged for review,
+DQ06,event,EV:Event_026,EFR_Events.xlsx,191,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_026,EFR_Events.xlsx,191,Media source / Web link,https://example.invalid/source_015,,Flagged for review,
+DQ06,event,EV:Event_007,EFR_Events.xlsx,192,Event comment,Synthetic example: A seizure record was entered. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_187,EFR_Events.xlsx,193,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_151,EFR_Events.xlsx,194,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_060,EFR_Events.xlsx,195,Event comment,Synthetic example: A test purchase was documented. A quantity field is populated.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_121,EFR_Events.xlsx,199,Event comment,Synthetic example: A customer complaint was recorded. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_190,EFR_Events.xlsx,200,Event comment,Synthetic example: A test purchase was documented. No quantity is recorded.,,Flagged for review,placeholder text
+DQ06,event,EV:Event_049,EFR_Events.xlsx,201,Event comment,Synthetic example: A factory raid record was entered. A quantity field is populated. A placeholder source link is present.,,Flagged for review,placeholder text
+DQ16,event,EV:Event_049,EFR_Events.xlsx,201,Media source / Web link,https://example.invalid/source_019,,Flagged for review,
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Event reference number,SB_ prefix,removed,Fixed automatically,200 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Region,SB_ prefix,removed,Fixed automatically,169 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Country,SB_ prefix,removed,Fixed automatically,200 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Event province,SB_ prefix,removed,Fixed automatically,157 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Event Locations,SB_ prefix,removed,Fixed automatically,148 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Sample reference,SB_ prefix,removed,Fixed automatically,185 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Sample Brand,SB_ prefix,removed,Fixed automatically,177 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Sample Differentiator,SB_ prefix,removed,Fixed automatically,130 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Sample ODM,SB_ prefix,removed,Fixed automatically,116 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Counterfeit main group,SB_ prefix,removed,Fixed automatically,91 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Counterfeit group,SB_ prefix,removed,Fixed automatically,96 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Counterfeit group name,SB_ prefix,removed,Fixed automatically,95 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,Counterfeit group country of origin,SB_ prefix,removed,Fixed automatically,74 values
+DQ02,sample,(column),EFR_Product_Samples.xlsx,,AAMS lot size,SB_ prefix,removed,Fixed automatically,1 values
+DQ03,sample,SM:Sample_121,EFR_Product_Samples.xlsx,24,Sample product category name, Waterpipe Tobacco (Hookah or Shisha Tobacco),Waterpipe Tobacco (Hookah or Shisha Tobacco),Fixed automatically,
+DQ03,sample,SM:Sample_122,EFR_Product_Samples.xlsx,145,Sample product category name, Waterpipe Tobacco (Hookah or Shisha Tobacco),Waterpipe Tobacco (Hookah or Shisha Tobacco),Fixed automatically,
+DQ07,sample,SM:Sample_121,EFR_Product_Samples.xlsx,24,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row27,EFR_Product_Samples.xlsx,27,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row45,EFR_Product_Samples.xlsx,45,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_089,EFR_Product_Samples.xlsx,54,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_014,EFR_Product_Samples.xlsx,68,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_047,EFR_Product_Samples.xlsx,70,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row80,EFR_Product_Samples.xlsx,80,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_054,EFR_Product_Samples.xlsx,92,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_038,EFR_Product_Samples.xlsx,95,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_149,EFR_Product_Samples.xlsx,96,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_041,EFR_Product_Samples.xlsx,109,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_090,EFR_Product_Samples.xlsx,115,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row116,EFR_Product_Samples.xlsx,116,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_073,EFR_Product_Samples.xlsx,119,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_057,EFR_Product_Samples.xlsx,120,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_087,EFR_Product_Samples.xlsx,122,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_125,EFR_Product_Samples.xlsx,123,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_132,EFR_Product_Samples.xlsx,127,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_130,EFR_Product_Samples.xlsx,128,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_157,EFR_Product_Samples.xlsx,131,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_002,EFR_Product_Samples.xlsx,135,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_098,EFR_Product_Samples.xlsx,147,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row157,EFR_Product_Samples.xlsx,157,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_171,EFR_Product_Samples.xlsx,163,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_068,EFR_Product_Samples.xlsx,167,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_139,EFR_Product_Samples.xlsx,169,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_081,EFR_Product_Samples.xlsx,171,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_080,EFR_Product_Samples.xlsx,178,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_163,EFR_Product_Samples.xlsx,179,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:NOREF-row180,EFR_Product_Samples.xlsx,180,Region,,,Flagged for review,no other record for this country; left blank
+DQ07,sample,SM:Sample_061,EFR_Product_Samples.xlsx,182,Region,,,Flagged for review,no other record for this country; left blank
+DQ05,sample,SM:Sample_158,EFR_Product_Samples.xlsx,36,Sample product category name,NICOTINE GUM,Nicotine Gum,Fixed automatically,
+DQ05,sample,SM:Sample_101,EFR_Product_Samples.xlsx,150,Sample product category name,NICOTINE FILM,Nicotine Film,Fixed automatically,
+DQ05,sample,SM:Sample_088,EFR_Product_Samples.xlsx,165,Sample product category name,NICOTINE GUM,Nicotine Gum,Fixed automatically,
+DQ10,sample,SM:Sample_173,EFR_Product_Samples.xlsx,6,Counterfeit group,Group_001,,Flagged for review,sample type is Competitor
+DQ08,sample,SM:NOREF-row14,EFR_Product_Samples.xlsx,14,Sample reference,,SM:NOREF-row14,Flagged for review,surrogate key assigned
+DQ10,sample,SM:Sample_004,EFR_Product_Samples.xlsx,17,Counterfeit group,Group_039,,Flagged for review,sample type is Owner Tampered Device
+DQ10,sample,SM:Sample_112,EFR_Product_Samples.xlsx,18,Counterfeit group,Group_044,,Flagged for review,sample type is Competitor
+DQ08,sample,SM:NOREF-row21,EFR_Product_Samples.xlsx,21,Sample reference,,SM:NOREF-row21,Flagged for review,surrogate key assigned
+DQ10,sample,SM:Sample_168,EFR_Product_Samples.xlsx,22,Counterfeit group,Group_056,,Flagged for review,sample type is Competitor
+DQ08,sample,SM:NOREF-row27,EFR_Product_Samples.xlsx,27,Sample reference,,SM:NOREF-row27,Flagged for review,surrogate key assigned
+DQ10,sample,SM:Sample_156,EFR_Product_Samples.xlsx,29,Counterfeit group,Group_006,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_179,EFR_Product_Samples.xlsx,30,Counterfeit group,Group_005,,Flagged for review,sample type is Generic
+DQ12,sample,SM:Sample_131,EFR_Product_Samples.xlsx,35,Quantity inspected,801.0,,Flagged for review,seized 6
+DQ08,sample,SM:NOREF-row39,EFR_Product_Samples.xlsx,39,Sample reference,,SM:NOREF-row39,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row40,EFR_Product_Samples.xlsx,40,Sample reference,,SM:NOREF-row40,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row45,EFR_Product_Samples.xlsx,45,Sample reference,,SM:NOREF-row45,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row46,EFR_Product_Samples.xlsx,46,Sample reference,,SM:NOREF-row46,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row52,EFR_Product_Samples.xlsx,52,Sample reference,,SM:NOREF-row52,Flagged for review,surrogate key assigned
+DQ13,sample,SM:Sample_046,EFR_Product_Samples.xlsx,56,Sample quantity seized,0,,Flagged for review,
+DQ09,sample,SM:Sample_063,EFR_Product_Samples.xlsx,57,Sample Brand,,,Fixed automatically,brand not recorded
+DQ13,sample,SM:Sample_039,EFR_Product_Samples.xlsx,58,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_035,EFR_Product_Samples.xlsx,59,Counterfeit group,Group_001,,Flagged for review,sample type is Competitor
+DQ12,sample,SM:Sample_114,EFR_Product_Samples.xlsx,60,Quantity inspected,951.0,,Flagged for review,seized 412
+DQ14,sample,SM:Sample_015,EFR_Product_Samples.xlsx,66,Sample quantity seized,660538727.0,,Flagged for review,
+DQ08,sample,SM:NOREF-row80,EFR_Product_Samples.xlsx,80,Sample reference,,SM:NOREF-row80,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row83,EFR_Product_Samples.xlsx,83,Sample reference,,SM:NOREF-row83,Flagged for review,surrogate key assigned
+DQ13,sample,SM:Sample_169,EFR_Product_Samples.xlsx,86,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_018,EFR_Product_Samples.xlsx,90,Counterfeit group,Group_005,,Flagged for review,sample type is Owner Authentic
+DQ10,sample,SM:Sample_113,EFR_Product_Samples.xlsx,93,Counterfeit group,Group_036,,Flagged for review,sample type is To be Analyzed
+DQ10,sample,SM:Sample_012,EFR_Product_Samples.xlsx,101,Counterfeit group,Group_023,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_144,EFR_Product_Samples.xlsx,102,Counterfeit group,Group_008,,Flagged for review,sample type is No Sample
+DQ08,sample,SM:NOREF-row108,EFR_Product_Samples.xlsx,108,Sample reference,,SM:NOREF-row108,Flagged for review,surrogate key assigned
+DQ08,sample,SM:NOREF-row116,EFR_Product_Samples.xlsx,116,Sample reference,,SM:NOREF-row116,Flagged for review,surrogate key assigned
+DQ10,sample,SM:Sample_028,EFR_Product_Samples.xlsx,117,Counterfeit group,Group_045,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_130,EFR_Product_Samples.xlsx,128,Counterfeit group,Group_001,,Flagged for review,sample type is No Sample
+DQ13,sample,SM:Sample_130,EFR_Product_Samples.xlsx,128,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_108,EFR_Product_Samples.xlsx,130,Counterfeit group,Group_008,,Flagged for review,sample type is To be Analyzed
+DQ08,sample,SM:NOREF-row132,EFR_Product_Samples.xlsx,132,Sample reference,,SM:NOREF-row132,Flagged for review,surrogate key assigned
+DQ13,sample,SM:Sample_086,EFR_Product_Samples.xlsx,136,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_064,EFR_Product_Samples.xlsx,137,Counterfeit group,Group_005,,Flagged for review,sample type is Generic
+DQ10,sample,SM:Sample_167,EFR_Product_Samples.xlsx,140,Counterfeit group,Group_039,,Flagged for review,sample type is Owner Tampered Device
+DQ10,sample,SM:Sample_082,EFR_Product_Samples.xlsx,141,Counterfeit group,Group_005,,Flagged for review,sample type is Generic
+DQ10,sample,SM:Sample_140,EFR_Product_Samples.xlsx,146,Counterfeit group,Group_053,,Flagged for review,sample type is Competitor
+DQ12,sample,SM:Sample_095,EFR_Product_Samples.xlsx,156,Quantity inspected,6162.0,,Flagged for review,seized 0
+DQ13,sample,SM:Sample_095,EFR_Product_Samples.xlsx,156,Sample quantity seized,0,,Flagged for review,
+DQ08,sample,SM:NOREF-row157,EFR_Product_Samples.xlsx,157,Sample reference,,SM:NOREF-row157,Flagged for review,surrogate key assigned
+DQ10,sample,SM:Sample_120,EFR_Product_Samples.xlsx,161,Counterfeit group,Group_022,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_096,EFR_Product_Samples.xlsx,162,Counterfeit group,Group_032,,Flagged for review,sample type is Competitor
+DQ09,sample,SM:Sample_068,EFR_Product_Samples.xlsx,167,Sample Brand,,,Fixed automatically,brand not recorded
+DQ09,sample,SM:Sample_139,EFR_Product_Samples.xlsx,169,Sample Brand,,,Fixed automatically,brand not recorded
+DQ08,sample,SM:NOREF-row180,EFR_Product_Samples.xlsx,180,Sample reference,,SM:NOREF-row180,Flagged for review,surrogate key assigned
+DQ13,sample,SM:Sample_043,EFR_Product_Samples.xlsx,185,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_183,EFR_Product_Samples.xlsx,189,Counterfeit group,Group_011,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_017,EFR_Product_Samples.xlsx,190,Counterfeit group,Group_001,,Flagged for review,sample type is No Sample
+DQ13,sample,SM:Sample_017,EFR_Product_Samples.xlsx,190,Sample quantity seized,0,,Flagged for review,
+DQ10,sample,SM:Sample_097,EFR_Product_Samples.xlsx,191,Counterfeit group,Group_055,,Flagged for review,sample type is Competitor
+DQ10,sample,SM:Sample_071,EFR_Product_Samples.xlsx,194,Counterfeit group,Group_060,,Flagged for review,sample type is Competitor
+DQ22,sample,(column),EFR_Product_Samples.xlsx,,Sample ODM,ODM_0xx,odm_market,Fixed automatically,no channel in this file; market code kept
+DQ04,transport,(column),EFR_Transport.xlsx,1,Orgnization Type,Orgnization Type,organization_role,Fixed automatically,
+DQ22,transport,(column),EFR_Transport.xlsx,,Sample ODM,Market_004 DOM,odm_market + odm_channel,Fixed automatically,
+DQ09,transport,TR:6,EFR_Transport.xlsx,6,Sample Brand,UNKNOWN,,Fixed automatically,
+DQ09,transport,TR:7,EFR_Transport.xlsx,7,Sample Brand,UNKNOWN,,Fixed automatically,
+DQ09,transport,TR:139,EFR_Transport.xlsx,139,Sample Brand,UNKNOWN,,Fixed automatically,
+DQ09,transport,TR:140,EFR_Transport.xlsx,140,Sample Brand,UNKNOWN,,Fixed automatically,
+DQ20,shipment,Transport_001,EFR_Transport.xlsx,"6, 7",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_033,EFR_Transport.xlsx,"12, 13, 14, 15, 16",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_025,EFR_Transport.xlsx,"21, 22, 23, 24",Document Reference Number,,,Flagged for review,
+DQ19,shipment,Transport_009,EFR_Transport.xlsx,"25, 26, 27, 28, 29, 30, 31, 32",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ19,shipment,Transport_004,EFR_Transport.xlsx,"33, 34, 35, 36, 37, 38, 39",Sample Brand / Sample Quantity,"1 brands, 3 quantities",,Flagged for review,first brand and largest quantity kept
+DQ19,shipment,Transport_026,EFR_Transport.xlsx,"40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_031,EFR_Transport.xlsx,"55, 56, 57, 58",Equipment Type,,,Flagged for review,
+DQ20,shipment,Transport_031,EFR_Transport.xlsx,"55, 56, 57, 58",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_044,EFR_Transport.xlsx,"67, 68",Document Reference Number,,,Flagged for review,
+DQ19,shipment,Transport_018,EFR_Transport.xlsx,"69, 70, 71, 72",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_040,EFR_Transport.xlsx,"77, 78, 79, 80",Equipment Type,,,Flagged for review,
+DQ19,shipment,Transport_008,EFR_Transport.xlsx,"81, 82, 83, 84, 85, 86",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ19,shipment,Transport_011,EFR_Transport.xlsx,"105, 106, 107, 108, 109, 110, 111",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_011,EFR_Transport.xlsx,"105, 106, 107, 108, 109, 110, 111",Equipment Type,,,Flagged for review,
+DQ20,shipment,Transport_014,EFR_Transport.xlsx,"117, 118",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_023,EFR_Transport.xlsx,"119, 120, 121, 122",Document Reference Number,,,Flagged for review,
+DQ19,shipment,Transport_017,EFR_Transport.xlsx,"131, 132, 133, 134",Sample Brand / Sample Quantity,"1 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_017,EFR_Transport.xlsx,"131, 132, 133, 134",Equipment Type,,,Flagged for review,
+DQ20,shipment,Transport_029,EFR_Transport.xlsx,"139, 140",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_007,EFR_Transport.xlsx,"141, 142, 143, 144",Document Reference Number,,,Flagged for review,
+DQ19,shipment,Transport_024,EFR_Transport.xlsx,"145, 146, 147, 148, 149, 150",Sample Brand / Sample Quantity,"1 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_024,EFR_Transport.xlsx,"145, 146, 147, 148, 149, 150",Document Reference Number,,,Flagged for review,
+DQ20,shipment,Transport_035,EFR_Transport.xlsx,"161, 162, 163, 164",Document Reference Number,,,Flagged for review,
+DQ19,shipment,Transport_039,EFR_Transport.xlsx,"173, 174, 175, 176",Sample Brand / Sample Quantity,"1 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ19,shipment,Transport_020,EFR_Transport.xlsx,"183, 184, 185, 186, 187, 188, 189",Sample Brand / Sample Quantity,"2 brands, 2 quantities",,Flagged for review,first brand and largest quantity kept
+DQ20,shipment,Transport_020,EFR_Transport.xlsx,"183, 184, 185, 186, 187, 188, 189",Document Reference Number,,,Flagged for review,
+DQ21,routing_point,(column),EFR_Transport.xlsx,,Routing Country,1 distinct value,,Flagged for review,routes need the synthetic route legs (Step 4)
+DQ20,party,TR:5,EFR_Transport.xlsx,5,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:7,EFR_Transport.xlsx,7,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:9,EFR_Transport.xlsx,9,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:13,EFR_Transport.xlsx,13,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:20,EFR_Transport.xlsx,20,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:22,EFR_Transport.xlsx,22,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:25,EFR_Transport.xlsx,25,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:28,EFR_Transport.xlsx,28,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:44,EFR_Transport.xlsx,44,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:45,EFR_Transport.xlsx,45,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:49,EFR_Transport.xlsx,49,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:58,EFR_Transport.xlsx,58,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:59,EFR_Transport.xlsx,59,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:66,EFR_Transport.xlsx,66,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:68,EFR_Transport.xlsx,68,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:69,EFR_Transport.xlsx,69,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:71,EFR_Transport.xlsx,71,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:76,EFR_Transport.xlsx,76,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:79,EFR_Transport.xlsx,79,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:81,EFR_Transport.xlsx,81,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:84,EFR_Transport.xlsx,84,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:89,EFR_Transport.xlsx,89,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:91,EFR_Transport.xlsx,91,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:98,EFR_Transport.xlsx,98,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:102,EFR_Transport.xlsx,102,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:106,EFR_Transport.xlsx,106,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:113,EFR_Transport.xlsx,113,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:118,EFR_Transport.xlsx,118,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:121,EFR_Transport.xlsx,121,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:126,EFR_Transport.xlsx,126,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:128,EFR_Transport.xlsx,128,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:133,EFR_Transport.xlsx,133,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:134,EFR_Transport.xlsx,134,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:136,EFR_Transport.xlsx,136,Organization name,,,Flagged for review,role nan
+DQ20,party,TR:140,EFR_Transport.xlsx,140,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:143,EFR_Transport.xlsx,143,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:151,EFR_Transport.xlsx,151,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:156,EFR_Transport.xlsx,156,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:159,EFR_Transport.xlsx,159,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:161,EFR_Transport.xlsx,161,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:167,EFR_Transport.xlsx,167,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:180,EFR_Transport.xlsx,180,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:181,EFR_Transport.xlsx,181,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:189,EFR_Transport.xlsx,189,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:192,EFR_Transport.xlsx,192,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:196,EFR_Transport.xlsx,196,Organization name,,,Flagged for review,role Other
+DQ20,party,TR:200,EFR_Transport.xlsx,200,Organization name,,,Flagged for review,role Other
+DQ23,transport,(file),EFR_Transport.xlsx,,,200 rows,"45 shipments, 46 routing points, 200 parties",Fixed automatically,
+DQ18,event,(file),EFR_Events.xlsx vs Product Samples,,Event reference number,192 shared references,,Flagged for review,country agrees on 2% of them; not joined
+DQ18,event,(file),EFR_Events.xlsx vs Transport,,Event reference number,45 shared references,,Flagged for review,country agrees on 4% of them; not joined
+DQ17,event,(file),EFR_Events.xlsx,,Event date - Year / Month,month name + year,event_date,Fixed automatically,precision: month
+DQ15,all,(file),EFR_Events.xlsx,,quantity,,,Flagged for review,unit not stated; sticks assumed for cigarettes
+DQ17,event,(file),EFR_Product_Samples.xlsx,,Event date - Year / Month,month name + year,event_date,Fixed automatically,precision: month
+DQ15,all,(file),EFR_Product_Samples.xlsx,,quantity,,,Flagged for review,unit not stated; sticks assumed for cigarettes
+DQ17,event,(file),EFR_Transport.xlsx,,Event date - Year / Month,month name + year,event_date,Fixed automatically,precision: day
+DQ15,all,(file),EFR_Transport.xlsx,,quantity,,,Flagged for review,unit not stated; sticks assumed for cigarettes
