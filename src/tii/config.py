@@ -36,3 +36,13 @@ def claude_model() -> str:
 
 def max_questions() -> int:
     return int(secret("MAX_QUESTIONS_PER_SESSION", 15))
+
+
+def max_new_questions_per_day() -> int:
+    """Backstop across all visitors of a public app. Saved answers are not counted."""
+    return int(secret("MAX_NEW_QUESTIONS_PER_DAY", 60))
+
+
+def access_code() -> str:
+    """Optional code that viewers enter before the assistant answers. Empty = no code."""
+    return str(secret("ASK_ACCESS_CODE", "") or "")

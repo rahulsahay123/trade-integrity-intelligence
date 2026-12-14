@@ -1,9 +1,10 @@
 """Ask the data: conversational analysis with labelled, checked and traceable statements."""
+import hmac
 import pandas as pd
 import streamlit as st
 import ui
 from tii import assistant, graph, semantic
-from tii.config import max_questions
+from tii.config import max_questions, max_new_questions_per_day, access_code
 from tii.tools import Session, execute
 from views.common import role, names_on
 
@@ -154,14 +155,20 @@ def _run(question, r):
     s = Session(r, use_names=names_on(), persona=st.session_state.get("persona", "Research analyst"))
     memory = [{"q": t["question"], "a": t["result"].answer} for t in chat if not t["result"].error]
     key = assistant.cache_key(question, s, memory)
-    if used >= max_questions() and key not in assistant._ANSWERS:
-        st.warning(f"This session has reached its limit of {max_questions()} new questions. Saved answers can still be shown.")
-        return
+    if key not in assistant._ANSWERS:
+        if used >= max_questions():
+            st.warning(f"This session has reached its limit of {max_questions()} new questions. Saved answers can still be shown.")
+            return
+        if assistant.daily_used() >= max_new_questions_per_day():
+            st.warning("Today's allowance of new questions for this demonstration has been used. Saved answers and all other "
+                       "pages remain available.")
+            return
     with st.spinner("Analysing the evidence..."):
         res = assistant.ask(question, s, memory, llm=_llm())
     chat.append({"question": question, "result": res, "role": r.key})
     if not res.from_cache and not res.error:
         st.session_state["questions_used"] = used + 1
+        assistant.count_new_question()
     if res.audit:
         st.session_state.setdefault("audit", []).append(res.audit)
         graph.write_audit(res.audit)
@@ -180,29 +187,51 @@ def audit_download(key):
         st.download_button("Download audit log (CSV)", csv, "audit_log.csv", "text/csv", key=key)
 
 
+def _locked() -> bool:
+    return bool(access_code()) and not st.session_state.get("ask_unlocked")
+
+
+def _access_form():
+    with st.form("access", border=True):
+        st.markdown("**Enter the access code to ask your own questions**")
+        st.caption("The code is shared with invited reviewers. All other pages are open without it.")
+        entered = st.text_input("Access code", type="password")
+        if st.form_submit_button("Unlock"):
+            if hmac.compare_digest(entered.strip().encode(), access_code().encode()):
+                st.session_state["ask_unlocked"] = True
+                st.rerun()
+            st.error("That code is not recognised.")
+
+
 def render():
     r = role()
     online = _llm() is not None
+    locked = online and _locked()
+    ready = online and not locked
     ui.page_header("Ask the data", "Ask in plain language; every statement comes back labelled, checked and traceable",
                    "Answers use only governed definitions and the records your role may see.")
     a, b = st.columns([3, 1])
     persona = a.radio("I am a", list(PERSONAS), horizontal=True, key="persona")
     counter = b.empty()
+    _counter(counter)
 
     question = st.session_state.pop("pending_question", None) or st.session_state.pop("next_question", None)
     st.caption("Suggested questions")
     for col, q in zip(st.columns(3), PERSONAS[persona]):
-        if col.button(q, key=f"s_{q}", width="stretch", disabled=not online):
+        if col.button(q, key=f"s_{q}", width="stretch", disabled=not ready):
             question = q
-    typed = st.chat_input("Ask about markets, brands, Counterfeit Groups, routes, entities or cases", disabled=not online)
+    typed = st.chat_input("Ask about markets, brands, Counterfeit Groups, routes, entities or cases", disabled=not ready)
     question = typed or question
     st.markdown("---")
 
-    if not online:
-        _counter(counter)
-        st.info("The assistant is not connected in this environment. Below is a worked example; its checks and evidence are real.")
-        if question:
-            st.caption(f"Question received: {question}")
+    if not ready:
+        if locked:
+            if question:                      # keep a question sent from another page until the code is entered
+                st.session_state["pending_question"] = question
+            _access_form()
+            st.caption("Below is a worked example; its checks and evidence are real.")
+        else:
+            st.info("The assistant is not connected in this environment. Below is a worked example; its checks and evidence are real.")
         _offline_example(r)
         ui.footer()
         return

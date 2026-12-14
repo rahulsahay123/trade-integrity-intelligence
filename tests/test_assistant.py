@@ -79,3 +79,30 @@ def test_chat_page_end_to_end_and_cap():
     at.session_state["questions_used"] = 15
     at.chat_input[0].set_value("Which organisations recur across seizures?").run()
     assert any("limit" in w.value for w in at.warning)
+
+
+def _page(env: str):
+    return AppTest.from_string(f"import os\n{env}\n" + SCRIPT.format(app=str(ROOT / "app"), tests=str(ROOT / "tests")),
+                               default_timeout=180)
+
+
+def test_access_code_locks_and_unlocks(monkeypatch):
+    monkeypatch.setenv("ASK_ACCESS_CODE", "review-2026")
+    at = _page("").run()
+    assert not at.exception and at.chat_input[0].disabled
+    at.text_input[0].set_value("wrong")
+    at.button(key="FormSubmitter:access-Unlock").click().run()
+    assert any("not recognised" in e.value for e in at.error)
+    at.text_input[0].set_value("review-2026")
+    at.button(key="FormSubmitter:access-Unlock").click().run()
+    assert at.session_state["ask_unlocked"] and not at.chat_input[0].disabled
+
+
+def test_daily_limit_blocks_new_but_not_saved_questions(monkeypatch):
+    monkeypatch.setattr(assistant, "_DAILY", {"date": assistant._today(), "n": 0})
+    monkeypatch.setenv("MAX_NEW_QUESTIONS_PER_DAY", "1")
+    at = _page("").run()
+    at.chat_input[0].set_value("Where is Brand_008 growing in Country_051 today?").run()
+    assert at.session_state["questions_used"] == 1
+    at.chat_input[0].set_value("A brand new question about routes").run()
+    assert any("allowance" in w.value for w in at.warning)

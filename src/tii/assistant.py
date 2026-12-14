@@ -84,6 +84,22 @@ def client():
 
 
 _ANSWERS: dict[str, Result] = {}          # shared across sessions in one app process
+_DAILY = {"date": "", "n": 0}              # new questions today, all visitors (resets on restart or at UTC midnight)
+
+
+def _today() -> str:
+    return time.strftime("%Y-%m-%d", time.gmtime())
+
+
+def daily_used() -> int:
+    if _DAILY["date"] != _today():
+        _DAILY.update(date=_today(), n=0)
+    return _DAILY["n"]
+
+
+def count_new_question():
+    daily_used()
+    _DAILY["n"] += 1
 
 
 def cache_key(question: str, s: T.Session, memory: list) -> str:
