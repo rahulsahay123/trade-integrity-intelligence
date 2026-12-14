@@ -1,6 +1,6 @@
 """Tools the assistant can call. Each applies the user's role first, registers its result as
 evidence (E1, E2, ...) and returns a compact preview that includes the evidence ID.
-Chart tools are added in Step 8."""
+Chart tools (make_chart, show_network) only record a chart request; the app draws it from the evidence."""
 from __future__ import annotations
 import json
 from dataclasses import dataclass, field
@@ -64,6 +64,15 @@ TOOLS = [
      "input_schema": {"type": "object", "properties": {"focus": {"type": "string"}}, "required": ["focus"]}},
     {"name": "source_records", "description": "List the individual records behind a previous evidence item, with source file and row.",
      "input_schema": {"type": "object", "properties": {"evidence_id": {"type": "string"}}, "required": ["evidence_id"]}},
+    {"name": "make_chart", "description": "Draw a chart from the table in an earlier evidence item. Use when a trend or comparison is easier to see than read. Use column names exactly as returned.",
+     "input_schema": {"type": "object", "properties": {"evidence_id": {"type": "string"},
+         "kind": {"type": "string", "enum": ["line", "bar"]}, "x": {"type": "string"}, "y": {"type": "string"},
+         "series": {"type": "string", "description": "optional column that splits lines or bars"},
+         "highlight": {**S_ARR, "description": "series values the story is about; others are drawn in grey (line only)"},
+         "percent": {"type": "boolean"}, "title": {"type": "string"}}, "required": ["evidence_id", "kind", "x", "y", "title"]}},
+    {"name": "show_network", "description": "Show the network around one entity (organisation, person, location, CF Group, case entity or document).",
+     "input_schema": {"type": "object", "properties": {"focus": {"type": "string"}, "hops": {"type": "integer", "minimum": 1, "maximum": 3},
+         "title": {"type": "string"}}, "required": ["focus", "title"]}},
     {"name": "respond", "description": "ALWAYS call last. Every statement must cite the evidence IDs (E1, E2...) it relies on.",
      "input_schema": {"type": "object", "properties": {
          "answer_markdown": {"type": "string", "description": "Short answer, lead with the finding."},
@@ -84,8 +93,7 @@ def execute(name: str, a: dict, s: Session) -> dict:
         cat.update(survey_markets=[m for m in mk if not r.markets or m in r.markets],
                    display_names=names() if s.use_names else "off; use codes",
                    top_cf_groups=query("SELECT cf_group, count(*) n FROM sample WHERE cf_group IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 10").cf_group.tolist(),
-                   role={"name": r.name, "markets": list(r.markets) or "all", "case_platform": r.case_platform},
-                   graph_store=graph.backend_name())
+                   role={"name": r.name, "markets": list(r.markets) or "all", "case_platform": r.case_platform})
         return cat
     if name == "query_metrics":
         df, ev = semantic.query_metrics(a["metrics"], a.get("dimensions"), a.get("filters"), a.get("year_from"), a.get("year_to"), role=r)
@@ -134,10 +142,33 @@ def execute(name: str, a: dict, s: Session) -> dict:
         df = semantic.source_records(ev.detail["lineage"])
         eid = L.add(name, f"Source records for {a['evidence_id']}", df)
         return {"evidence_id": eid, "records": len(df), "data": preview(df, 25)}
+    if name == "make_chart":
+        return _make_chart(a, s)
+    if name == "show_network":
+        G = graph.for_role(r)
+        i = graph.resolve(G, a["focus"])
+        if not i:
+            return {"error": f"No entity matches {a['focus']!r} for this role."}
+        s.figures.append({"kind": "network", "focus": i, "hops": max(1, min(int(a.get("hops", 2)), 3)), "title": a["title"]})
+        return {"ok": True, "focus": graph.disp(G, i), "figure": len(s.figures)}
     if name == "respond":
         s.final = a
         return {"ok": True}
     return {"error": f"Unknown tool {name}"}
+
+
+def _make_chart(a, s):
+    ev = s.ledger.items.get(a["evidence_id"])
+    if not ev or not isinstance(ev.data, pd.DataFrame) or ev.data.empty:
+        return {"error": "That evidence item has no table to chart."}
+    cols = list(ev.data.columns)
+    missing = [c for c in (a["x"], a["y"], a.get("series")) if c and c not in cols]
+    if missing:
+        return {"error": f"Unknown column(s) {missing}. Available: {cols}"}
+    if not pd.api.types.is_numeric_dtype(ev.data[a["y"]]):
+        return {"error": f"Column {a['y']} is not numeric."}
+    s.figures.append({**a, "kind": a["kind"]})
+    return {"ok": True, "figure": len(s.figures)}
 
 
 def _routes(a, s):

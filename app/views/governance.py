@@ -41,6 +41,8 @@ def render():
         st.dataframe(log, hide_index=True, width="stretch")
         st.caption("Each question is logged with role, answer, statement checks, evidence and data versions. Entries are kept "
                    "permanently and can be downloaded.")
+        from views.ask import audit_download
+        audit_download("dl_gov")
     st.markdown("#### Capability status")
     st.dataframe(pd.DataFrame([
         ("Plain-language questions with follow-ups and memory", "Prototype"),

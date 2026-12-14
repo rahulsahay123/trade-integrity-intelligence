@@ -165,6 +165,7 @@ NODE_STYLE = {  # colour slot + marker symbol (shape is the second channel, so c
     "CFGroup": (CAT[3], "triangle-up"), "CaseEntity": (CAT[4], "pentagon"), "Document": (CAT[5], "hexagon"),
 }
 OTHER = ("#8A94A6", "circle-open")
+NODE_NAMES = {"CaseEntity": "Case record", "CFGroup": "CF Group"}
 
 
 def collapse_events(G, keep=None):
@@ -208,10 +209,10 @@ def network_figure(G, focus=None, height=560, max_labels=24, use_names=True):
         color, symbol = NODE_STYLE.get(lab, OTHER)
         txt = [(f"{n} ({H.nodes[n]['display_name']})" if (use_names and H.nodes[n].get("display_name")) else H.nodes[n].get("name", n)) for n in ns]
         fig.add_trace(go.Scatter(
-            x=[pos[n][0] for n in ns], y=[pos[n][1] for n in ns], mode="markers+text", name=lab,
+            x=[pos[n][0] for n in ns], y=[pos[n][1] for n in ns], mode="markers+text", name=NODE_NAMES.get(lab, lab),
             text=[t if n in labelled else "" for t, n in zip(txt, ns)], textposition="top center",
             textfont=dict(size=11, color=U["ink"]),
-            hovertext=[f"<b>{t}</b><br>{lab}<br>origin: {H.nodes[n].get('origin', '')}" for t, n in zip(txt, ns)], hoverinfo="text",
+            hovertext=[f"<b>{t}</b><br>{NODE_NAMES.get(lab, lab)}<br>origin: {H.nodes[n].get('origin', '')}" for t, n in zip(txt, ns)], hoverinfo="text",
             marker=dict(symbol=symbol, size=[26 if n == focus else min(11 + deg.get(n, 0) ** 0.5 * 2, 24) for n in ns],
                         color=color, line=dict(color="#FFFFFF", width=2))))
     fig.update_layout(height=height, xaxis=dict(visible=False), yaxis=dict(visible=False), legend=dict(y=-0.04))

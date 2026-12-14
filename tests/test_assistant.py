@@ -1,0 +1,81 @@
+"""The assistant loop, run against the scripted stand-in: real tools, evidence, checks, charts, cache and audit."""
+import re
+import sys
+from pathlib import Path
+from streamlit.testing.v1 import AppTest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "src"), str(ROOT / "tests")]
+from fake_llm import FakeLLM  # noqa: E402
+from test_ui import TECH, visible_text  # noqa: E402
+from tii import assistant  # noqa: E402
+from tii.security import ROLES  # noqa: E402
+from tii.tools import Session  # noqa: E402
+
+
+def test_loop_verifies_statements_and_draws_chart():
+    llm = FakeLLM()
+    r = assistant.ask("Where is Brand_008 growing?", Session(ROLES["global"]), llm=llm, use_cache=False)
+    assert not r.error and r.answer.startswith("**Kestland")
+    assert [s["check"] for s in r.statements][:3] == ["Verified", "Verified", "Evidence cited"]
+    assert r.unmatched_numbers == []
+    assert r.figures and r.figures[0]["kind"] == "line"
+    assert set(r.evidence) == {"E1", "E2", "E3"}
+    assert r.audit["question"] == "Where is Brand_008 growing?" and r.audit["data_version"]
+    assert llm.calls == 3
+
+
+def test_wrong_number_is_flagged():
+    r = assistant.ask("Which organisations recur?", Session(ROLES["global"]), llm=FakeLLM(), use_cache=False)
+    checks = {s["text"]: s["check"] for s in r.statements}
+    assert checks["Organization_023 appears in 46 events between 2028 and 2032."] == "Verified"
+    assert checks["Organization_080 appears in 38 events."].startswith("Number not found")
+
+
+def test_answer_cache_avoids_second_call():
+    llm = FakeLLM()
+    s = Session(ROLES["global"])
+    first = assistant.ask("How is Kaspar Venn connected to Selmar Distribution?", s, llm=llm)
+    n = llm.calls
+    again = assistant.ask("how is kaspar venn connected to selmar distribution", Session(ROLES["global"]), llm=llm)
+    assert again.from_cache and llm.calls == n and again.answer == first.answer
+    other_role = assistant.ask("How is Kaspar Venn connected to Selmar Distribution?", Session(ROLES["market"]), llm=llm)
+    assert not other_role.from_cache            # cache is per role
+
+
+def test_offline_without_key(monkeypatch):
+    monkeypatch.setattr(assistant, "client", lambda: None)
+    r = assistant.ask("anything new", Session(ROLES["global"]), use_cache=False)
+    assert r.error == "offline"
+
+
+def test_prompt_never_names_technology_to_users():
+    for tool in __import__("tii.tools", fromlist=["TOOLS"]).TOOLS:
+        assert not TECH.search(tool["description"]), tool["name"]
+
+
+SCRIPT = """
+import sys
+sys.path[:0] = [{app!r}, {tests!r}]
+import ui
+import streamlit as st
+from fake_llm import FakeLLM
+st.session_state.setdefault("_pages", {{"ask": None}})
+st.session_state.setdefault("_test_client", FakeLLM())
+from views import ask
+ask.render()
+"""
+
+
+def test_chat_page_end_to_end_and_cap():
+    at = AppTest.from_string(SCRIPT.format(app=str(ROOT / "app"), tests=str(ROOT / "tests")), default_timeout=180).run()
+    assert not at.exception
+    at.chat_input[0].set_value("Where is Brand_008 growing in Country_051?").run()
+    assert not at.exception, [e.value for e in at.exception]
+    text = re.sub(r"<[^>]+>", " ", visible_text(at))
+    assert "Kestland" in text and "Verified" in text
+    assert not TECH.search(text.replace("Query used", ""))
+    assert at.session_state["questions_used"] == 1 and len(at.session_state["audit"]) == 1
+    at.session_state["questions_used"] = 15
+    at.chat_input[0].set_value("Which organisations recur across seizures?").run()
+    assert any("limit" in w.value for w in at.warning)
