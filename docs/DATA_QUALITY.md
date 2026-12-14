@@ -77,7 +77,7 @@ Three anonymized extracts (EFR_Events.xlsx: 200 rows, EFR_Product_Samples.xlsx: 
 | `efr_routing_point` | 46 | one row per routing point of a shipment |
 | `efr_party` | 200 | one row per organisation role on a shipment |
 
-Every table carries `source_file`, `source_row` (Excel row numbers) and `record_origin`, so each value can be traced to its row in the original extract. Issue-level detail is in `data/processed/dq_issues.csv`.
+Every table carries `source_file`, `source_row` (Excel row numbers) and `record_origin`, so each value can be traced to its row in the original extract. Issue-level detail is in `data/client_extract/cleansed/dq_issues.csv`.
 
 ## Open questions for the data owner
 

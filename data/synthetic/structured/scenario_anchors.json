@@ -1,0 +1,9 @@
+{
+  "top_counterfeit_brand_in_client_data": "Brand_008",
+  "group_001_origin_in_client_data": "Country_003",
+  "seizure_report_event": "SY:EV-00213",
+  "seizure_report_doc_id": "DOC-SR-ANCHOR",
+  "forensic_report_cf_group": "Group_001",
+  "case_note_case": "CASE-01",
+  "note": "Used by the document generator in Step 5 so documents point at real synthetic records."
+}

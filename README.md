@@ -4,7 +4,7 @@ A conversational analytics prototype for brand-protection data: market pack surv
 enforcement and forensic records, and case intelligence. Analysts ask questions in plain
 language and every answer is traced back to its source records.
 
-> Status: setup (Step 2 of 10). Prototype only. Data is anonymized sample data plus
+> Status: Step 4 of 10 (data ready; app in progress). Prototype only. Data is anonymized sample data plus
 > clearly labelled synthetic data.
 
 ## Stack
@@ -17,9 +17,8 @@ Python · Streamlit (Community Cloud) · Claude API · DuckDB · Neo4j AuraDB ·
 |---|---|
 | `app/` | Streamlit app (`streamlit_app.py` is the entry point) |
 | `src/tii/` | Data pipeline, semantic layer, knowledge graph, assistant |
-| `data/raw/` | Anonymized sample extracts (neutral names) |
-| `data/processed/` | Cleansed and harmonized data |
-| `data/documents/` | Synthetic PDF documents and the document register |
+| `data/client_extract/` | **Data shared by the client** (`raw/` as received, `cleansed/` after quality rules) |
+| `data/synthetic/` | **Data we generated** to fill gaps (`structured/` tables, `documents/` PDFs) |
 | `docs/` | Naming conventions, data-quality report, demo script |
 | `scripts/` | Utilities, including the sensitive-name check |
 | `tests/` | Automated checks |

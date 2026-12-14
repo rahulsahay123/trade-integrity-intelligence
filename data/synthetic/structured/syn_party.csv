@@ -1,0 +1,139 @@
+shipment_id,organization_role,organization,record_origin
+SY-SH-0001,Carrier,Organization_023,synthetic
+SY-SH-0001,Consignee,Organization_013,synthetic
+SY-SH-0001,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0002,Carrier,Organization_023,synthetic
+SY-SH-0002,Consignee,Organization_013,synthetic
+SY-SH-0002,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0003,Carrier,Organization_023,synthetic
+SY-SH-0003,Consignee,Organization_013,synthetic
+SY-SH-0003,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0004,Carrier,Organization_023,synthetic
+SY-SH-0004,Consignee,Organization_013,synthetic
+SY-SH-0004,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0005,Carrier,Organization_023,synthetic
+SY-SH-0005,Consignee,Organization_013,synthetic
+SY-SH-0005,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0006,Carrier,Organization_023,synthetic
+SY-SH-0006,Consignee,Organization_013,synthetic
+SY-SH-0006,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0007,Carrier,Organization_023,synthetic
+SY-SH-0007,Consignee,Organization_013,synthetic
+SY-SH-0007,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0008,Carrier,Organization_023,synthetic
+SY-SH-0008,Consignee,Organization_013,synthetic
+SY-SH-0008,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0009,Carrier,Organization_023,synthetic
+SY-SH-0009,Consignee,Organization_013,synthetic
+SY-SH-0009,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0010,Carrier,Organization_023,synthetic
+SY-SH-0010,Consignee,Organization_013,synthetic
+SY-SH-0010,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0011,Carrier,Organization_023,synthetic
+SY-SH-0011,Consignee,Organization_013,synthetic
+SY-SH-0011,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0012,Carrier,Organization_023,synthetic
+SY-SH-0012,Consignee,Organization_013,synthetic
+SY-SH-0012,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0013,Carrier,Organization_023,synthetic
+SY-SH-0013,Consignee,Organization_013,synthetic
+SY-SH-0013,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0014,Carrier,Organization_023,synthetic
+SY-SH-0014,Consignee,Organization_013,synthetic
+SY-SH-0014,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0015,Carrier,Organization_023,synthetic
+SY-SH-0015,Consignee,Organization_013,synthetic
+SY-SH-0015,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0016,Carrier,Organization_023,synthetic
+SY-SH-0016,Consignee,Organization_013,synthetic
+SY-SH-0016,Consignor (Shipper),Organization_053,synthetic
+SY-SH-0017,Carrier,Organization_023,synthetic
+SY-SH-0017,Consignee,Organization_036,synthetic
+SY-SH-0017,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0018,Carrier,Organization_023,synthetic
+SY-SH-0018,Consignee,Organization_038,synthetic
+SY-SH-0018,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0019,Carrier,Organization_079,synthetic
+SY-SH-0019,Consignee,Organization_038,synthetic
+SY-SH-0019,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0020,Carrier,Organization_023,synthetic
+SY-SH-0020,Consignee,Organization_036,synthetic
+SY-SH-0020,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0021,Carrier,Organization_023,synthetic
+SY-SH-0021,Consignee,Organization_038,synthetic
+SY-SH-0021,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0022,Carrier,Organization_023,synthetic
+SY-SH-0022,Consignee,Organization_038,synthetic
+SY-SH-0022,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0023,Carrier,Organization_079,synthetic
+SY-SH-0023,Consignee,Organization_055,synthetic
+SY-SH-0023,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0024,Carrier,Organization_023,synthetic
+SY-SH-0024,Consignee,Organization_038,synthetic
+SY-SH-0024,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0025,Carrier,Organization_023,synthetic
+SY-SH-0025,Consignee,Organization_036,synthetic
+SY-SH-0025,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0026,Carrier,Organization_023,synthetic
+SY-SH-0026,Consignee,Organization_038,synthetic
+SY-SH-0026,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0027,Carrier,Organization_023,synthetic
+SY-SH-0027,Consignee,Organization_055,synthetic
+SY-SH-0027,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0028,Carrier,Organization_079,synthetic
+SY-SH-0028,Consignee,Organization_055,synthetic
+SY-SH-0028,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0029,Carrier,Organization_023,synthetic
+SY-SH-0029,Consignee,Organization_055,synthetic
+SY-SH-0029,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0030,Carrier,Organization_023,synthetic
+SY-SH-0030,Consignee,Organization_038,synthetic
+SY-SH-0030,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0031,Carrier,Organization_079,synthetic
+SY-SH-0031,Consignee,Organization_038,synthetic
+SY-SH-0031,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0032,Carrier,Organization_023,synthetic
+SY-SH-0032,Consignee,Organization_055,synthetic
+SY-SH-0032,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0033,Carrier,Organization_079,synthetic
+SY-SH-0033,Consignee,Organization_055,synthetic
+SY-SH-0033,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0034,Carrier,Organization_079,synthetic
+SY-SH-0034,Consignee,Organization_055,synthetic
+SY-SH-0034,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0035,Carrier,Organization_079,synthetic
+SY-SH-0035,Consignee,Organization_036,synthetic
+SY-SH-0035,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0036,Carrier,Organization_023,synthetic
+SY-SH-0036,Consignee,Organization_038,synthetic
+SY-SH-0036,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0037,Carrier,Organization_079,synthetic
+SY-SH-0037,Consignee,Organization_055,synthetic
+SY-SH-0037,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0038,Carrier,Organization_079,synthetic
+SY-SH-0038,Consignee,Organization_038,synthetic
+SY-SH-0038,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0039,Carrier,Organization_079,synthetic
+SY-SH-0039,Consignee,Organization_055,synthetic
+SY-SH-0039,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0040,Carrier,Organization_023,synthetic
+SY-SH-0040,Consignee,Organization_055,synthetic
+SY-SH-0040,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0041,Carrier,Organization_023,synthetic
+SY-SH-0041,Consignee,Organization_036,synthetic
+SY-SH-0041,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0042,Carrier,Organization_079,synthetic
+SY-SH-0042,Consignee,Organization_038,synthetic
+SY-SH-0042,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0043,Carrier,Organization_023,synthetic
+SY-SH-0043,Consignee,Organization_036,synthetic
+SY-SH-0043,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0044,Carrier,Organization_023,synthetic
+SY-SH-0044,Consignee,Organization_055,synthetic
+SY-SH-0044,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0045,Carrier,Organization_079,synthetic
+SY-SH-0045,Consignee,Organization_036,synthetic
+SY-SH-0045,Consignor (Shipper),Organization_080,synthetic
+SY-SH-0046,Carrier,Organization_079,synthetic
+SY-SH-0046,Consignee,Organization_055,synthetic
+SY-SH-0046,Consignor (Shipper),Organization_080,synthetic

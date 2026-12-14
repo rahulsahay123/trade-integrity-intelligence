@@ -11,10 +11,10 @@ TABLES, DQ = run()
 
 
 def test_no_records_lost():
-    raw_events = pd.read_excel(ROOT / "data/raw/EFR_Events.xlsx")
+    raw_events = pd.read_excel(ROOT / "data/client_extract/raw/EFR_Events.xlsx")
     assert (TABLES["efr_event"].source_file == "EFR_Events.xlsx").sum() == raw_events["Event reference number"].nunique()
-    assert len(TABLES["efr_sample"]) == len(pd.read_excel(ROOT / "data/raw/EFR_Product_Samples.xlsx"))
-    assert len(TABLES["efr_party"]) == len(pd.read_excel(ROOT / "data/raw/EFR_Transport.xlsx"))
+    assert len(TABLES["efr_sample"]) == len(pd.read_excel(ROOT / "data/client_extract/raw/EFR_Product_Samples.xlsx"))
+    assert len(TABLES["efr_party"]) == len(pd.read_excel(ROOT / "data/client_extract/raw/EFR_Transport.xlsx"))
 
 
 def test_lineage_columns_everywhere():

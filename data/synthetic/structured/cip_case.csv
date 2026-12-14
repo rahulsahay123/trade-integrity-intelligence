@@ -1,0 +1,3 @@
+case_id,case_title,case_status,record_origin
+CASE-01,Group_001 supply chain into Country_051,Open,simulated (CIP)
+CASE-02,Group_005 activity in Country_018,Open,simulated (CIP)

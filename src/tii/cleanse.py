@@ -1,8 +1,8 @@
 """Cleanse and harmonize the three Enforcement and Forensic Records (EFR) extracts.
 
-Input : data/raw/EFR_Events.xlsx, EFR_Product_Samples.xlsx, EFR_Transport.xlsx
-Output: data/processed/*.csv  (clean tables with lineage columns)
-        data/processed/dq_issues.csv  (one row per issue found, with the original value)
+Input : data/client_extract/raw/EFR_Events.xlsx, EFR_Product_Samples.xlsx, EFR_Transport.xlsx
+Output: data/client_extract/cleansed/*.csv  (clean tables with lineage columns)
+        data/client_extract/cleansed/dq_issues.csv  (one row per issue found, with the original value)
         docs/DATA_QUALITY.md  (report)
 
 Principles
@@ -21,7 +21,9 @@ import re
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW, OUT, DOCS = ROOT / "data" / "raw", ROOT / "data" / "processed", ROOT / "docs"
+RAW = ROOT / "data" / "client_extract" / "raw"
+OUT = ROOT / "data" / "client_extract" / "cleansed"
+DOCS = ROOT / "docs"
 ORIGIN = "client extract"
 MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August",
                                       "September", "October", "November", "December"], start=1)}
@@ -445,7 +447,7 @@ def write_report(tables, dq):
         lines.append(f"| `{k}` | {len(v)} | {grains[k]} |")
     lines += ["", "Every table carries `source_file`, `source_row` (Excel row numbers) and `record_origin`, so each "
               "value can be traced to its row in the original extract. Issue-level detail is in "
-              "`data/processed/dq_issues.csv`.", "",
+              "`data/client_extract/cleansed/dq_issues.csv`.", "",
               "## Open questions for the data owner", "",
               "1. Unit of the quantity fields, by product category.",
               "2. Whether a Counterfeit Group may legitimately sit on non-counterfeit samples.",

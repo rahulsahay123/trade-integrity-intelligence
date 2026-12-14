@@ -1,0 +1,9 @@
+entity_id,entity_name,entity_type,market,case_id,status,record_origin
+CIP-E-001,Nordline Logistics Limited,Organization,Country_009,CASE-01,Confirmed,simulated (CIP)
+CIP-E-002,K. Venn,Person,Country_051,CASE-01,Confirmed,simulated (CIP)
+CIP-E-003,Tallow Bay Traders,Organization,Country_051,CASE-01,Unconfirmed,simulated (CIP)
+CIP-E-004,Brightharbor Freight Co.,Organization,Country_051,CASE-01,Confirmed,simulated (CIP)
+CIP-E-005,Selmar Distribution,Organization,Country_051,CASE-01,Unconfirmed,simulated (CIP)
+CIP-E-006,Delta Pack Exports FZE,Organization,Country_003,CASE-01,Unconfirmed,simulated (CIP)
+CIP-E-007,M. Solt,Person,Country_018,CASE-02,Unconfirmed,simulated (CIP)
+CIP-E-008,Harrow Imports,Organization,Country_018,CASE-02,Unconfirmed,simulated (CIP)

@@ -1,0 +1,9 @@
+code,display_name,region,has_survey,record_origin
+Country_051,Kestland,Region_001,True,synthetic
+Country_009,Veloria,Region_002,True,synthetic
+Country_018,Marovia,Region_001,True,synthetic
+Country_054,Lindor,Region_003,True,synthetic
+Country_016,Brennmark,Region_002,True,synthetic
+Country_021,Ostavia,Region_003,True,synthetic
+Country_003,Free Zone Q,,False,synthetic
+Country_001,Transit State,,False,synthetic

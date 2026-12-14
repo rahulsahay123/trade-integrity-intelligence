@@ -1,0 +1,223 @@
+event_key,event_ref,event_type,event_date,date_precision,region,country,location,quantity,transport_means,cf_group,owner_brands_impacted,record_origin
+SY:EV-00001,EV-00001,Factory Raid,2028-02-26,day,Region_001,Country_051,Location_011,490000.0,,Group_001,Yes,synthetic
+SY:EV-00002,EV-00002,Seizure,2028-03-16,day,Region_002,Country_009,Location_007,6300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00003,EV-00003,Seizure,2028-03-01,day,Region_002,Country_009,Location_007,10500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00004,EV-00004,Seizure,2028-02-29,day,Region_002,Country_009,Location_007,10200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00005,EV-00005,Seizure,2028-02-19,day,Region_002,Country_009,Location_007,11900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00006,EV-00006,Seizure,2028-03-26,day,Region_002,Country_009,Location_007,7700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00007,EV-00007,Market Survey,2028-01-20,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00008,EV-00008,In Market,2028-03-04,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00009,EV-00009,Investigation Sample,2028-03-19,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00010,EV-00010,Seizure,2028-05-13,day,Region_001,Country_051,Location_011,530000.0,,Group_001,Yes,synthetic
+SY:EV-00011,EV-00011,Seizure,2028-05-20,day,Region_002,Country_009,Location_007,10600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00012,EV-00012,Seizure,2028-06-04,day,Region_002,Country_009,Location_007,4600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00013,EV-00013,Seizure,2028-06-15,day,Region_002,Country_009,Location_007,7300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00014,EV-00014,Seizure,2028-04-30,day,Region_002,Country_009,Location_007,11600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00015,EV-00015,Test Purchase,2028-04-09,day,Region_001,Country_018,,,,Group_005,No,synthetic
+SY:EV-00016,EV-00016,Seizure,2028-05-11,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00017,EV-00017,Test Purchase,2028-04-11,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00018,EV-00018,Test Purchase,2028-07-14,day,Region_001,Country_051,Location_002,110000.0,,Group_001,Yes,synthetic
+SY:EV-00019,EV-00019,Seizure,2028-08-17,day,Region_002,Country_009,Location_007,7700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00020,EV-00020,Seizure,2028-08-09,day,Region_002,Country_009,Location_007,5500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00021,EV-00021,Seizure,2028-08-26,day,Region_002,Country_009,Location_007,11300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00022,EV-00022,Seizure,2028-08-06,day,Region_002,Country_009,Location_007,5800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00023,EV-00023,Investigation Sample,2028-07-31,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00024,EV-00024,In Market,2028-09-15,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00025,EV-00025,Test Purchase,2028-10-08,day,Region_001,Country_051,Location_002,50000.0,,Group_001,Yes,synthetic
+SY:EV-00026,EV-00026,Seizure,2028-12-13,day,Region_002,Country_009,Location_007,9800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00027,EV-00027,Seizure,2028-11-04,day,Region_002,Country_009,Location_007,5700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00028,EV-00028,Seizure,2028-11-21,day,Region_002,Country_009,Location_007,11100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00029,EV-00029,Seizure,2028-11-25,day,Region_002,Country_009,Location_007,8800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00030,EV-00030,Seizure,2028-10-31,day,Region_002,Country_009,Location_007,6100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00031,EV-00031,Seizure,2028-11-01,day,Region_002,Country_009,Location_007,7700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00032,EV-00032,Seizure,2028-10-09,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00033,EV-00033,In Market,2028-11-16,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00034,EV-00034,Factory Raid,2029-01-13,day,Region_001,Country_051,,540000.0,,Group_001,Yes,synthetic
+SY:EV-00035,EV-00035,Seizure,2029-02-17,day,Region_002,Country_009,Location_007,4800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00036,EV-00036,Seizure,2029-01-23,day,Region_002,Country_009,Location_007,8900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00037,EV-00037,Seizure,2029-01-04,day,Region_002,Country_009,Location_007,6500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00038,EV-00038,Seizure,2029-02-18,day,Region_002,Country_009,Location_007,6300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00039,EV-00039,Seizure,2029-01-18,day,Region_002,Country_009,Location_007,6000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00040,EV-00040,Factory Raid,2029-02-18,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00041,EV-00041,Market Survey,2029-01-24,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00042,EV-00042,Factory Raid,2029-03-20,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00043,EV-00043,Factory Raid,2029-04-27,day,Region_001,Country_051,Location_011,330000.0,,Group_001,Yes,synthetic
+SY:EV-00044,EV-00044,Seizure,2029-06-03,day,Region_002,Country_009,Location_007,9800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00045,EV-00045,Seizure,2029-05-31,day,Region_002,Country_009,Location_007,8100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00046,EV-00046,Seizure,2029-05-05,day,Region_002,Country_009,Location_007,11100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00047,EV-00047,Seizure,2029-06-22,day,Region_002,Country_009,Location_007,6000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00048,EV-00048,Seizure,2029-06-05,day,Region_002,Country_009,Location_007,10800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00049,EV-00049,Seizure,2029-05-25,day,Region_002,Country_009,Location_007,9500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00050,EV-00050,Test Purchase,2029-04-04,day,Region_001,Country_018,,,,Group_005,No,synthetic
+SY:EV-00051,EV-00051,Investigation Sample,2029-05-15,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00052,EV-00052,Seizure,2029-07-23,day,Region_001,Country_051,Location_011,580000.0,,Group_001,Yes,synthetic
+SY:EV-00053,EV-00053,Seizure,2029-08-17,day,Region_002,Country_009,Location_007,4200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00054,EV-00054,Seizure,2029-09-01,day,Region_002,Country_009,Location_007,5400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00055,EV-00055,Seizure,2029-07-09,day,Region_002,Country_009,Location_007,4100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00056,EV-00056,Seizure,2029-08-03,day,Region_002,Country_009,Location_007,10100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00057,EV-00057,Market Survey,2029-07-16,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00058,EV-00058,Seizure,2029-11-08,day,Region_001,Country_051,Location_002,540000.0,,Group_001,Yes,synthetic
+SY:EV-00059,EV-00059,Seizure,2029-11-17,day,Region_002,Country_009,Location_007,11500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00060,EV-00060,Seizure,2029-11-08,day,Region_002,Country_009,Location_007,6700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00061,EV-00061,Seizure,2029-10-20,day,Region_002,Country_009,Location_007,5600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00062,EV-00062,Seizure,2029-11-25,day,Region_002,Country_009,Location_007,6400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00063,EV-00063,Seizure,2029-10-31,day,Region_002,Country_009,Location_007,7800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00064,EV-00064,Seizure,2029-12-18,day,Region_002,Country_009,Location_007,11300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00065,EV-00065,Test Purchase,2029-12-17,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00066,EV-00066,Seizure,2029-12-21,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00067,EV-00067,Customer Complaint,2029-11-14,day,Region_003,Country_054,,,,,No,synthetic
+SY:EV-00068,EV-00068,Seizure,2030-02-24,day,Region_001,Country_051,,370000.0,,Group_001,Yes,synthetic
+SY:EV-00069,EV-00069,Factory Raid,2030-02-02,day,Region_001,Country_051,,140000.0,,Group_001,Yes,synthetic
+SY:EV-00070,EV-00070,Seizure,2030-02-28,day,Region_002,Country_009,Location_007,6600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00071,EV-00071,Seizure,2030-02-21,day,Region_002,Country_009,Location_007,10100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00072,EV-00072,Seizure,2030-01-14,day,Region_002,Country_009,Location_007,8700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00073,EV-00073,Seizure,2030-02-02,day,Region_002,Country_009,Location_007,7400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00074,EV-00074,Seizure,2030-02-01,day,Region_002,Country_009,Location_007,4900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00075,EV-00075,Seizure,2030-01-17,day,Region_002,Country_009,Location_007,9700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00076,EV-00076,Investigation Sample,2030-03-22,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00077,EV-00077,Test Purchase,2030-01-07,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00078,EV-00078,In Market,2030-01-15,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00079,EV-00079,Seizure,2030-05-03,day,Region_001,Country_051,,250000.0,,Group_001,Yes,synthetic
+SY:EV-00080,EV-00080,Factory Raid,2030-06-08,day,Region_001,Country_051,Location_011,170000.0,,Group_001,Yes,synthetic
+SY:EV-00081,EV-00081,Seizure,2030-05-11,day,Region_002,Country_009,Location_007,10300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00082,EV-00082,Seizure,2030-04-18,day,Region_002,Country_009,Location_007,8400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00083,EV-00083,Seizure,2030-04-24,day,Region_002,Country_009,Location_007,9800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00084,EV-00084,Seizure,2030-04-18,day,Region_002,Country_009,Location_007,6200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00085,EV-00085,Test Purchase,2030-04-29,day,Region_001,Country_018,,,,Group_005,No,synthetic
+SY:EV-00086,EV-00086,Factory Raid,2030-06-04,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00087,EV-00087,Market Survey,2030-04-05,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00088,EV-00088,Customer Complaint,2030-06-18,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00089,EV-00089,In Market,2030-06-18,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00090,EV-00090,Factory Raid,2030-06-04,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00091,EV-00091,Customer Complaint,2030-04-03,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00092,EV-00092,Seizure,2030-09-11,day,Region_001,Country_051,Location_011,220000.0,,Group_001,Yes,synthetic
+SY:EV-00093,EV-00093,Test Purchase,2030-09-25,day,Region_001,Country_051,Location_002,560000.0,,Group_001,Yes,synthetic
+SY:EV-00094,EV-00094,Seizure,2030-09-26,day,Region_002,Country_009,Location_007,7900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00095,EV-00095,Seizure,2030-08-06,day,Region_002,Country_009,Location_007,9000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00096,EV-00096,Seizure,2030-09-10,day,Region_002,Country_009,Location_007,6200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00097,EV-00097,Seizure,2030-09-02,day,Region_002,Country_009,Location_007,10700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00098,EV-00098,Factory Raid,2030-08-12,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00099,EV-00099,Market Survey,2030-09-13,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00100,EV-00100,Market Survey,2030-09-11,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00101,EV-00101,Test Purchase,2030-10-28,day,Region_001,Country_051,Location_011,250000.0,,Group_001,Yes,synthetic
+SY:EV-00102,EV-00102,Seizure,2030-10-01,day,Region_001,Country_051,Location_011,40000.0,,Group_001,Yes,synthetic
+SY:EV-00103,EV-00103,Seizure,2030-12-04,day,Region_002,Country_009,Location_007,6100000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00104,EV-00104,Seizure,2030-11-03,day,Region_002,Country_009,Location_007,4600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00105,EV-00105,Seizure,2030-11-06,day,Region_002,Country_009,Location_007,10400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00106,EV-00106,Seizure,2030-11-25,day,Region_002,Country_009,Location_007,4800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00107,EV-00107,Seizure,2030-11-13,day,Region_002,Country_009,Location_007,6900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00108,EV-00108,Seizure,2030-10-29,day,Region_002,Country_009,Location_007,4600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00109,EV-00109,Factory Raid,2030-10-08,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00110,EV-00110,Customer Complaint,2030-11-12,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00111,EV-00111,Test Purchase,2030-11-09,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00112,EV-00112,Factory Raid,2031-02-02,day,Region_001,Country_051,,30000.0,,Group_001,Yes,synthetic
+SY:EV-00113,EV-00113,Seizure,2031-02-26,day,Region_001,Country_051,,550000.0,,Group_001,Yes,synthetic
+SY:EV-00114,EV-00114,Test Purchase,2031-01-15,day,Region_001,Country_051,,590000.0,,Group_001,Yes,synthetic
+SY:EV-00115,EV-00115,Factory Raid,2031-03-12,day,Region_001,Country_051,,220000.0,,Group_001,Yes,synthetic
+SY:EV-00116,EV-00116,Seizure,2031-01-30,day,Region_002,Country_009,Location_007,9200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00117,EV-00117,Seizure,2031-01-04,day,Region_002,Country_009,Location_007,9300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00118,EV-00118,Seizure,2031-01-29,day,Region_002,Country_009,Location_007,7900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00119,EV-00119,Seizure,2031-03-11,day,Region_002,Country_009,Location_007,9800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00120,EV-00120,Seizure,2031-01-27,day,Region_002,Country_009,Location_007,9800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00121,EV-00121,Investigation Sample,2031-03-17,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00122,EV-00122,Factory Raid,2031-01-28,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00123,EV-00123,Test Purchase,2031-05-06,day,Region_001,Country_051,Location_002,150000.0,,Group_001,Yes,synthetic
+SY:EV-00124,EV-00124,Seizure,2031-04-28,day,Region_001,Country_051,Location_011,390000.0,,Group_001,Yes,synthetic
+SY:EV-00125,EV-00125,Seizure,2031-05-02,day,Region_001,Country_051,Location_002,280000.0,,Group_001,Yes,synthetic
+SY:EV-00126,EV-00126,Test Purchase,2031-04-08,day,Region_001,Country_051,Location_002,480000.0,,Group_001,Yes,synthetic
+SY:EV-00127,EV-00127,Seizure,2031-05-15,day,Region_002,Country_009,Location_007,4700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00128,EV-00128,Seizure,2031-05-19,day,Region_002,Country_009,Location_007,10400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00129,EV-00129,Seizure,2031-04-08,day,Region_002,Country_009,Location_007,10600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00130,EV-00130,Seizure,2031-05-03,day,Region_002,Country_009,Location_007,5700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00131,EV-00131,Seizure,2031-04-20,day,Region_002,Country_009,Location_007,9300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00132,EV-00132,Test Purchase,2031-04-18,day,Region_001,Country_018,,,,Group_005,No,synthetic
+SY:EV-00133,EV-00133,In Market,2031-05-15,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00134,EV-00134,Test Purchase,2031-04-19,day,Region_003,Country_054,,,,,No,synthetic
+SY:EV-00135,EV-00135,Investigation Sample,2031-05-04,day,Region_003,Country_054,,,,,No,synthetic
+SY:EV-00136,EV-00136,Seizure,2031-08-07,day,Region_001,Country_051,Location_002,180000.0,,Group_001,Yes,synthetic
+SY:EV-00137,EV-00137,Test Purchase,2031-07-02,day,Region_001,Country_051,,400000.0,,Group_001,Yes,synthetic
+SY:EV-00138,EV-00138,Test Purchase,2031-07-17,day,Region_001,Country_051,Location_011,340000.0,,Group_001,Yes,synthetic
+SY:EV-00139,EV-00139,Seizure,2031-08-01,day,Region_001,Country_051,Location_011,40000.0,,Group_001,Yes,synthetic
+SY:EV-00140,EV-00140,Seizure,2031-08-24,day,Region_001,Country_051,Location_002,420000.0,,Group_001,Yes,synthetic
+SY:EV-00141,EV-00141,Seizure,2031-09-23,day,Region_002,Country_009,Location_007,11300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00142,EV-00142,Seizure,2031-07-14,day,Region_002,Country_009,Location_007,8800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00143,EV-00143,Seizure,2031-09-16,day,Region_002,Country_009,Location_007,6900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00144,EV-00144,Seizure,2031-08-22,day,Region_002,Country_009,Location_007,11500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00145,EV-00145,Market Survey,2031-08-17,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00146,EV-00146,Factory Raid,2031-07-27,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00147,EV-00147,Seizure,2031-07-04,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00148,EV-00148,Customer Complaint,2031-09-19,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00149,EV-00149,Factory Raid,2031-11-19,day,Region_001,Country_051,Location_002,270000.0,,Group_001,Yes,synthetic
+SY:EV-00150,EV-00150,Test Purchase,2031-12-25,day,Region_001,Country_051,,500000.0,,Group_001,Yes,synthetic
+SY:EV-00151,EV-00151,Seizure,2031-12-17,day,Region_001,Country_051,Location_002,400000.0,,Group_001,Yes,synthetic
+SY:EV-00152,EV-00152,Seizure,2031-11-04,day,Region_001,Country_051,,540000.0,,Group_001,Yes,synthetic
+SY:EV-00153,EV-00153,Test Purchase,2031-10-23,day,Region_001,Country_051,Location_011,30000.0,,Group_001,Yes,synthetic
+SY:EV-00154,EV-00154,Seizure,2031-10-27,day,Region_002,Country_009,Location_007,8800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00155,EV-00155,Seizure,2031-11-23,day,Region_002,Country_009,Location_007,11700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00156,EV-00156,Seizure,2031-12-17,day,Region_002,Country_009,Location_007,9000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00157,EV-00157,Seizure,2031-12-22,day,Region_002,Country_009,Location_007,5400000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00158,EV-00158,Seizure,2031-10-18,day,Region_002,Country_009,Location_007,8700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00159,EV-00159,Test Purchase,2031-11-01,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00160,EV-00160,Temporary Detention,2031-12-21,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00161,EV-00161,Seizure,2032-03-25,day,Region_001,Country_051,Location_002,160000.0,,Group_001,Yes,synthetic
+SY:EV-00162,EV-00162,Seizure,2032-01-14,day,Region_001,Country_051,Location_002,540000.0,,Group_001,Yes,synthetic
+SY:EV-00163,EV-00163,Factory Raid,2032-01-22,day,Region_001,Country_051,Location_002,370000.0,,Group_001,Yes,synthetic
+SY:EV-00164,EV-00164,Seizure,2032-01-15,day,Region_001,Country_051,,40000.0,,Group_001,Yes,synthetic
+SY:EV-00165,EV-00165,Seizure,2032-02-21,day,Region_001,Country_051,Location_011,410000.0,,Group_001,Yes,synthetic
+SY:EV-00166,EV-00166,Test Purchase,2032-01-20,day,Region_001,Country_051,,580000.0,,Group_001,Yes,synthetic
+SY:EV-00167,EV-00167,Seizure,2032-01-25,day,Region_002,Country_009,Location_007,4200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00168,EV-00168,Seizure,2032-03-22,day,Region_002,Country_009,Location_007,11000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00169,EV-00169,Seizure,2032-03-27,day,Region_002,Country_009,Location_007,5800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00170,EV-00170,Seizure,2032-01-04,day,Region_002,Country_009,Location_007,6300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00171,EV-00171,Seizure,2032-01-27,day,Region_002,Country_009,Location_007,8200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00172,EV-00172,Customer Complaint,2032-01-05,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00173,EV-00173,Seizure,2032-02-10,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00174,EV-00174,Market Survey,2032-02-13,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00175,EV-00175,Factory Raid,2032-02-17,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00176,EV-00176,Seizure,2032-05-22,day,Region_001,Country_051,Location_011,450000.0,,Group_001,Yes,synthetic
+SY:EV-00177,EV-00177,Factory Raid,2032-05-18,day,Region_001,Country_051,Location_002,120000.0,,Group_001,Yes,synthetic
+SY:EV-00178,EV-00178,Seizure,2032-04-17,day,Region_001,Country_051,,580000.0,,Group_001,Yes,synthetic
+SY:EV-00179,EV-00179,Factory Raid,2032-05-04,day,Region_001,Country_051,Location_002,430000.0,,Group_001,Yes,synthetic
+SY:EV-00180,EV-00180,Test Purchase,2032-06-20,day,Region_001,Country_051,Location_011,520000.0,,Group_001,Yes,synthetic
+SY:EV-00181,EV-00181,Seizure,2032-05-08,day,Region_001,Country_051,Location_011,320000.0,,Group_001,Yes,synthetic
+SY:EV-00182,EV-00182,Seizure,2032-05-26,day,Region_002,Country_009,Location_007,11000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00183,EV-00183,Seizure,2032-04-25,day,Region_002,Country_009,Location_007,10000000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00184,EV-00184,Seizure,2032-05-17,day,Region_002,Country_009,Location_007,10200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00185,EV-00185,Seizure,2032-06-25,day,Region_002,Country_009,Location_007,4600000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00186,EV-00186,Seizure,2032-05-29,day,Region_002,Country_009,Location_007,4900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00187,EV-00187,Test Purchase,2032-04-19,day,Region_001,Country_018,,,,Group_005,No,synthetic
+SY:EV-00188,EV-00188,Test Purchase,2032-06-20,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00189,EV-00189,Investigation Sample,2032-05-28,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00190,EV-00190,Market Survey,2032-06-14,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00191,EV-00191,Seizure,2032-08-05,day,Region_001,Country_051,,310000.0,,Group_001,Yes,synthetic
+SY:EV-00192,EV-00192,Test Purchase,2032-07-09,day,Region_001,Country_051,Location_002,120000.0,,Group_001,Yes,synthetic
+SY:EV-00193,EV-00193,Factory Raid,2032-07-11,day,Region_001,Country_051,Location_002,380000.0,,Group_001,Yes,synthetic
+SY:EV-00194,EV-00194,Test Purchase,2032-07-14,day,Region_001,Country_051,,310000.0,,Group_001,Yes,synthetic
+SY:EV-00195,EV-00195,Factory Raid,2032-07-20,day,Region_001,Country_051,Location_011,120000.0,,Group_001,Yes,synthetic
+SY:EV-00196,EV-00196,Test Purchase,2032-08-13,day,Region_001,Country_051,Location_002,230000.0,,Group_001,Yes,synthetic
+SY:EV-00197,EV-00197,Seizure,2032-07-11,day,Region_001,Country_051,Location_002,170000.0,,Group_001,Yes,synthetic
+SY:EV-00198,EV-00198,Seizure,2032-08-24,day,Region_002,Country_009,Location_007,9700000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00199,EV-00199,Seizure,2032-09-26,day,Region_002,Country_009,Location_007,10900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00200,EV-00200,Seizure,2032-08-30,day,Region_002,Country_009,Location_007,7500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00201,EV-00201,Seizure,2032-09-23,day,Region_002,Country_009,Location_007,10800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00202,EV-00202,Seizure,2032-09-21,day,Region_002,Country_009,Location_007,11900000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00203,EV-00203,Market Survey,2032-09-01,day,Region_002,Country_016,,,,,Yes,synthetic
+SY:EV-00204,EV-00204,Investigation Sample,2032-07-28,day,Region_002,Country_016,,,,,No,synthetic
+SY:EV-00205,EV-00205,Customer Complaint,2032-07-06,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00206,EV-00206,Customer Complaint,2032-08-14,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00207,EV-00207,Seizure,2032-09-05,day,Region_003,Country_054,,,,,No,synthetic
+SY:EV-00208,EV-00208,Factory Raid,2032-12-08,day,Region_001,Country_051,Location_002,390000.0,,Group_001,Yes,synthetic
+SY:EV-00209,EV-00209,Test Purchase,2032-11-22,day,Region_001,Country_051,Location_011,390000.0,,Group_001,Yes,synthetic
+SY:EV-00210,EV-00210,Factory Raid,2032-11-20,day,Region_001,Country_051,,100000.0,,Group_001,Yes,synthetic
+SY:EV-00211,EV-00211,Test Purchase,2032-12-08,day,Region_001,Country_051,Location_002,200000.0,,Group_001,Yes,synthetic
+SY:EV-00212,EV-00212,Seizure,2032-10-25,day,Region_001,Country_051,Location_011,570000.0,,Group_001,Yes,synthetic
+SY:EV-00213,EV-00213,Seizure,2032-10-25,day,Region_001,Country_051,Location_002,220000.0,,Group_001,Yes,synthetic
+SY:EV-00214,EV-00214,Test Purchase,2032-11-18,day,Region_001,Country_051,Location_011,360000.0,,Group_001,Yes,synthetic
+SY:EV-00215,EV-00215,Seizure,2032-10-04,day,Region_002,Country_009,Location_007,10500000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00216,EV-00216,Seizure,2032-10-03,day,Region_002,Country_009,Location_007,8300000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00217,EV-00217,Seizure,2032-12-16,day,Region_002,Country_009,Location_007,8200000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00218,EV-00218,Seizure,2032-11-19,day,Region_002,Country_009,Location_007,11800000.0,Sea,Group_041,Yes,synthetic
+SY:EV-00219,EV-00219,Investigation Sample,2032-11-08,day,Region_003,Country_021,,,,,Yes,synthetic
+SY:EV-00220,EV-00220,Test Purchase,2032-10-22,day,Region_003,Country_021,,,,,No,synthetic
+SY:EV-00221,EV-00221,Temporary Detention,2032-12-27,day,Region_003,Country_054,,,,,Yes,synthetic
+SY:EV-00222,EV-00222,Factory Raid,2032-11-18,day,Region_003,Country_054,,,,,Yes,synthetic

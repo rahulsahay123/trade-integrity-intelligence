@@ -1,0 +1,321 @@
+sample_key,sample_ref,event_key,product_category,category_group,brand,brand_variant,odm_market,odm_channel,sample_type,forensic_class,quantity,cf_group,cf_origin_country,cf_status,cf_type,cf_validity,record_origin
+SY:SM-00001,SM-00001,SY:EV-00001,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,490000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00002,SM-00002,SY:EV-00001,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,490000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00003,SM-00003,SY:EV-00002,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00004,SM-00004,SY:EV-00002,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00005,SM-00005,SY:EV-00003,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00006,SM-00006,SY:EV-00003,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00007,SM-00007,SY:EV-00004,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00008,SM-00008,SY:EV-00005,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00009,SM-00009,SY:EV-00006,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00010,SM-00010,SY:EV-00006,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00011,SM-00011,SY:EV-00007,Cigarettes,Combustible tobacco,Brand_023,Variant_020,Market_016,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00012,SM-00012,SY:EV-00007,Cigarettes,Combustible tobacco,Brand_023,Variant_021,Market_016,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00013,SM-00013,SY:EV-00008,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00014,SM-00014,SY:EV-00008,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00015,SM-00015,SY:EV-00009,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00016,SM-00016,SY:EV-00009,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00017,SM-00017,SY:EV-00010,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,530000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00018,SM-00018,SY:EV-00010,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,530000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00019,SM-00019,SY:EV-00011,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00020,SM-00020,SY:EV-00012,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00021,SM-00021,SY:EV-00012,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00022,SM-00022,SY:EV-00013,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00023,SM-00023,SY:EV-00013,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00024,SM-00024,SY:EV-00014,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00025,SM-00025,SY:EV-00014,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00026,SM-00026,SY:EV-00015,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00027,SM-00027,SY:EV-00015,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00028,SM-00028,SY:EV-00016,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00029,SM-00029,SY:EV-00017,Cigarettes,Combustible tobacco,Brand_023,Variant_019,Market_021,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00030,SM-00030,SY:EV-00018,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,110000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00031,SM-00031,SY:EV-00019,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00032,SM-00032,SY:EV-00019,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00033,SM-00033,SY:EV-00020,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00034,SM-00034,SY:EV-00020,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00035,SM-00035,SY:EV-00021,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00036,SM-00036,SY:EV-00022,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00037,SM-00037,SY:EV-00023,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00038,SM-00038,SY:EV-00023,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00039,SM-00039,SY:EV-00024,Cigarettes,Combustible tobacco,Brand_013,Variant_009,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00040,SM-00040,SY:EV-00024,Cigarettes,Combustible tobacco,Brand_013,Variant_009,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00041,SM-00041,SY:EV-00025,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,50000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00042,SM-00042,SY:EV-00025,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,50000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00043,SM-00043,SY:EV-00026,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00044,SM-00044,SY:EV-00026,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00045,SM-00045,SY:EV-00027,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00046,SM-00046,SY:EV-00028,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00047,SM-00047,SY:EV-00029,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00048,SM-00048,SY:EV-00029,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,8800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00049,SM-00049,SY:EV-00030,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00050,SM-00050,SY:EV-00031,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00051,SM-00051,SY:EV-00031,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,7700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00052,SM-00052,SY:EV-00032,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00053,SM-00053,SY:EV-00032,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00054,SM-00054,SY:EV-00033,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00055,SM-00055,SY:EV-00034,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00056,SM-00056,SY:EV-00034,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00057,SM-00057,SY:EV-00035,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00058,SM-00058,SY:EV-00036,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00059,SM-00059,SY:EV-00037,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00060,SM-00060,SY:EV-00037,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00061,SM-00061,SY:EV-00038,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00062,SM-00062,SY:EV-00039,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00063,SM-00063,SY:EV-00039,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00064,SM-00064,SY:EV-00040,Cigarettes,Combustible tobacco,Brand_002,Variant_014,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00065,SM-00065,SY:EV-00041,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00066,SM-00066,SY:EV-00041,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00067,SM-00067,SY:EV-00042,Cigarettes,Combustible tobacco,Brand_002,Variant_014,Market_021,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00068,SM-00068,SY:EV-00043,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,330000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00069,SM-00069,SY:EV-00044,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00070,SM-00070,SY:EV-00044,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00071,SM-00071,SY:EV-00045,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00072,SM-00072,SY:EV-00046,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00073,SM-00073,SY:EV-00047,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00074,SM-00074,SY:EV-00047,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00075,SM-00075,SY:EV-00048,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00076,SM-00076,SY:EV-00049,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00077,SM-00077,SY:EV-00050,Cigarettes,Combustible tobacco,Brand_019,Variant_018,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00078,SM-00078,SY:EV-00051,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00079,SM-00079,SY:EV-00052,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,580000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00080,SM-00080,SY:EV-00053,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00081,SM-00081,SY:EV-00053,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00082,SM-00082,SY:EV-00054,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00083,SM-00083,SY:EV-00055,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00084,SM-00084,SY:EV-00056,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00085,SM-00085,SY:EV-00057,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00086,SM-00086,SY:EV-00057,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00087,SM-00087,SY:EV-00058,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00088,SM-00088,SY:EV-00058,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00089,SM-00089,SY:EV-00059,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00090,SM-00090,SY:EV-00059,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00091,SM-00091,SY:EV-00060,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00092,SM-00092,SY:EV-00061,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00093,SM-00093,SY:EV-00062,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00094,SM-00094,SY:EV-00062,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00095,SM-00095,SY:EV-00063,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,7800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00096,SM-00096,SY:EV-00063,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,7800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00097,SM-00097,SY:EV-00064,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00098,SM-00098,SY:EV-00065,Cigarettes,Combustible tobacco,Brand_023,Variant_019,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00099,SM-00099,SY:EV-00066,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00100,SM-00100,SY:EV-00066,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00101,SM-00101,SY:EV-00067,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_054,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00102,SM-00102,SY:EV-00067,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_054,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00103,SM-00103,SY:EV-00068,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,370000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00104,SM-00104,SY:EV-00069,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,140000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00105,SM-00105,SY:EV-00069,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,140000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00106,SM-00106,SY:EV-00070,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00107,SM-00107,SY:EV-00070,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00108,SM-00108,SY:EV-00071,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00109,SM-00109,SY:EV-00071,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00110,SM-00110,SY:EV-00072,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,8700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00111,SM-00111,SY:EV-00073,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,7400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00112,SM-00112,SY:EV-00074,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00113,SM-00113,SY:EV-00074,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00114,SM-00114,SY:EV-00075,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00115,SM-00115,SY:EV-00076,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00116,SM-00116,SY:EV-00077,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00117,SM-00117,SY:EV-00077,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00118,SM-00118,SY:EV-00078,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00119,SM-00119,SY:EV-00079,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,250000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00120,SM-00120,SY:EV-00079,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,250000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00121,SM-00121,SY:EV-00080,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,170000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00122,SM-00122,SY:EV-00080,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,170000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00123,SM-00123,SY:EV-00081,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00124,SM-00124,SY:EV-00082,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,8400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00125,SM-00125,SY:EV-00083,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00126,SM-00126,SY:EV-00084,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00127,SM-00127,SY:EV-00085,Cigarettes,Combustible tobacco,Brand_019,Variant_018,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00128,SM-00128,SY:EV-00086,Cigarettes,Combustible tobacco,Brand_004,Variant_011,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00129,SM-00129,SY:EV-00087,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00130,SM-00130,SY:EV-00087,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00131,SM-00131,SY:EV-00088,Cigarettes,Combustible tobacco,Brand_013,Variant_009,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00132,SM-00132,SY:EV-00088,Cigarettes,Combustible tobacco,Brand_013,Variant_009,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00133,SM-00133,SY:EV-00089,Cigarettes,Combustible tobacco,Brand_002,Variant_014,Market_021,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00134,SM-00134,SY:EV-00089,Cigarettes,Combustible tobacco,Brand_002,Variant_015,Market_021,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00135,SM-00135,SY:EV-00090,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00136,SM-00136,SY:EV-00091,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00137,SM-00137,SY:EV-00091,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00138,SM-00138,SY:EV-00092,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,220000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00139,SM-00139,SY:EV-00093,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,560000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00140,SM-00140,SY:EV-00093,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,560000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00141,SM-00141,SY:EV-00094,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,7900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00142,SM-00142,SY:EV-00095,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00143,SM-00143,SY:EV-00095,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00144,SM-00144,SY:EV-00096,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00145,SM-00145,SY:EV-00097,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00146,SM-00146,SY:EV-00097,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00147,SM-00147,SY:EV-00098,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00148,SM-00148,SY:EV-00098,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00149,SM-00149,SY:EV-00099,Cigarettes,Combustible tobacco,Brand_002,Variant_015,Market_021,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00150,SM-00150,SY:EV-00099,Cigarettes,Combustible tobacco,Brand_002,Variant_013,Market_021,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00151,SM-00151,SY:EV-00100,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00152,SM-00152,SY:EV-00101,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,250000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00153,SM-00153,SY:EV-00101,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,250000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00154,SM-00154,SY:EV-00102,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,40000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00155,SM-00155,SY:EV-00103,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6100000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00156,SM-00156,SY:EV-00104,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00157,SM-00157,SY:EV-00105,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00158,SM-00158,SY:EV-00106,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00159,SM-00159,SY:EV-00106,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00160,SM-00160,SY:EV-00107,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00161,SM-00161,SY:EV-00107,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,6900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00162,SM-00162,SY:EV-00108,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00163,SM-00163,SY:EV-00108,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00164,SM-00164,SY:EV-00109,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00165,SM-00165,SY:EV-00109,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00166,SM-00166,SY:EV-00110,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00167,SM-00167,SY:EV-00111,Cigarettes,Combustible tobacco,Brand_004,Variant_011,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00168,SM-00168,SY:EV-00112,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,30000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00169,SM-00169,SY:EV-00113,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,550000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00170,SM-00170,SY:EV-00114,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,590000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00171,SM-00171,SY:EV-00114,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,590000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00172,SM-00172,SY:EV-00115,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,220000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00173,SM-00173,SY:EV-00116,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,9200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00174,SM-00174,SY:EV-00117,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00175,SM-00175,SY:EV-00118,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00176,SM-00176,SY:EV-00119,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00177,SM-00177,SY:EV-00120,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,9800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00178,SM-00178,SY:EV-00121,Cigarettes,Combustible tobacco,Brand_004,Variant_011,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00179,SM-00179,SY:EV-00122,Cigarettes,Combustible tobacco,Brand_013,Variant_008,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00180,SM-00180,SY:EV-00123,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,150000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00181,SM-00181,SY:EV-00124,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,390000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00182,SM-00182,SY:EV-00125,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,280000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00183,SM-00183,SY:EV-00125,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,280000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00184,SM-00184,SY:EV-00126,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,480000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00185,SM-00185,SY:EV-00127,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00186,SM-00186,SY:EV-00127,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00187,SM-00187,SY:EV-00128,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00188,SM-00188,SY:EV-00128,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00189,SM-00189,SY:EV-00129,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00190,SM-00190,SY:EV-00129,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00191,SM-00191,SY:EV-00130,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00192,SM-00192,SY:EV-00130,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00193,SM-00193,SY:EV-00131,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00194,SM-00194,SY:EV-00132,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00195,SM-00195,SY:EV-00133,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00196,SM-00196,SY:EV-00134,Cigarettes,Combustible tobacco,Brand_023,Variant_020,Market_054,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00197,SM-00197,SY:EV-00134,Cigarettes,Combustible tobacco,Brand_023,Variant_020,Market_054,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00198,SM-00198,SY:EV-00135,Cigarettes,Combustible tobacco,Brand_023,Variant_019,Market_054,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00199,SM-00199,SY:EV-00136,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,180000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00200,SM-00200,SY:EV-00137,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,400000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00201,SM-00201,SY:EV-00137,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,400000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00202,SM-00202,SY:EV-00138,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,340000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00203,SM-00203,SY:EV-00138,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,340000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00204,SM-00204,SY:EV-00139,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,40000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00205,SM-00205,SY:EV-00140,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,420000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00206,SM-00206,SY:EV-00141,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00207,SM-00207,SY:EV-00142,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00208,SM-00208,SY:EV-00143,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00209,SM-00209,SY:EV-00143,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00210,SM-00210,SY:EV-00144,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,11500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00211,SM-00211,SY:EV-00145,Cigarettes,Combustible tobacco,Brand_002,Variant_014,Market_016,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00212,SM-00212,SY:EV-00146,Cigarettes,Combustible tobacco,Brand_013,Variant_009,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00213,SM-00213,SY:EV-00147,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00214,SM-00214,SY:EV-00147,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00215,SM-00215,SY:EV-00148,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00216,SM-00216,SY:EV-00149,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,270000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00217,SM-00217,SY:EV-00150,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,500000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00218,SM-00218,SY:EV-00151,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,400000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00219,SM-00219,SY:EV-00151,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,400000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00220,SM-00220,SY:EV-00152,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00221,SM-00221,SY:EV-00153,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,30000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00222,SM-00222,SY:EV-00153,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,30000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00223,SM-00223,SY:EV-00154,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,8800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00224,SM-00224,SY:EV-00155,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00225,SM-00225,SY:EV-00155,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,11700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00226,SM-00226,SY:EV-00156,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,9000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00227,SM-00227,SY:EV-00156,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00228,SM-00228,SY:EV-00157,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,5400000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00229,SM-00229,SY:EV-00158,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00230,SM-00230,SY:EV-00158,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,8700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00231,SM-00231,SY:EV-00159,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00232,SM-00232,SY:EV-00159,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_016,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00233,SM-00233,SY:EV-00160,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00234,SM-00234,SY:EV-00160,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00235,SM-00235,SY:EV-00161,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,160000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00236,SM-00236,SY:EV-00161,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,160000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00237,SM-00237,SY:EV-00162,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,540000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00238,SM-00238,SY:EV-00163,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,370000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00239,SM-00239,SY:EV-00164,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,40000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00240,SM-00240,SY:EV-00165,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,410000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00241,SM-00241,SY:EV-00165,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,410000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00242,SM-00242,SY:EV-00166,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,580000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00243,SM-00243,SY:EV-00166,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,580000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00244,SM-00244,SY:EV-00167,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00245,SM-00245,SY:EV-00167,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,4200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00246,SM-00246,SY:EV-00168,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00247,SM-00247,SY:EV-00169,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,5800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00248,SM-00248,SY:EV-00170,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,6300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00249,SM-00249,SY:EV-00170,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,6300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00250,SM-00250,SY:EV-00171,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,8200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00251,SM-00251,SY:EV-00172,Cigarettes,Combustible tobacco,Brand_002,Variant_013,Market_016,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00252,SM-00252,SY:EV-00173,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00253,SM-00253,SY:EV-00173,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00254,SM-00254,SY:EV-00174,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_021,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00255,SM-00255,SY:EV-00175,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00256,SM-00256,SY:EV-00175,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00257,SM-00257,SY:EV-00176,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,450000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00258,SM-00258,SY:EV-00177,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,120000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00259,SM-00259,SY:EV-00178,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,580000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00260,SM-00260,SY:EV-00179,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,430000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00261,SM-00261,SY:EV-00180,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,520000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00262,SM-00262,SY:EV-00181,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,320000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00263,SM-00263,SY:EV-00182,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00264,SM-00264,SY:EV-00182,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00265,SM-00265,SY:EV-00183,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,10000000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00266,SM-00266,SY:EV-00184,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00267,SM-00267,SY:EV-00184,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00268,SM-00268,SY:EV-00185,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00269,SM-00269,SY:EV-00185,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,4600000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00270,SM-00270,SY:EV-00186,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,4900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00271,SM-00271,SY:EV-00187,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00272,SM-00272,SY:EV-00187,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_018,DOM,Competitor,Counterfeit,,Group_005,,Active,Machine made,Confirmed,synthetic
+SY:SM-00273,SM-00273,SY:EV-00188,Cigarettes,Combustible tobacco,Brand_002,Variant_015,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00274,SM-00274,SY:EV-00188,Cigarettes,Combustible tobacco,Brand_002,Variant_015,Market_016,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00275,SM-00275,SY:EV-00189,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00276,SM-00276,SY:EV-00189,Cigarettes,Combustible tobacco,Brand_004,Variant_011,Market_054,DOM,Owner Counterfeit,Counterfeit,,,,,,,synthetic
+SY:SM-00277,SM-00277,SY:EV-00190,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00278,SM-00278,SY:EV-00191,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,310000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00279,SM-00279,SY:EV-00191,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,310000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00280,SM-00280,SY:EV-00192,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,120000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00281,SM-00281,SY:EV-00193,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,380000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00282,SM-00282,SY:EV-00194,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,310000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00283,SM-00283,SY:EV-00194,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,310000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00284,SM-00284,SY:EV-00195,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,120000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00285,SM-00285,SY:EV-00196,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,230000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00286,SM-00286,SY:EV-00197,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,170000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00287,SM-00287,SY:EV-00197,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,170000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00288,SM-00288,SY:EV-00198,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,9700000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00289,SM-00289,SY:EV-00199,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,10900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00290,SM-00290,SY:EV-00200,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,7500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00291,SM-00291,SY:EV-00201,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00292,SM-00292,SY:EV-00202,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,11900000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00293,SM-00293,SY:EV-00203,Cigarettes,Combustible tobacco,Brand_013,Variant_008,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00294,SM-00294,SY:EV-00203,Cigarettes,Combustible tobacco,Brand_013,Variant_008,Market_016,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00295,SM-00295,SY:EV-00204,Cigarettes,Combustible tobacco,Brand_019,Variant_017,Market_016,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00296,SM-00296,SY:EV-00205,Cigarettes,Combustible tobacco,Brand_002,Variant_013,Market_021,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00297,SM-00297,SY:EV-00206,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_021,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00298,SM-00298,SY:EV-00207,Cigarettes,Combustible tobacco,Brand_019,Variant_016,Market_054,DOM,Competitor,Counterfeit,,,,,,,synthetic
+SY:SM-00299,SM-00299,SY:EV-00208,Cigarettes,Combustible tobacco,Brand_008,Variant_003,Market_051,DOM,Owner Counterfeit,Counterfeit,390000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00300,SM-00300,SY:EV-00209,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,390000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00301,SM-00301,SY:EV-00209,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,390000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00302,SM-00302,SY:EV-00210,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,100000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00303,SM-00303,SY:EV-00211,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,200000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00304,SM-00304,SY:EV-00212,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,570000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00305,SM-00305,SY:EV-00212,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,570000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00306,SM-00306,SY:EV-00213,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,220000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00307,SM-00307,SY:EV-00213,Cigarettes,Combustible tobacco,Brand_008,Variant_002,Market_051,DOM,Owner Counterfeit,Counterfeit,220000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00308,SM-00308,SY:EV-00214,Cigarettes,Combustible tobacco,Brand_008,Variant_001,Market_051,DOM,Owner Counterfeit,Counterfeit,360000.0,Group_001,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00309,SM-00309,SY:EV-00215,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,10500000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00310,SM-00310,SY:EV-00216,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,8300000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00311,SM-00311,SY:EV-00217,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_009,DOM,Owner Counterfeit,Counterfeit,8200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00312,SM-00312,SY:EV-00217,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,8200000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00313,SM-00313,SY:EV-00218,Cigarettes,Combustible tobacco,Brand_010,Variant_006,Market_009,DOM,Owner Counterfeit,Counterfeit,11800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00314,SM-00314,SY:EV-00218,Cigarettes,Combustible tobacco,Brand_010,Variant_004,Market_009,DOM,Owner Counterfeit,Counterfeit,11800000.0,Group_041,Country_003,Active,Machine made,Confirmed,synthetic
+SY:SM-00315,SM-00315,SY:EV-00219,Cigarettes,Combustible tobacco,Brand_010,Variant_005,Market_021,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00316,SM-00316,SY:EV-00220,Cigarettes,Combustible tobacco,Brand_023,Variant_019,Market_021,DOM,Competitor,Genuine,,,,,,,synthetic
+SY:SM-00317,SM-00317,SY:EV-00221,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00318,SM-00318,SY:EV-00221,Cigarettes,Combustible tobacco,Brand_013,Variant_007,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00319,SM-00319,SY:EV-00222,Cigarettes,Combustible tobacco,Brand_004,Variant_010,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
+SY:SM-00320,SM-00320,SY:EV-00222,Cigarettes,Combustible tobacco,Brand_004,Variant_012,Market_054,DOM,Owner Authentic,Genuine,,,,,,,synthetic
