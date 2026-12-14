@@ -23,7 +23,7 @@ from .config import claude_model, secret
 from .tracing import audit_entry
 
 MAX_ROUNDS = 6
-MAX_TOKENS = 1500
+MAX_TOKENS = 4000        # includes the model's thinking; only tokens used are billed
 MAX_RESULT_CHARS = 9000
 MEMORY_TURNS = 3
 
@@ -183,6 +183,7 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
             usage["cache_read"] += getattr(u, "cache_read_input_tokens", 0) or 0
             usage["cache_write"] += getattr(u, "cache_creation_input_tokens", 0) or 0
             usage["rounds"] = rnd + 1
+            usage.setdefault("stops", []).append(getattr(resp, "stop_reason", "") or "")
             # Pass every block back unchanged (including thinking blocks, which must be returned as received).
             messages.append({"role": "assistant", "content": resp.content})
             uses = [b for b in resp.content if getattr(b, "type", "") == "tool_use"]
@@ -203,6 +204,13 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
                 res.tool_calls.append({"tool": b.name, "input": b.input, "ok": "error" not in out})
                 results.append({"type": "tool_result", "tool_use_id": b.id, "content": _compact(out),
                                 **({"is_error": True} if "error" in out else {})})
+            if s.final and not s.final.get("statements") and rnd < MAX_ROUNDS - 1 and not res.__dict__.get("_asked"):
+                res.__dict__["_asked"] = True             # answer form arrived incomplete (e.g. cut off): ask once more
+                s.final = None
+                results.append({"type": "text", "text": "Your respond call was incomplete. Call respond again with the "
+                                "short answer, the labelled statements citing evidence IDs, and three follow-ups."})
+                messages.append({"role": "user", "content": results})
+                continue
             if s.final:
                 break
             if rnd == MAX_ROUNDS - 2:                # last chance: ask for the answer now
@@ -224,7 +232,11 @@ def ask(question: str, s: T.Session, memory: list | None = None, llm=None, model
     res.clarifying_question = f.get("clarifying_question", "") or ""
     res.figures, res.evidence = list(s.figures), dict(s.ledger.items)
     res.usage, res.seconds = usage, round(time.time() - t0, 1)
+    res.__dict__.pop("_asked", None)
     res.audit = _audit(question, s, model, f, res)
+    print(f"[assistant] ok rounds={usage['rounds']} in={usage['input']} cached={usage['cache_read']} "
+          f"written={usage['cache_write']} out={usage['output']} stops={','.join(usage.get('stops', []))} "
+          f"statements={len(res.statements)} {res.seconds}s", file=sys.stderr, flush=True)
     if use_cache and res.answer and not res.error:
         _ANSWERS[key] = res
     return res

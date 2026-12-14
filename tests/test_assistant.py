@@ -125,3 +125,9 @@ def test_plain_text_answer_is_sent_back_for_the_answer_form():
     r = assistant.ask("plain text first please", Session(ROLES["global"]), llm=llm, use_cache=False)
     assert r.statements and r.statements[0]["check"] == "Verified"     # "30.0 points" now read as percentage points
     assert llm.calls == 3 and r.followups
+
+
+def test_incomplete_answer_form_is_requested_again():
+    llm = FakeLLM()
+    r = assistant.ask("answer gets cut off", Session(ROLES["global"]), llm=llm, use_cache=False)
+    assert r.statements and r.followups and llm.calls == 3
