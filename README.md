@@ -4,7 +4,7 @@ A conversational analytics prototype for brand-protection data: market pack surv
 enforcement and forensic records, and case intelligence. Analysts ask questions in plain
 language and every answer is traced back to its source records.
 
-> Status: Step 4 of 10 (data ready; app in progress). Prototype only. Data is anonymized sample data plus
+> Status: Step 5 of 10 (data ready; app in progress). Prototype only. Data is anonymized sample data plus
 > clearly labelled synthetic data.
 
 ## Stack

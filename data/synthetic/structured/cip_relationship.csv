@@ -2,6 +2,6 @@ relationship_id,entity_a_id,entity_b_id,relationship_type,case_id,evidence_ref,c
 CIP-R-001,CIP-E-002,CIP-E-001,employed_by,CASE-01,EFR:SY:EV-00213,High,Confirmed,simulated (CIP)
 CIP-R-002,CIP-E-001,CIP-E-003,ships_for,CASE-01,DOC:DOC-CN-CASE01,Low,Unconfirmed,simulated (CIP)
 CIP-R-003,CIP-E-003,CIP-E-005,supplies,CASE-01,,Low,Unconfirmed,simulated (CIP)
-CIP-R-004,CIP-E-004,CIP-E-003,shares_address_with,CASE-01,DOC:DOC-SR-ANCHOR,Medium,Unconfirmed,simulated (CIP)
+CIP-R-004,CIP-E-004,CIP-E-003,shares_address_with,CASE-01,DOC:DOC-SR-00213,Medium,Unconfirmed,simulated (CIP)
 CIP-R-005,CIP-E-006,CIP-E-001,ships_with,CASE-01,EFR:route Location_004 > Location_002,Medium,Unconfirmed,simulated (CIP)
 CIP-R-006,CIP-E-007,CIP-E-008,director_of,CASE-02,,Low,Unconfirmed,simulated (CIP)

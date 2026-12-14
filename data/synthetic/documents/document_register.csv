@@ -1,0 +1,8 @@
+doc_id,doc_type,event_key,shipment_id,sample_keys,cf_group,case_id,country,survey_wave,file_name,pages,title,sha256,record_origin
+DOC-SR-00213,Seizure report,SY:EV-00213,SY-SH-0016,"SY:SM-00306,SY:SM-00307",Group_001,CASE-01,Country_051,,DOC-SR-00213.pdf,3,Seizure report DOC-SR-00213,9285b13815513b90bf4f28bf93a6aa836e423c1b227e9cee0576e5f8c982f8ce,synthetic
+DOC-SR-00182,Seizure report,SY:EV-00182,SY-SH-0022,"SY:SM-00263,SY:SM-00264",Group_041,,Country_009,,DOC-SR-00182.pdf,2,Seizure report DOC-SR-00182,dff12b30c5582698e15f8e9741dea55a6493f6ae7bf87655083af222b32be523,synthetic
+DOC-FR-G001,Forensic examination report,SY:EV-00213,,"SY:SM-00306,SY:SM-00307",Group_001,CASE-01,Country_003,,DOC-FR-G001.pdf,2,Forensic report DOC-FR-G001,512742a2fdb3e41f4c17ea883364cbfdbc4a185329b33bd471a5683b0e0be5e7,synthetic
+DOC-TD-0016,Transport documents (bill of lading and CMR),SY:EV-00213,SY-SH-0016,,,CASE-01,Country_051,,DOC-TD-0016.pdf,2,Transport documents DOC-TD-0016,65d2948d69897ec5f1fb467335c6783fb9789006b414c88669963f6ad1964926,synthetic
+DOC-CN-CASE01,Case note (simulated case platform),,,,Group_001,CASE-01,Country_051,,DOC-CN-CASE01.pdf,2,Case note DOC-CN-CASE01,5e7fd8ce32c0824ba12fb10944dbfe18b0e67b71edfb756e787b3851bc394beb,simulated (CIP)
+DOC-TP-00187,Test purchase report,SY:EV-00187,,"SY:SM-00271,SY:SM-00272",Group_005,CASE-02,Country_018,,DOC-TP-00187.pdf,2,Test purchase report DOC-TP-00187,afae08872ca935c17790940a7ef4d4c40d42e486af2f21673ca5f2072a950ee0,synthetic
+DOC-MS-051-2032-W2,Market Pack Survey wave summary,,,,Group_001,,Country_051,051-2032-W2,DOC-MS-051-2032-W2.pdf,2,Survey wave summary DOC-MS-051-2032-W2,df906513d77e79ff7d2b0265e2bbc498f35c8f7c416b394035c614fcbfdb897f,synthetic

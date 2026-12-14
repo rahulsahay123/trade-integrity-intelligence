@@ -194,7 +194,7 @@ def make_shipments(events):
 
 
 # ------------------------------------------------- Case Intelligence Platform (simulated)
-def make_cip(anchor_event):
+def make_cip(anchor_event, seizure_doc_id):
     ent = pd.DataFrame([
         ("CIP-E-001", "Nordline Logistics Limited", "Organization", "Country_009", "CASE-01", "Confirmed"),
         ("CIP-E-002", "K. Venn", "Person", "Country_051", "CASE-01", "Confirmed"),
@@ -209,7 +209,7 @@ def make_cip(anchor_event):
         ("CIP-R-001", "CIP-E-002", "CIP-E-001", "employed_by", "CASE-01", f"EFR:{anchor_event}", "High", "Confirmed"),
         ("CIP-R-002", "CIP-E-001", "CIP-E-003", "ships_for", "CASE-01", "DOC:DOC-CN-CASE01", "Low", "Unconfirmed"),
         ("CIP-R-003", "CIP-E-003", "CIP-E-005", "supplies", "CASE-01", None, "Low", "Unconfirmed"),
-        ("CIP-R-004", "CIP-E-004", "CIP-E-003", "shares_address_with", "CASE-01", "DOC:DOC-SR-ANCHOR", "Medium", "Unconfirmed"),
+        ("CIP-R-004", "CIP-E-004", "CIP-E-003", "shares_address_with", "CASE-01", f"DOC:{seizure_doc_id}", "Medium", "Unconfirmed"),
         ("CIP-R-005", "CIP-E-006", "CIP-E-001", "ships_with", "CASE-01", "EFR:route Location_004 > Location_002", "Medium", "Unconfirmed"),
         ("CIP-R-006", "CIP-E-007", "CIP-E-008", "director_of", "CASE-02", None, "Low", "Unconfirmed"),
     ], columns=["relationship_id", "entity_a_id", "entity_b_id", "relationship_type", "case_id", "evidence_ref",
@@ -254,13 +254,14 @@ def run():
     persons, event_person, venn_events = make_people(events)
     ships, legs, parties = make_shipments(events)
     anchor = sorted(set(venn_events) & set(ships.event_key), key=lambda k: events.set_index("event_key").event_date[k])[-1]
-    ent, rel, cases = make_cip(anchor)
+    doc_id = "DOC-SR-" + str(anchor).split("-")[-1]
+    ent, rel, cases = make_cip(anchor, doc_id)
     tables = {"mps_pack": survey, "syn_event": events, "syn_sample": samples, "syn_shipment": ships,
               "syn_routing_leg": legs, "syn_party": parties, "syn_person": persons, "syn_event_person": event_person,
               "cip_entity": ent, "cip_relationship": rel, "cip_case": cases, **make_reference()}
     for k, v in tables.items():
         v.to_csv(OUT / f"{k}.csv", index=False)
-    anchors = {**facts, "seizure_report_event": str(anchor), "seizure_report_doc_id": "DOC-SR-ANCHOR",
+    anchors = {**facts, "seizure_report_event": str(anchor), "seizure_report_doc_id": doc_id,
                "forensic_report_cf_group": "Group_001", "case_note_case": "CASE-01",
                "note": "Used by the document generator in Step 5 so documents point at real synthetic records."}
     (OUT / "scenario_anchors.json").write_text(json.dumps(anchors, indent=2) + "\n", encoding="utf-8")
